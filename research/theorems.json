@@ -108,6 +108,34 @@
       "module": "Astra.Growth",
       "declaration": "Astra.Hamming.thresholdGrowth",
       "notes": "The length threshold is bounded by an exponential of a polynomial in the accuracy parameter."
+    },
+    {
+      "id": "ALIGN-055",
+      "title": "Identical cut spectra with distinct common witness dimensions",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-055.md."
+    },
+    {
+      "id": "MOMENT-055",
+      "title": "Slot permutation moments for witness dimension",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-055.md."
+    },
+    {
+      "id": "BIAS-055",
+      "title": "Distributed parity bias under shared entanglement",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-055.md."
+    },
+    {
+      "id": "ACCESS-055",
+      "title": "Correlated address and public side information bounds",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-055.md."
     }
   ]
 }
