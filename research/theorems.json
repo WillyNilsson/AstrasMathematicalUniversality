@@ -9,6 +9,13 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "DEPTH-019",
+      "title": "Precision and query count for a hidden torsion length",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For 1 ≤ d ≤ B, split a known multiset of lengths in [1,B] into unknown A and D, with unrestricted multiplicities. Write T(j) = sum of min(j,k) over A. A deterministic exact strategy recovering T(B) on every input from m adaptive queries T(a)+T(b)−T(a+b), with positive a,b and a+b ≤ B+d, requires B ≤ d(2^m−1). If B = d·2^h the optimum is h+1. See research/depth-019.md §4."
     }
   ]
 }
