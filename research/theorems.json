@@ -521,6 +521,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-075.md."
+    },
+    {
+      "id": "JOINT-076",
+      "title": "Realizing every downward-closed family of joint information deadlines",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-076.md."
     }
   ]
 }
