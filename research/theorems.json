@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "SPECTRUM-042",
+      "title": "Two-sided tangent information volumes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Full observations and a regular two-sided Lyapunov basis. See research/findings-042.md."
+    },
+    {
+      "id": "TWOSIDED-042",
+      "title": "Stable and unstable torus displacement radii",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Bounded errors below the stated wrap threshold. See research/findings-042.md."
+    },
+    {
+      "id": "ARROW-042",
+      "title": "Entropy rate versus directional path divergence",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Stationary walks. No thermodynamic identification assumed. See research/findings-042.md."
+    },
+    {
+      "id": "LORENZ-042",
+      "title": "Comparing reconstructed Lorenz states",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Numerical full-state benchmark on one orbit. Optional SciPy run. See research/findings-042.md."
     }
   ]
 }
