@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "SYM-044",
+      "title": "Finite orbit cancellation of binary evidence",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-044.md."
+    },
+    {
+      "id": "RESTORE-044",
+      "title": "Worst-case supplementary bits and fixed probes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-044.md."
+    },
+    {
+      "id": "MEMORY-044",
+      "title": "Minimum stationary transducer size for binary playback asymmetry",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-044.md."
+    },
+    {
+      "id": "TRANSFER-044",
+      "title": "Empirical frozen Lorenz transfer checks",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-044.md."
     }
   ]
 }
