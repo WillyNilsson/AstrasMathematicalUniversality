@@ -3,6 +3,7 @@
 from fractions import Fraction
 
 from diagnostics.depth import check_depth
+from diagnostics.tradeoff import check_tradeoff
 
 
 def run():
@@ -20,4 +21,4 @@ def run():
         "description": "Exact telescoping sum for n=1 through 100",
         "cases_checked": checked,
         "status": "passed",
-    }, check_depth()]
+    }, check_depth(), check_tradeoff()]
