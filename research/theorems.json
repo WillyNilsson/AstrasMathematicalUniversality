@@ -819,6 +819,69 @@
       "notes": "Applies to exact spheres and hence to simultaneous guarantees for both metrics.",
       "module": "Astra.RepeatBound",
       "declaration": "Astra.Hamming.noEarlyTenPercent27"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-STRICT",
+      "title": "Sharper lower bound for repairs in one class",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For m core positions and l remaining bits, 2m+l ≤ 2l²+3 under the single-class restriction and the price bound.",
+      "module": "Astra.TailFloor",
+      "declaration": "Astra.Hamming.ClassCover.strongLoss"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-EXACT-16",
+      "title": "The optimal single-class repair of a 16-bit core uses five bits",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Both directions in the specified model.",
+      "module": "Astra.TailFloor",
+      "declaration": "Astra.Hamming.minTail16"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-BETTER-1024",
+      "title": "A 1024-bit core needs between 33 and 40 repair bits",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Under the specified price and open-neighborhood class conditions.",
+      "module": "Astra.TailFloor",
+      "declaration": "Astra.Hamming.tailFloor1024"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-BETTER-65536",
+      "title": "A 65536-bit core needs between 257 and 275 repair bits",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Under the specified price and open-neighborhood class conditions.",
+      "module": "Astra.TailFloor",
+      "declaration": "Astra.Hamming.tailFloor65536"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-BETTER-MEGA",
+      "title": "A 1048576-bit core needs between 1025 and 1063 repair bits",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Under the specified price and open-neighborhood class conditions.",
+      "module": "Astra.TailFloor",
+      "declaration": "Astra.Hamming.tailFloor1048576"
+    },
+    {
+      "id": "HAM-SUPP-REPRICE",
+      "title": "Relabeling after scaling the palette",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The two fields used in the lift are chosen independently of those used to produce the original colors.",
+      "module": "Astra.Reprice",
+      "declaration": "Astra.Hamming.Palette.cheaper"
+    },
+    {
+      "id": "HAM-SUPP-TEN-RELABEL",
+      "title": "A shorter all-length ten-percent guarantee",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For n ≥ 135·2^109 both normalized radius-two densities are at most 11/10. The proof checks 81 intervals and all their binary dilations.",
+      "module": "Astra.RelabelTable",
+      "declaration": "Astra.Hamming.tenPercentRelabeled"
     }
   ]
 }

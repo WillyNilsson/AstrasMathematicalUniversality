@@ -30,3 +30,9 @@ public import Astra.Nested
 public import Astra.RepairOpt
 public import Astra.Repeated
 public import Astra.RepeatBound
+public import Astra.CoreNeighbors
+public import Astra.TailGaps
+public import Astra.TailCharge
+public import Astra.TailFloor
+public import Astra.Reprice
+public import Astra.RelabelTable
