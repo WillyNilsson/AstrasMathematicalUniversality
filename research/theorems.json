@@ -936,6 +936,96 @@
       "notes": "For nominal prices only. This is separate from the unrestricted lower bound from n = 26.",
       "module": "Astra.RecipeLimit",
       "declaration": "Astra.Recipe.methodCutoff"
+    },
+    {
+      "id": "HAM-SUPP-CARRY",
+      "title": "A coloring that expands one component of the alphabet",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The second component has arbitrary positive size and passes through each direction unchanged.",
+      "module": "Astra.Carry",
+      "declaration": "Astra.Hamming.Supply.carry"
+    },
+    {
+      "id": "HAM-SUPP-CARRY-FIELD",
+      "title": "A finite field version for any prime power",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Each prime power yields an explicit integer formula for the new width and number of colors.",
+      "module": "Astra.Carry",
+      "declaration": "Astra.Hamming.Supply.byPower"
+    },
+    {
+      "id": "HAM-SUPP-CARRY-PRICES",
+      "title": "Dyadic intervals from a partially expanded alphabet",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Two independently chosen finite fields supply the two final checks.",
+      "module": "Astra.CarryPrice",
+      "declaration": "Astra.Hamming.Supply.dilate"
+    },
+    {
+      "id": "HAM-SUPP-WEIGHT",
+      "title": "A uniform estimate on the sum of prime reciprocals in a band",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Uses the von Mangoldt divisor identity and Chebyshev's bound in Mathlib.",
+      "module": "Astra.Mangoldt",
+      "declaration": "Astra.Alphabet.sharpBand"
+    },
+    {
+      "id": "HAM-SUPP-FINE-SIEVE",
+      "title": "An elementary interval sieve with separate upper and lower errors",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Index i has cost exponent i/8. The tolerances are checked as integer inequalities and extended along a geometric tail.",
+      "module": "Astra.FineSieve",
+      "declaration": "Astra.Alphabet.Fine.squeeze"
+    },
+    {
+      "id": "HAM-SUPP-FINE-GAP",
+      "title": "A number with no prime factor at most x² in each interval of length x⁵",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For all sufficiently large dyadic x. This is a self-contained estimate of the required strength, without a claim to optimal sieve bounds.",
+      "module": "Astra.FineGap",
+      "declaration": "Astra.Alphabet.Fine.rough_gap"
+    },
+    {
+      "id": "HAM-SUPP-SPLIT-WIDTH",
+      "title": "Fit the projected coloring before choosing the final field checks",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The input coloring is dyadic. Its number of blocks is adjusted to the quotient left by a seed.",
+      "module": "Astra.SplitWidth",
+      "declaration": "Astra.Hamming.Split.colorWidth"
+    },
+    {
+      "id": "HAM-SUPP-SPLIT-COST",
+      "title": "One exact-two code of small size at every sufficiently large length",
+      "kind": "research",
+      "status": "verified",
+      "notes": "If x is a sufficiently large power of two and n ≥ 128 x²⁰, the denominator parameter B satisfies x²(n+1) ≤ (x²+50)B.",
+      "module": "Astra.SplitRate",
+      "declaration": "Astra.Hamming.Split.witness"
+    },
+    {
+      "id": "HAM-SUPP-EXACT-POWER",
+      "title": "A power saving in exact-distance-two density",
+      "kind": "research",
+      "status": "verified",
+      "notes": "At all sufficiently large lengths, the minimum normalized excess is O(n^(-1/10)).",
+      "module": "Astra.SplitRate",
+      "declaration": "Astra.Hamming.exactTwoPowerRate"
+    },
+    {
+      "id": "HAM-SUPP-BALL-POWER",
+      "title": "A power saving in radius-two ball density",
+      "kind": "research",
+      "status": "verified",
+      "notes": "At all sufficiently large lengths, the minimum normalized excess is O(n^(-1/10)).",
+      "module": "Astra.SplitRate",
+      "declaration": "Astra.Hamming.ballTwoPowerRate"
     }
   ]
 }

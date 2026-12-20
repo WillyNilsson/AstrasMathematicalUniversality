@@ -38,3 +38,4 @@ public import Astra.Reprice
 public import Astra.RelabelTable
 public import Astra.RecipeLift
 public import Astra.RecipeLimit
+public import Astra.SplitRate
