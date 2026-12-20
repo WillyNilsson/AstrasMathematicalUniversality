@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "COST-048",
+      "title": "Two-state edge circulation scores",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-048.md."
+    },
+    {
+      "id": "GLUE-048",
+      "title": "Ternary directional views and a joint four-cycle obstruction",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-048.md."
+    },
+    {
+      "id": "IDENT-048",
+      "title": "Minimal realization similarity and hidden parameter ambiguity",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-048.md."
+    },
+    {
+      "id": "SWAP-048",
+      "title": "Simultaneous permutation contrast completion at length two",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-048.md."
     }
   ]
 }
