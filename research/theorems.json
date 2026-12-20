@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "SECTION-024",
+      "title": "A section criterion for zero loss on all scalar targets",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For finite real linear menus, each target admits an optimal shortest design iff the symmetric convex hull intersects each row-generated subspace in the symmetric hull of the rows it contains. See research/partition-024.md."
+    },
+    {
+      "id": "DEPTH-024",
+      "title": "Forced doubling on a wider depth window",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For q=ceil(B/d) ≥ 2, h=ceil(log2 q), N=2^h and B>3Nd/4, every spanning design of size h+1 at cap B+d is a seed and h doubles. Separately, d ≥ N−1 guarantees relative loss below 2 for real splits. See research/partition-024.md."
+    },
+    {
+      "id": "PARTITION-024",
+      "title": "Balanced partitions determine the comparison budget curve",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "On complete finite metric menus with normalized differences and nonzero zero-sum masses, the optimal factor at budget k equals the least total block transport cost among balanced partitions with at least n−k blocks. See research/partition-024.md."
     }
   ]
 }
