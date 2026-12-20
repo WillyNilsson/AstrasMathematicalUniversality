@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "theorems": [
+    {
+      "id": "INFRA-001",
+      "title": "Natural-number addition commutes",
+      "kind": "infrastructure",
+      "status": "verified",
+      "module": "Astra.Infrastructure",
+      "declaration": "Astra.Infrastructure.addition_commutes",
+      "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    }
+  ]
+}
