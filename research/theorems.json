@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "WINDOW-045",
+      "title": "Reversal test through length 2d minus 2",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-045.md."
+    },
+    {
+      "id": "RANK-045",
+      "title": "Rank two at maximal reversal delay",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-045.md."
+    },
+    {
+      "id": "DELAY-045",
+      "title": "Sharp binary delay with reversible hidden transitions",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-045.md."
+    },
+    {
+      "id": "LIFT-045",
+      "title": "Reversible two-sided path realization of directed readings",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-045.md."
     }
   ]
 }
