@@ -2,6 +2,7 @@
 
 from fractions import Fraction
 from diagnostics.hamming import check_hamming
+from diagnostics.check52 import check52
 
 
 def run():
@@ -19,4 +20,4 @@ def run():
         "description": "Exact telescoping sum for n=1 through 100",
         "cases_checked": checked,
         "status": "passed",
-    }, check_hamming()]
+    }, check_hamming(), check52()]

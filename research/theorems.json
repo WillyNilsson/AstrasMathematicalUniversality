@@ -108,6 +108,34 @@
       "module": "Astra.Growth",
       "declaration": "Astra.Hamming.thresholdGrowth",
       "notes": "The length threshold is bounded by an exponential of a polynomial in the accuracy parameter."
+    },
+    {
+      "id": "SPAN-052",
+      "title": "Minimum witness span and consecutive flattening ranks",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-052.md."
+    },
+    {
+      "id": "COVER-052",
+      "title": "Pair covers for delayed deterministic hiding",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-052.md."
+    },
+    {
+      "id": "FEED-052",
+      "title": "Fixed and feedback binary address experiments",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-052.md."
+    },
+    {
+      "id": "VALUE-052",
+      "title": "Policy-constrained total variation",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-052.md."
     }
   ]
 }
