@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "TANGENT-029",
+      "title": "Tangent obstruction for a split quartic parameter",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For D=pq=a²−2b² with distinct primes 1 modulo 8 that are quadratic residues at each other, (a/p)=−1 obstructs a rational point on 2y²=x⁴−D. Example 6497 passes the previous test. See research/bridge-029.md."
+    },
+    {
+      "id": "EVAL-029",
+      "title": "Explicit Brauer evaluations on the quartic",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For the tangent hypotheses the quaternion (p, ax²−2by−D) extends to the curve. It evaluates constantly, trivially away from p and at p with sign (a/p). See research/bridge-029.md."
+    },
+    {
+      "id": "PARITY-029",
+      "title": "A comparison through the Brauer sum",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Constant local evaluation bits supported on r ≥ 2 chosen places define a class on the simplex boundary in reduced degree r−2. Its value is the sum bit. See research/bridge-029.md."
+    },
+    {
+      "id": "PAIRING-029",
+      "title": "A candidate explicit Cassels–Tate partner for D=6497",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For D=6497, the quadratic character of 73 times the tangent divisor class is proposed to represent a locally trivial 2-torsion partner pairing to 1/2 with the curve class. Requires local duality and the homogeneous-space definition. See research/bridge-029.md."
     }
   ]
 }
