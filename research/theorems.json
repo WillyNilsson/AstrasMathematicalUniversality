@@ -486,6 +486,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-070.md."
+    },
+    {
+      "id": "WORD-071",
+      "title": "Small-word recovery with guarded binomial differences",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-071.md."
     }
   ]
 }
