@@ -5,6 +5,7 @@ from diagnostics.hamming import check_hamming
 from diagnostics.check56 import check56
 from diagnostics.check57 import check57
 from diagnostics.check58 import check58
+from diagnostics.check59 import check59
 
 
 def run():
@@ -22,4 +23,4 @@ def run():
         "description": "Exact telescoping sum for n=1 through 100",
         "cases_checked": checked,
         "status": "passed",
-    }, check_hamming(), check56(), check57(), check58()]
+    }, check_hamming(), check56(), check57(), check58(), check59()]

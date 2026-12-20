@@ -192,6 +192,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-058.md."
+    },
+    {
+      "id": "SQUARE-059",
+      "title": "Reconstruction of squared minors",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-059.md."
+    },
+    {
+      "id": "TAIL-059",
+      "title": "Approximation error from a discrepancy",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-059.md."
+    },
+    {
+      "id": "BLOCK-059",
+      "title": "Alternating slot groups and rank profiles",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-059.md."
+    },
+    {
+      "id": "HINT-059",
+      "title": "Signed dependence of binary hints",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-059.md."
     }
   ]
 }
