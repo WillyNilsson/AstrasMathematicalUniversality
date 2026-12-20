@@ -34,8 +34,8 @@ The initial registry contains only an infrastructure smoke theorem and the numer
 
 | Workflow | Trigger | Evidence |
 | --- | --- | --- |
-| Research verification | Push to `main`, pull request, manual | Compilation, axiom audit, independent recheck, numerical diagnostics, notes, provenance |
-| Clean source rebuild | Monday, 04:37 UTC, manual | Fresh runner, no build or Mathlib cache, pinned dependency rebuild and identical verification procedures |
+| Research verification | Push to `main`, pull request, manual | Compilation, axiom audit, kernel replay, numerical diagnostics, notes, provenance |
+| Clean source rebuild | Monday, 04:37 UTC, manual | Fresh runner, no build or Mathlib cache, pinned dependency rebuild, independent multi-checker replay, and verification reports |
 | Literature monitor | Monday, 07:23 UTC, manual, changes to search configuration | JSON and Markdown of candidate papers plus source coverage |
 
 Find reports in [GitHub Actions](https://github.com/WillyNilsson/AstrasMathematicalUniversality/actions). Each successful verification artifact includes the commit, toolchain, lockfile, Python version, theorem audit, numerical results and generated notes. Literature reports are also uploaded when individual sources fail, preserving partial results and explicitly recording failures. Artifacts remain available for 90 days under GitHub's retention policy.

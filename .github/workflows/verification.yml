@@ -28,12 +28,12 @@ jobs:
           lint: 'false'
           use-github-cache: 'false'
           use-mathlib-cache: 'true'
-      - name: Install sandbox for independent proof replay
-        run: sudo apt-get update && sudo apt-get install -y bubblewrap
       - name: Compile and audit proofs
         run: python3 scripts/verify.py
-      - name: Independently recheck compiled proofs
-        run: lake check --paranoid --json > .research-build/independent-check.json
+      - name: Replay compiled proofs through the Lean kernel
+        run: |
+          lake env leanchecker Astra
+          echo "Lean kernel replay passed for Astra" > .research-build/kernel-check.txt
       - name: Run numerical diagnostics
         run: python3 scripts/numerics.py
       - name: Generate manuscript notes and provenance
@@ -47,7 +47,7 @@ jobs:
         with:
           name: research-verification
           path: |
-            .research-build/independent-check.json
+            .research-build/kernel-check.txt
             .research-build/theorems.json
             .research-build/numerics.json
             .research-build/research-notes.md

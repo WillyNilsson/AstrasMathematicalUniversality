@@ -6,4 +6,4 @@
 - Record exact assumptions and limitations. Do not silently strengthen theorem statements or claim priority or novelty without literature review.
 - Make numerical research reproducible: deterministic inputs, explicit tolerances, meaningful failure conditions, and case counts. Treat numerical evidence as separate from proof.
 - Use real bibliographic metadata from the literature monitor or primary publications. Confirm cited papers support the claims they accompany.
-- Run `lake check --paranoid` for independent verification and retain dependency pins. Do not edit generated audit artifacts to promote a claim.
+- Run `lake env leanchecker Astra` for routine kernel replay, use `lake check --paranoid` in the clean-source workflow for independent verification, and retain dependency pins. Do not edit generated audit artifacts to promote a claim.
