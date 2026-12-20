@@ -2,6 +2,9 @@
 
 from fractions import Fraction
 
+from diagnostics.check_motion40 import check_motion40
+from diagnostics.crosscheck40 import check_crosscheck40
+
 
 def run():
     # Compare independently calculated exact sums on a fixed range.
@@ -18,4 +21,4 @@ def run():
         "description": "Exact telescoping sum for n=1 through 100",
         "cases_checked": checked,
         "status": "passed",
-    }]
+    }, check_motion40(), check_crosscheck40()]

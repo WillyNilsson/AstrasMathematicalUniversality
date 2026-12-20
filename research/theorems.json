@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "BUDGET-040",
+      "title": "Minimum detector dimension under packet faults",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Uses v39 trace description with sufficient field size for interpolation. See research/findings-040.md."
+    },
+    {
+      "id": "WIDTH-040",
+      "title": "Sharp scalar recovery via compatible records",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Fixed measurements with norm-bounded errors, replacements and erasures. See research/findings-040.md."
+    },
+    {
+      "id": "POWER-040",
+      "title": "Nonlinear dynamics with odd powers",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Odd exponents and unrestricted real states in the specified system. See research/findings-040.md."
+    },
+    {
+      "id": "MOTION-040",
+      "title": "Optimal integer times for velocity recovery",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Bounded sensor errors with one arbitrary fault in the benchmark. Independent exact vertex calculation. See research/findings-040.md."
     }
   ]
 }
