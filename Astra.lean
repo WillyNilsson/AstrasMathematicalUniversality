@@ -22,3 +22,9 @@ public import Astra.FieldLines
 public import Astra.LineLift
 public import Astra.Tune
 public import Astra.TunedRate
+public import Astra.CoreClass
+public import Astra.TwoColors
+public import Astra.GrayColors
+public import Astra.GrayClass
+public import Astra.Nested
+public import Astra.RepairOpt

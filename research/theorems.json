@@ -702,6 +702,96 @@
       "notes": "All lengths, excess O(log log n / log n), transfers the same exact cover.",
       "module": "Astra.TunedRate",
       "declaration": "Astra.Hamming.ballTwoRate"
+    },
+    {
+      "id": "HAM-SUPP-CONCENTRATION",
+      "title": "An exact-two cover cannot concentrate arbitrarily on a single core class",
+      "kind": "research",
+      "status": "verified",
+      "notes": "An open-neighborhood class is allowed to change with the tail. The inequality bounds the number of centers in it, without assuming all lie there.",
+      "module": "Astra.CoreClass",
+      "declaration": "Astra.Hamming.CoreClass.concentration"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-LOWER",
+      "title": "Lower bound on the number of repair bits in the core class model",
+      "kind": "research",
+      "status": "verified",
+      "notes": "If every center belongs to one open-neighborhood class per tail, at price 2·2^n/m^2 or less, then l(l+1) ≥ m.",
+      "module": "Astra.CoreClass",
+      "declaration": "Astra.Hamming.CoreClass.repairLower"
+    },
+    {
+      "id": "HAM-SUPP-NEST",
+      "title": "A two-flip coloring as the repair for a larger two-flip coloring",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Puncturing l+1 bits to l permits an extra step on the zero Gray coordinate. The enlarged coloring partitions the cube into exact covers.",
+      "module": "Astra.Nested",
+      "declaration": "Astra.Hamming.TwoColors.nest"
+    },
+    {
+      "id": "HAM-SUPP-SMALLER",
+      "title": "A 1064-bit exact-two coloring and a cover in the core class model",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Collects one of the two repair steps from the Gray core, with the 41-column certificate.",
+      "module": "Astra.Nested",
+      "declaration": "Astra.Hamming.smaller1064"
+    },
+    {
+      "id": "HAM-SUPP-PRICE-1064",
+      "title": "Finite density bounds at 1064 bits",
+      "kind": "research",
+      "status": "verified",
+      "notes": "At most 141379/131072 for exact spheres and 566581/524288 for balls.",
+      "module": "Astra.Nested",
+      "declaration": "Astra.Hamming.price1064"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-1024",
+      "title": "The least repair length on 1024 core bits lies between 32 and 40",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The bounds concern a single core class per tail with the specified size limit.",
+      "module": "Astra.RepairOpt",
+      "declaration": "Astra.Hamming.minTail1024"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-65536",
+      "title": "Between 256 and 275 repair bits on a 65536-bit core",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The upper bound uses the 276-bit exact-two coloring with 15-bit labels. Restricted model.",
+      "module": "Astra.RepairOpt",
+      "declaration": "Astra.Hamming.minTail65536"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-MEGA",
+      "title": "Between 1024 and 1063 repair bits on a 1048576-bit core",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The upper bound uses the 1064-bit exact-two coloring with 19-bit labels. Restricted model.",
+      "module": "Astra.RepairOpt",
+      "declaration": "Astra.Hamming.minTail1048576"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-BOUND",
+      "title": "Two-sided finite estimates on the least number of repair bits",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For m=(2^(2j+2))^2, between the square root of m and that value plus 3·2^j minus two. Restricted model.",
+      "module": "Astra.RepairOpt",
+      "declaration": "Astra.Hamming.minTailSquare"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-LIMIT",
+      "title": "Asymptotically least repair cost along square core lengths",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The ratio of minimum tail length to the square root of the core length tends to one along m=2^(4j+4). This is a result for the specified class of designs.",
+      "module": "Astra.RepairOpt",
+      "declaration": "Astra.Hamming.minTailLimit"
     }
   ]
 }
