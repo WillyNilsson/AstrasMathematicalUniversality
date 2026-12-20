@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "RADIUS-025",
+      "title": "Common worst replies and adaptive minimax error",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For a real linear target and sensors with symmetric central fibers containing every ambiguous half-difference, adaptive and fixed optimal errors agree at every finite budget. See research/radius-025.md."
+    },
+    {
+      "id": "POWER-025",
+      "title": "Radial power sensors and linear minimax recovery",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For unconstrained real inputs, linear targets and Euclidean errors, a sensor ||Ax||^(p−1)Ax at error ε, p ≥ 1, contributes the same minimax constraint as Ax at error ε^(1/p). See research/radius-025.md."
+    },
+    {
+      "id": "BLOCK-025",
+      "title": "Bounded shortest-budget loss under polynomial precision allowance",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For real depth splits, q=ceil(B/d) ≥ 2, h=ceil(log2 q), b=min(h,floor(log2(d+1))), ℓ=ceil(h/b)−1, the relative loss at shortest budget is bounded by 2·4^ℓ. This gives a constant for d ≥ q^α for each fixed α > 0. See research/radius-025.md."
     }
   ]
 }
