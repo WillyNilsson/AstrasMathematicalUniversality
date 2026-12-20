@@ -2,6 +2,8 @@
 
 from fractions import Fraction
 
+from diagnostics.distance35 import check_distance35
+
 
 def run():
     # Compare independently calculated exact sums on a fixed range.
@@ -18,4 +20,4 @@ def run():
         "description": "Exact telescoping sum for n=1 through 100",
         "cases_checked": checked,
         "status": "passed",
-    }]
+    }, check_distance35()]

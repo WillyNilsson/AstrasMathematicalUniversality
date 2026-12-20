@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "DISTANCE-035",
+      "title": "Sharp damage thresholds for unlabelled depth histograms",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Uniform over known sizes with all line probes, independent damage per depth. See research/distance-035.md."
+    },
+    {
+      "id": "CALIBRATE-035",
+      "title": "Recovering pairing entries using orthogonal reference modules",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Assumes access to labelled graph subgroup reductions and image sizes. See research/distance-035.md."
+    },
+    {
+      "id": "MODULE-035",
+      "title": "Finite-length modules and homology measurements",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "DVR with finite residue field. Degreewise reconstruction cannot distinguish all chain maps. See research/distance-035.md."
     }
   ]
 }
