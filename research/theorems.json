@@ -136,6 +136,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-056.md."
+    },
+    {
+      "id": "SEARCH-057",
+      "title": "Supervised partition rediscovery",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-057.md."
+    },
+    {
+      "id": "LABEL-057",
+      "title": "Classification of equivalent copy partitions",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-057.md."
+    },
+    {
+      "id": "SIDE-057",
+      "title": "Intermediate norms from feedback channels",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-057.md."
+    },
+    {
+      "id": "WIDTH-057",
+      "title": "Cut ranks with overlapping directions",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-057.md."
     }
   ]
 }
