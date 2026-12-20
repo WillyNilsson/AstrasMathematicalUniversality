@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "ARROW-043",
+      "title": "Directional divergence through a sensor",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Finite common support. Accuracy bound requires reversal-compatible observations. See research/findings-043.md."
+    },
+    {
+      "id": "HIDDEN-043",
+      "title": "Preparation and memory controls",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Reversible ring and noisy delayed copy with specified playback. See research/findings-043.md."
+    },
+    {
+      "id": "FOLD-043",
+      "title": "Loss of direction under hidden global sign",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Independent biased steps. Distinguish conditional entropy from directional divergence. See research/findings-043.md."
+    },
+    {
+      "id": "LORENZ-043",
+      "title": "Single-coordinate Lorenz observers",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Bounded continuous histories. Finite noisy playback tests are empirical only. See research/findings-043.md."
     }
   ]
 }
