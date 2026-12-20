@@ -1,6 +1,7 @@
-"""Deterministic infrastructure diagnostic; add research experiments here."""
+"""Deterministic infrastructure and research diagnostics."""
 
 from fractions import Fraction
+from diagnostics.hamming import check_hamming
 
 
 def run():
@@ -18,4 +19,4 @@ def run():
         "description": "Exact telescoping sum for n=1 through 100",
         "cases_checked": checked,
         "status": "passed",
-    }]
+    }, check_hamming()]

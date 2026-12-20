@@ -2,6 +2,14 @@
 
 Research infrastructure for formal mathematical proofs, reproducible computations, and literature review.
 
+## Asymptotically optimal binary Hamming coverings at every length
+
+[Read the paper](paper/hamming.pdf) · [Lean statements](Astra/Statements.lean) · [Proof guide and literature checks](research/hamming.md) · [Attribution](NOTICE.md)
+
+For each fixed positive radius, both the minimum exact-sphere density and the minimum ball density tend to one as the binary word length tends to infinity through all integers. Centers are unrestricted. The expanded statements are `Astra.Hamming.exactAllLengths` and `Astra.Hamming.ksv`. The latter is the limsup conjecture in Krivelevich, Sudakov and Vu (2003). The full ball limit is in [Limits.lean](Astra/Limits.lean). [Rate.lean](Astra/Rate.lean) gives quantitative bounds for both problems.
+
+The proof adapts Guillaume Baud’s Lean code and the direct argument of the AI research draft linked in the attribution notice. Lean checks the mathematical statements. Priority and interpretation require separate evaluation.
+
 ## Verification
 
 The project pins Lean **4.37.1**, Mathlib **4.37.1**, and every transitive Lake dependency in `lake-manifest.json`. Python scripts use the standard library only (CI uses Python 3.12.8).
@@ -28,7 +36,7 @@ The axiom policy permits `propext`, `Classical.choice`, and `Quot.sound` (ordina
 4. Add supporting experiments to [`diagnostics/checks.py`](diagnostics/checks.py). Fix seeds for randomized tests, record explicit tolerances and case counts, and use exact arithmetic where possible. Failed diagnostics must raise or return a failed status. These experiments provide computational evidence with a distinct status from formal proof.
 5. Generate notes with `python3 scripts/manuscript.py`. Research results include Lean statements, source paths and axiom dependencies. Infrastructure demonstrations are listed separately. Output is written to `.research-build/research-notes.md`.
 
-The initial registry contains only an infrastructure smoke theorem and the numerical program contains an exact-arithmetic smoke diagnostic. Actual mathematical claims and research-specific experiments can be added as they are developed.
+The registry separates the infrastructure smoke test from the Hamming results. The diagnostics include an exact-arithmetic test and exhaustive small checks of the transfer and repair lemmas.
 
 ## Automated research services
 

@@ -1,9 +1,8 @@
 {
   "queries": [
-    {"label":"Worst density", "query":"asymptotic density covering codes","arxiv_query":"all:\"covering codes\" AND all:density"},
-    {"label":"Hamming coverings", "query":"asymptotically optimal binary Hamming coverings","arxiv_query":"(all:\"covering codes\" OR all:\"Hamming coverings\") AND (all:radius OR all:asymptotic)"},
-    {"label":"Covering codes with improved density", "query":"covering codes Krivelevich Sudakov Vu","arxiv_query":"all:\"covering codes\" AND all:Krivelevich"}
+    {"label": "Mathematical universality", "query": "mathematical universality", "arxiv_query": "all:universality AND (cat:math.* OR cat:math-ph)"},
+    {"label": "Universality theorems", "query": "universality theorem", "arxiv_query": "all:universality AND all:theorem AND (cat:math.* OR cat:math-ph)"}
   ],
-  "lookback_days": 730,
-  "results_per_query": 35
+  "lookback_days": 90,
+  "results_per_query": 15
 }

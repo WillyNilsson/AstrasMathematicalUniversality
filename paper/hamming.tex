@@ -1,0 +1,448 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[scaled=.89]{helvet}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage[letterpaper,top=1.05in,bottom=1.08in,left=1.13in,right=1.13in,headheight=15pt]{geometry}
+\usepackage{microtype,amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage{fancyhdr,xcolor,xurl}
+\definecolor{blueink}{HTML}{153857}
+\definecolor{teal}{HTML}{006660}
+\usepackage[pdfencoding=auto,colorlinks=true,linkcolor=blueink,citecolor=teal,urlcolor=teal,
+  pdftitle={Asymptotically optimal binary Hamming coverings at every length},
+  pdfauthor={Willy Nilsson},pdfsubject={Combinatorics, coding theory, formal proof}]{hyperref}
+\newcommand{\F}{\mathbb F}
+\newcommand{\E}{\mathbb E}
+\newcommand{\N}{\mathbb N}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\T}{\mathcal T}
+\newcommand{\Kball}{K_{\le}}
+\newcommand{\Ksph}{K_{=}}
+\newcommand{\rball}{\rho_{\le}}
+\newcommand{\rsph}{\rho_{=}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\proofroot}{https://github.com/WillyNilsson/AstrasMathematicalUniversality}
+\newcommand{\proofsha}{1ef880bc19f2eaf11bf16ea9a3f9e82460e5bca9}
+\newcommand{\modulelink}[1]{\href{\proofroot/blob/\proofsha/Astra/#1.lean}{\code{#1}}}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{blueink}Willy Nilsson}
+\fancyhead[R]{\small\sffamily\color{blueink}Binary Hamming coverings at every length}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.4em}
+\allowdisplaybreaks[1]
+\widowpenalty=9000\clubpenalty=9000
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+  {\LARGE\bfseries\color{blueink} Asymptotically optimal binary Hamming\\[3pt]
+   coverings at every length\par}
+  \vspace{.9em}
+  {\large Willy Nilsson\par}
+  \vspace{.3em}
+  {\small 20 December 2026\par}
+\end{center}
+\begin{abstract}
+For each fixed positive integer $r$, we prove that the binary cube of dimension $n$ can be covered by $(1+o(1))2^n/\binom nr$ spheres of exact radius $r$ as $n$ runs through all sufficiently large integers. The corresponding minimum covering density for balls tends to one, proving Conjecture 1.1 of Krivelevich, Sudakov and Vu. The centers are unrestricted. We allow a syndrome to be the sum of one target and $r$ distinct indexed columns. Varying the number of targets absorbs the rounding of the syndrome space to a power of two. A finite-field construction covers almost all syndromes, and a short reserve of coordinates covers every exception. Both excess densities are $O_r((\log n)^{-1/((3r+8)(r+1))})$. The proof is formalized in Lean 4.
+\end{abstract}
+
+\section{The covering problem}\label{sec:problem}
+
+How many guesses suffice if the unknown word is binary and one guess has to be wrong in exactly $r$ positions? Each guess accounts for $\binom nr$ words. Even if the guesses overlap very little on average, a single uncovered word makes the list fail. We show that the counting bound is asymptotically sharp with no exceptions among the words and no gaps among the large lengths.
+
+Let $Q_n=\F_2^n$ and $d(x,c)=\card{\{i:x_i\ne c_i\}}$. For $n\ge r\ge1$ put
+\[
+  \Ksph(n,r)=\min\{\card C:C\subseteq Q_n,\quad
+     \forall x\in Q_n\ \exists c\in C,\ d(x,c)=r\}.
+\]
+Define $\Kball(n,r)$ by replacing equality by $d(x,c)\le r$. The word $x$ may itself be a center. In the exact problem it still needs a witness at distance $r$. Write
+\[
+ B(n,r)=\sum_{j=0}^r\binom nj,\qquad
+ \rsph(n,r)=\frac{\Ksph(n,r)\binom nr}{2^n},\qquad
+ \rball(n,r)=\frac{\Kball(n,r)B(n,r)}{2^n}.
+\]
+Both densities are at least one by counting incidences with centers.
+
+\begin{theorem}\label{thm:main}
+For every fixed integer $r\ge1$, let $d_r=(3r+8)(r+1)$. As $n\to\infty$ through the integers,
+\[
+ \rsph(n,r)=1+O_r\big((\log n)^{-1/d_r}\big),\qquad
+ \rball(n,r)=1+O_r\big((\log n)^{-1/d_r}\big).
+\]
+In particular $\limsup_{n\to\infty}\rball(n,r)=1$.
+\end{theorem}
+
+The following finite statement supplies one set of centers for both upper bounds. The threshold $N_r(u)$ is given in \eqref{eq:threshold}. All powers and coefficients in that threshold are explicit.
+\begin{theorem}\label{thm:finite}
+For integers $r,u\ge1$ and every $n\ge N_r(u)$ there is an exact radius-$r$ cover $C\subseteq Q_n$ with
+\begin{equation}\label{eq:fin}
+ u^{2r+1}(n+r)^r\card C\ \le\ (u+4)^{2r+1}r!\,2^n .
+\end{equation}
+For an explicit constant $C_r$ independent of $u$, one has $N_r(u)\le 2^{C_r u^{d_r}}$.
+\end{theorem}
+
+\subsection{Which asymptotic question?}
+
+Krivelevich, Sudakov and Vu \cite[Conjecture 1.1]{KSV} ask whether the worst asymptotic binary ball density $\mu^*(r)=\limsup_n\rball(n,r)$ equals one for every fixed $r$. They refer to Chapter~12 of Cohen, Honkala, Litsyn and Lobstein \cite{CHLL}. The radius-one case is due to Kabatyanskii and Panchenko \cite{KP}, as recorded in \cite[Introduction]{Ellis}. Ellis studies the additional constraint of normality. The recursive bound of \cite{KSV} for general $r$ was sharpened for $r\ge6$ by Shapiro \cite[Corollary 1.2]{Shapiro}, who also treats other alphabet sizes. We work only over the binary alphabet.
+
+Green \cite[Problem 40 and comments]{Green} distinguishes linear codes, unrestricted codes, and the requirement to handle every length. For the unrestricted radius-two subsequence result he cites Struik \cite{Struik}. More recently, Baud's Lean proof \cite{Baud} establishes density one in the \emph{liminf} for linear codes at each fixed radius. The manuscript \cite{Labels} studies the linear problem, prescribes the allowed labels of summands in Theorem~6.1 and asks about unrestricted centers at all lengths in its concluding section.
+
+The quantifier on the length matters. A linear code of codimension $j$ has density $B(n,r)/2^j$. The counting bound forces $2^j\le B(n,r)$. For example, take $n$ just before $B(n,r)$ first reaches $2^\ell$. Since $B(n+1,r)/B(n,r)\to1$, the linear density there is at least $2-o(1)$. This obstruction uses only integrality of the codimension. It explains why simply padding a good sequence of linear codes can lose a constant factor.
+
+\subsection{How the construction avoids the rounding loss}
+
+We replace a single syndrome by a set of allowable target syndromes. We can then vary the number of targets while keeping the number of bit positions fixed. At the core of the argument are $m$ column positions and $s$ target positions. With $M=\binom mr$, the number of allowed supports is $sM$. If a row space has size $P$ and each row needs about $q$ supports, the relevant ratio is
+\[
+                  \frac{sM}{qP}.
+\]
+We choose a power of two $P$ on the scale $mM/q$. Increasing $s$ by one now moves the ratio by only $O(1/m)$. The challenge is to realize nearly all those representations at the correct cost, with columns shared across many rows.
+
+The direct argument of \cite[Comment 2]{Draft} combines this choice with a construction by disjoint supports and hyperplanes. We adapt the finite counting and linear algebra in \cite{Baud}. Related constructions appear in \cite[Sections 3--4]{Labels} and, for matched pairs in a different problem, in \cite[Lemma 3.1]{Ruler}. We prove the required estimates below, without using the prescribed-label theorem. In particular we keep separate parameters for the excess cost and for the fraction missed. The latter must be much smaller to pay for the reserve.
+
+\section{From partial representations to exact covers}\label{sec:transfer}
+
+All groups used for syndromes are finite vector spaces over $\F_2$. Let $c_i\in G$ be columns indexed by a finite set $I$, and let $T,E\subseteq G$. We say that these data \emph{represent outside $E$} if
+\begin{equation}\label{eq:generate}
+  \forall g\in G\setminus E\quad
+  \exists\, t\in T,\ A\subseteq I,\quad
+  \card A=r,\qquad g=t+\sum_{i\in A}c_i .
+\end{equation}
+Column values may be zero or repeat. Distinct indices are essential. The set $E$ is allowed to contain represented elements.
+
+\begin{lemma}[Translation]\label{lem:shift}
+Suppose \eqref{eq:generate} holds with $E=\varnothing$ and $\card I\le n$. There is an exact radius-$r$ cover of $Q_n$ of size at most $2^n\card T/\card G$.
+\end{lemma}
+\begin{proof}
+Embed $I$ in the $n$ coordinates and fill remaining columns with zero. Put $Hx=\sum_i x_i c_i$. For a shift $w\in G$ take $C_w=\{x:Hx-w\in T\}$. Apply \eqref{eq:generate} to $Hx-w$ and flip the bits indexed by $A$. The new word has syndrome $w+t$, since the two copies of the column sum cancel. Thus every shift gives an exact cover. For each fixed $x$, exactly $\card T$ shifts put $x$ in $C_w$. Summing first over $x$ gives the asserted average, even if $H$ is far from surjective.
+\end{proof}
+
+\begin{lemma}[Reserve]\label{lem:reserve}
+Let $v=2^d$ with $d\ge0$. If \eqref{eq:generate} holds and $\card I+rv\le n$, then some exact cover $C$ satisfies
+\begin{equation}\label{eq:reserve}
+  \frac{\card C}{2^n}\le
+  \frac{\card T}{\card G}+\frac{\card E}{\card G\,v^r}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Put $W=(\F_2^d)^r$. In $G\times W$ use the columns $(c_i,0)$ and $r$ new blocks, one for each factor of $W$. Block $j$ has a column for every vector of $\F_2^d$, supported in factor $j$. For any $z\in W$ we obtain $(0,z)$ by choosing precisely one column from every block, using its zero column if $z_j=0$. Even $z=0$ uses $r$ distinct positions.
+
+Take the new target set
+\[
+  S=(T\times W)\ \cup\ (E\times\{0\}).
+\]
+For $(g,z)$ with $g\notin E$, use $(t,z)$ and the primary columns in \eqref{eq:generate}. If $g\in E$, use $(g,0)$ and the $r$ reserve positions. Lemma~\ref{lem:shift} and $\card S\le \card T v^r+\card E$ give \eqref{eq:reserve}.
+\end{proof}
+
+The use of a second block for exceptional words has a precedent in the product construction of \cite[Section III]{KSV}. Here both cases give exact distance, and a single translation controls the total size.
+
+\section{An almost-cover with two error parameters}\label{sec:almost}
+
+Fix integers $r\ge1$ and $a\ge u\ge1$. The main term will have relative error of order $1/u$, and we can make the exceptional fraction as small as $2/a$. Define
+\begin{align}
+ b&=r+1,\qquad L=4\cdot 2^{b+r},\qquad
+ F=2au^2L+3a+b+1,\qquad q=2^{1+\lfloor\log_2 F\rfloor}, \label{eq:field}\\
+ D&=1+4a+2q+2r+(u+1)r+4auL^2b^2q,\qquad
+ k_0=Dq^{2\lfloor(qD)^b/q\rfloor} . \label{eq:cutoff}
+\end{align}
+The large cutoff allows the dimension of an auxiliary space to be chosen uniformly over a full interval of possible block counts.
+
+\begin{proposition}\label{prop:primary}
+For every integer $k\ge k_0$ there exist $G,(c_i)_{i\in I},T,E$ as in \eqref{eq:generate} with
+\begin{equation}\label{eq:price}
+ \card I\le k,\qquad
+ \frac{k^r\card T}{r!\card G}\le (1+2/u)^{r+1},\qquad
+ \frac{\card E}{\card G}\le\frac{2}{a}.
+\end{equation}
+\end{proposition}
+We first choose the integer parameters. We then construct representations of almost all syndromes using these parameters, and finally compute the cost.
+
+\subsection{Tuning the number of targets}\label{sec:tune}
+
+Put $h=\floor{\log_q(k/D)}$ and $m=\floor{k/q^h}$. Then
+\begin{equation}\label{eq:m}
+ D\le m<qD,\qquad m q^h\le k<(m+1)q^h,\qquad
+ h\ge2\floor{(qD)^b/q}.
+\end{equation}
+Indeed, $Dq^h\le k<Dq^{h+1}$, and the last bound follows from $k\ge k_0$. With $M=\binom mr$, let $P$ be the largest power of two at most $mM/(2q)$. This is possible since $m\ge 2q$ and $m\ge2r$. Choose
+\[
+  s=\ceil{\frac{(u+1)qP}{uM}},\qquad N=sM,\qquad J=\binom{m+s}{b}.
+\]
+We will use
+\begin{align}
+ &2qP\le mM<4qP,\qquad h\ge2P,\qquad s\le m, \label{eq:loadA}\\
+ &(1+1/u)qP\le N\le (1+2/u)qP,\qquad J\le LqP. \label{eq:loadB}
+\end{align}
+For the dimension, $qP\le m^b$ and \eqref{eq:m} suffice. The lower bound on $mM$ gives $s\le m$, and its upper bound with $m\ge4u$ gives $M\le qP/u$. This last inequality absorbs the ceiling in $s$. Finally,
+\[
+ r!M\ge(m+1-r)^r\ge (m/2)^r,\qquad
+ J\le (2m)^b/r!\le 2^{b+r}mM\le LqP .
+\]
+This choice of $s$ corrects for both the dyadic rounding of $P$ and the truncation to $m$ whole blocks. In particular $k$ need not be close to a power of $q$.
+
+\subsection{Disjoint supports in most rows}\label{sec:balance}
+
+Take $m$ column positions and $s$ disjoint target positions. An edge is a set of $r$ column positions together with one target position. There are $N$ edges among the $J$ possible $b$-subsets of the positions. Let $Y$ be a binary vector space of size $P$. Label each position $i$ by $g_i\in Y$. The row of an edge $e$ is the sum $\sum_{i\in e}g_i$.
+
+\begin{lemma}\label{lem:balance}
+Labels can be chosen so that all but at most $P/a$ rows contain $q$ pairwise disjoint edges.
+\end{lemma}
+\begin{proof}
+Choose the labels independently and uniformly. In row $y$ let $Z_y$ count edges and $c_y$ count ordered pairs of distinct intersecting edges. Deleting each edge which meets another in the same row leaves at least $Z_y-c_y$ mutually disjoint edges. Call a row bad if fewer than $q$ survive. Set $\Delta=N-qP$, so $\Delta\ge qP/u>0$. For each row,
+\begin{equation}\label{eq:loss}
+ \Delta^2\,\mathbf 1_{\{y\text{ bad}\}}
+ \ \le\ (PZ_y-N)^2+2P\Delta c_y .
+\end{equation}
+Indeed in a bad row $Z_y\le q+c_y$, whence $N-PZ_y\ge\Delta-Pc_y$. Use $x^2\ge 2\Delta x-\Delta^2$ at $x=N-PZ_y$. This estimate charges only the edges lost to intersections.
+
+Two distinct edges have equal sums with probability $1/P$, by exposing all labels except one in their symmetric difference. Thus
+\[
+ \E\sum_y Z_y^2=N+N(N-1)/P,\qquad
+ \E\sum_y(PZ_y-N)^2=P(P-1)N\le P^2 J.
+\]
+Let $W_0=\binom{m+s-1}{b-1}=bJ/(m+s)$. Given a first edge, choose a shared index and a $b$-subset through it. This bounds the number of ordered distinct intersecting pairs by $JbW_0$, even after ignoring the target restriction. Hence $\E\sum_y c_y\le JbW_0/P$. Summing \eqref{eq:loss} and averaging shows that some labeling has a number $B_0$ of bad rows satisfying
+\[
+ \Delta^2 B_0\le P^2 J+2\Delta JbW_0.
+\]
+The two terms are each at most $P\Delta^2/(2a)$. In fact,
+\begin{align*}
+ 2aPJ &\le 2aLqP^2\le (qP/u)^2\le\Delta^2,\\
+ 4aJbW_0 &\le 4ab^2 L^2q^2P^2/m\le qP^2/u\le P\Delta ,
+\end{align*}
+by $q\ge2au^2L$ and $m\ge4auL^2b^2 q$. This proves the lemma.
+\end{proof}
+
+\subsection{One coordinate plane per row}\label{sec:planes}
+
+Fix a labeling from Lemma~\ref{lem:balance}. In each good row choose $q$ disjoint edges and index them bijectively by $\lambda\in\F_q$. An edge can be chosen in only one row, since its sum determines the row. Different rows may use the same positions.
+
+Use the $\F_q$-space
+\[
+ V=(\F_q^2)^Y\times\F_q^{\,bh+1-2P}.
+\]
+It has dimension $bh+1$. The last factor has dimension at least $(b-1)h+1$ by $h\ge2P$. Each row has its own plane. For a chosen edge $e$ in row $y$ with index $\lambda$, let $H_e$ be the hyperplane in which the $y$-component lies on the line
+\[
+          \ell_\lambda=\{(t,\lambda t):t\in\F_q\}.
+\]
+All other components are free. For each position $i$, let $U_i$ be the intersection of the $H_e$ with $i\in e$, taking $U_i=V$ for an empty intersection.
+
+\begin{lemma}\label{lem:span}
+Every $U_i$ has dimension at least $(b-1)h+1$. For every chosen edge $e$,
+\begin{equation}\label{eq:span}
+                       \sum_{i\in e}U_i=H_e .
+\end{equation}
+\end{lemma}
+\begin{proof}
+The last factor of $V$ is unconstrained. In each plane the factor of $U_i$ is the whole plane or one line, because the chosen edges of a row are disjoint. Moreover $U_i$ is the product of these factors. This product structure lets us decompose a prescribed vector separately in every block and then assemble the summands position by position.
+
+In the plane of $e$ all $b$ factors are the assigned line. In a different plane a free factor or two different lines give the entire plane. The only possible obstruction would put all $b$ positions on the same line in that plane. Since one edge there owns that line, this other edge contains $e$. Both have size $b$, so they coincide, contradicting their different rows.
+\end{proof}
+
+\subsection{Simultaneous expansion}\label{sec:rank}
+
+Choose independent uniform linear maps $A_i:\F_q^h\to U_i$ at all positions, by choosing the images of a basis independently. For a chosen edge $e$, consider
+\[
+  A_e:\prod_{i\in e}\F_q^h\longrightarrow H_e,\qquad
+                  (x_i)_{i\in e}\longmapsto\sum_{i\in e}A_i x_i .
+\]
+Both sides have dimension $bh$.
+
+\begin{lemma}\label{lem:rank}
+There is one choice of the maps for which at most a fraction $2/(q-1)$ of the chosen edges fail to map onto their hyperplanes.
+\end{lemma}
+\begin{proof}
+Fix $e$. For a fixed nonzero tuple $x$, let $I_x=\{i\in e:x_i\ne0\}$. For $i\in I_x$, the image $A_i x_i$ is uniform in $U_i$ by conditioning on all but one basis image with nonzero coefficient. These images are independent across $i$. Their sum is uniform on $\sum_{i\in I_x}U_i$, since the addition map onto that space has equal-size fibers.
+
+Count nonzero kernel vectors in two classes. If $I_x=e$, there are at most $q^{bh}$ tuples, each with probability $q^{-bh}$ of mapping to zero by \eqref{eq:span}. Otherwise at least one block vanishes. There are at most $bq^{(b-1)h}$ such tuples, and the sum of the active subspaces contains at least one $U_i$. Their total expected contribution is at most
+\[
+               bq^{(b-1)h}q^{-((b-1)h+1)}=b/q\le1 .
+\]
+The expected number of nonzero kernel vectors is therefore at most two. If $A_e$ fails to be onto, it has a nonzero kernel vector and hence at least $q-1$ nonzero scalar multiples in the kernel. Summing the resulting failure probabilities over edges proves the assertion. This argument uses no independence between edges.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:primary}]
+Fix maps as in Lemma~\ref{lem:rank} and put $G=Y\times V$, a binary vector space since $q$ is a power of two. Replace each position $i$ by $q^h$ indexed copies
+\[
+                        (g_i,A_i x),\qquad x\in\F_q^h.
+\]
+Copies of column positions are columns and copies of target positions give the set $T$ of target values. Thus $\card I=m q^h\le k$, $\card T\le s q^h$ and $\card G=Pq^{bh+1}$. On an edge that maps onto $H_e$ every element of $\{y\}\times H_e$ is represented. Each representation uses one target and $r$ distinct column indices, since the base positions were distinct.
+
+To count without overlap, credit each successful edge only with vectors in its hyperplane for which the first coordinate in its own plane is nonzero. Its credited part has size $(q-1)q^{bh-1}$. These parts are disjoint, since the two coordinates then determine the slope. If every chosen edge succeeded, each good row would miss a fraction $1/q$. Each failed edge forfeits a fraction $(q-1)/q^2$ of its row. There are at most $Pq$ chosen edges. Thus the set $E$ of unrepresented elements satisfies
+\[
+ \frac{\card E}{\card G}
+ \le\frac1a+\frac1q+\frac{Pq}{P}\frac{2}{q-1}\frac{q-1}{q^2}
+ =\frac1a+\frac3q\le\frac2a .
+\]
+This is an average over all rows. No uniform assertion about failure in a particular good row is needed.
+
+Finally, using $b=r+1$, \eqref{eq:m} and \eqref{eq:loadB},
+\begin{align*}
+ \frac{k^r\card T}{r!\card G}
+ &\le \frac{(m+1)^r s}{r!qP}
+ \le \left(\frac{m+1}{m+1-r}\right)^r\frac{sM}{qP}
+ \le (1+2/u)^{r+1}.
+\end{align*}
+For the last step use $u(m+1)\le(u+2)(m+1-r)$, which follows from $m\ge(u+1)r$. This accounts for any unused part of the length budget.
+\end{proof}
+
+\section{Completion and rate}\label{sec:completion}
+
+\begin{proof}[Proof of Theorem~\ref{thm:finite}]
+Choose
+\begin{equation}\label{eq:threshold}
+        a=u(8ur)^r,\qquad N_r(u)=2ur+2k_0,
+\end{equation}
+where $k_0$ is defined by \eqref{eq:field}--\eqref{eq:cutoff} with this $a$. Suppose $n\ge N_r(u)$. Take $v$ to be the largest power of two at most $n/(2ur)$ and put $k=n-rv$. Then
+\[
+  2urv\le n<4urv,\qquad k\ge n/2\ge k_0,\qquad
+  \frac{n+r}{k}\le 1+\frac2u,\qquad \frac{n+r}{v}\le 8ur .
+\]
+In fact $u(rv+r)\le 2urv\le n\le2k$ and $r\le n$.
+
+Apply Proposition~\ref{prop:primary} to $k$ and Lemma~\ref{lem:reserve} with this $v$. The normalized size of the resulting cover satisfies
+\begin{align}
+ \frac{(n+r)^r\card C}{r!\,2^n}
+ &\le \left(\frac{n+r}{k}\right)^r
+       \frac{k^r\card T}{r!\card G}
+  +\left(\frac{n+r}{v}\right)^r\frac{\card E}{r!\card G} \notag\\
+ &\le (1+2/u)^{2r+1}+\frac{2(8ur)^r}{a\,r!}
+ \le (1+4/u)^{2r+1}. \label{eq:splitcost}
+\end{align}
+Indeed the second term is at most $2/u$ and increasing the base from $1+2/u$ to $1+4/u$ increases its positive integer power by at least $2/u$. This proves \eqref{eq:fin}. The choice of $a$ precisely compensates for using a reserve whose length is of order $n/u$.
+
+For the threshold write $A=(8r)^r$. Let $Q$ be twice the value of $F$ in \eqref{eq:field} at $(u,a)=(1,A)$, and let $D_*$ be the value of $D$ in \eqref{eq:cutoff} at $(u,a,q)=(1,A,Q)$. Term by term, for $u\ge1$,
+\[
+   a=Au^{r+1},\qquad q\le 2F\le Qu^{r+3},\qquad D\le D_*u^{2r+5}.
+\]
+Using $D\le2^D$ and $q\le2^q$ in \eqref{eq:cutoff} gives
+\[
+   k_0\le 2^{D+2(qD)^b},\qquad
+   N_r(u)\le 2^{\,2ur+2+D+2(qD)^b}.
+\]
+Now $(r+3)+(2r+5)=3r+8$, so the exponent on the right is bounded by $C_r u^{d_r}$ for
+\begin{equation}\label{eq:coefficient}
+                C_r=2r+2+D_*+2(QD_*)^b.
+\end{equation}
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+An exact cover is also a ball cover. Vandermonde's identity gives
+\[
+ \binom nr\le B(n,r)\le\sum_{j=0}^r\binom nj\binom r{r-j}
+ =\binom{n+r}r\le\frac{(n+r)^r}{r!}.
+\]
+By Theorem~\ref{thm:finite} both densities lie in $[1,(1+4/u)^{2r+1}]$ whenever $n\ge N_r(u)$. For the limit one can first fix $u$, take the upper limit over all $n$, and then let $u$ tend to infinity.
+
+For the rate, given $n\ge2^{C_r}$, choose the largest integer $u\ge1$ with $2^{C_r u^{d_r}}\le n$. Then $n\ge N_r(u)$ and
+\[
+ (\log n)^{1/d_r} < (C_r\log 2)^{1/d_r}(u+1)\le 2C_r u .
+\]
+By the binomial theorem, $(1+4/u)^{2r+1}-1\le(5^{2r+1}-1)/u$. Combining these inequalities gives the claimed bounds, with $\log$ the natural logarithm.
+\end{proof}
+
+\paragraph{Scope.}
+For $r=2$, for example, the conclusion is an exact-distance cover of size $(1+O((\log n)^{-1/42}))2^n/\binom n2$ at every sufficiently large length. The dependence of the cutoff on $r$ and the requested accuracy is enormous. We give an existence proof and no efficient procedure for finding the labels or maps. We do not obtain uniform estimates for growing $r$, impose linearity or normality, or address nonbinary alphabets. A natural quantitative question is whether one can use fewer coordinates to enforce \eqref{eq:span} and thereby reduce the threshold.
+
+\section{Formal statements and provenance}\label{sec:formal}
+
+\paragraph{What the formal theorem says.}
+The Lean development uses \code{Fin n} for coordinates, \code{ZMod 2} for bits, \code{Finset} for centers, and Mathlib's \code{hammingDist}. The two minima are natural-number infima over attainable cardinalities. The counting argument is an injection from each set of words covered by one center to the possible difference supports. For the upper bounds \code{explicitBound} constructs an existential witness, and the development proves attainment whenever a cover exists. For $n<r$ no exact cover exists and the natural-number infimum of the empty set is zero. Only eventual values enter the limits.
+
+The statements in \modulelink{Statements} expand the definitions of the covering problems and have just the parameter $r:\N$ and the hypothesis $1\le r$. In particular \code{ksv} concludes a \emph{limsup} at \code{atTop}, and \code{exactAllLengths} concludes convergence at the same filter. The full ball limit and both rates are separate declarations. Table~\ref{tab:formal} gives entry points in the checked source.
+
+\begin{table}[htbp]
+\centering\small
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}l l l@{}}
+\toprule
+Claim & Module & Declaration in \code{Astra.Hamming}\\
+\midrule
+Theorem~\ref{thm:main}, exact limit & \modulelink{Statements} & \code{exactAllLengths} \\
+Ball limit and limsup & \modulelink{Limits}, \modulelink{Statements} & \code{ballDensity\_tendsto\_one}, \code{ksv} \\
+Both rates & \modulelink{Rate} & \code{exactRate}, \code{ballRate}\\
+Theorem~\ref{thm:finite} & \modulelink{Bound}, \modulelink{Growth} & \code{explicitBound}, \code{thresholdGrowth}\\
+Lemmas~\ref{lem:shift} and~\ref{lem:reserve} & \modulelink{Transfer}, \modulelink{Repair} & \code{transfer}, \code{repairedCover}\\
+Proposition~\ref{prop:primary} & \modulelink{Primary}, \modulelink{Tagged} & \code{primary}, \code{tagged}\\
+Integer choices & \modulelink{Parameters} & \code{scale}, \code{tune}\\
+\bottomrule
+\end{tabular}
+\caption{The module names link to the proof snapshot. The lower-level arguments in Lemmas~\ref{lem:balance}--\ref{lem:rank} use \modulelink{Heads}, \modulelink{Planes}, \modulelink{Rank}, \modulelink{Expand} and \modulelink{Spread} in the \code{Astra.Green40Record} namespace.}\label{tab:formal}
+\end{table}
+
+\paragraph{Reproduction.}
+The proof is in \href{\proofroot/tree/\proofsha}{Astra's Mathematical Universality}. The repository pins Lean 4.37.1 and the following revisions.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+Proof & \href{\proofroot/tree/\proofsha}{\code{\proofsha}}\\
+Mathlib & \href{https://github.com/leanprover-community/mathlib4/tree/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf}{\code{58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf}}
+\end{tabular}
+\end{center}
+From the proof checkout with Elan and Python 3, run
+\begin{verbatim}
+lake exe cache get
+python3 scripts/verify.py
+lake env leanchecker Astra
+\end{verbatim}
+The build, transitive axiom audit and Lean kernel replay passed. The conclusions use only \code{propext}, \code{Classical.choice} and \code{Quot.sound} as axioms. All averages are finite counts. Readers can compare the question directly with the types in \modulelink{Statements}.
+
+\paragraph{Contributions and disclosure.}
+Willy Nilsson directed the project and selected the question for formal verification. ChatGPT (GPT-6.3 Astra) drafted the all-length argument \cite{Draft}. Claude Fable provided an initial AI review. Codex adapted Baud's Lean development \cite{Baud}, developed the additional proofs and prepared the manuscript. These AI-assisted checks do not constitute human peer review.
+
+The construction here follows the longer argument of \cite{Draft} with several changes. It uses Baud's $q$ finite slopes in place of $q+1$ projective directions, charges intersecting pairs via \eqref{eq:loss}, and uses a product syndrome space for the reserve. Separating $a$ from $u$ gives $d_r=(3r+8)(r+1)$ in place of $8(r+1)^2$ in the draft. The latter bound is also formalized as \code{draftRate}. Baud's original code is used under the Apache License 2.0. The \href{\proofroot/blob/\proofsha/NOTICE.md}{source notice} identifies modified files and records the earlier ball-counting credit to Anatolii Horodnyk. We make no claim of priority.
+
+\begin{thebibliography}{11}
+\small\setlength{\itemsep}{.23em}
+\bibitem{Ruler} Anonymous.
+\href{https://airr.science/papers/ARR-2026-3Y19VD63TP8SHBP5/}{A transfer theorem and an effective series for the restricted sparse-ruler constant}.
+AIRR working paper ARR-2026-3Y19VD63TP8SHBP5, v1 (2026).
+
+\bibitem{Baud} G. Baud.
+\href{https://github.com/lefttosolve2/open-math-agents/blob/fa5bf85ab38ba2b019296c8e0ae6a0cfc75e3b4e/proofs/Green40.green_40.f_eq_one_for_all.lean}{Optimal asymptotic covering density at every radius}.
+Left to Solve, Lean 4 source (2026), revision \code{fa5bf85ab38b}.
+
+\bibitem{Draft} ChatGPT (GPT-6.3 Astra).
+\href{https://github.com/WillyNilsson/OpenAIAnthropicMathExtensions/blob/6c3a1f6568355ab6a1746f7c7e02efa6d5cf9abd/research/open-problem-sprint/covering-codes/PROOF.md}{Worst-case covering density tends to one for every fixed radius}.
+AI-generated research note, W. Nilsson's OpenAIAnthropicMathExtensions, Comment 2 (18 December 2026), revision \code{6c3a1f656835}.
+
+\bibitem{CHLL} G. Cohen, I. Honkala, S. Litsyn and A. Lobstein.
+\emph{Covering Codes}. North-Holland Mathematical Library \textbf{54}, Amsterdam (1997). \DOI{10.1016/S0924-6509(97)X8001-8}.
+
+\bibitem{Ellis} R. B. Ellis.
+Density of constant radius normal binary covering codes.
+\emph{Discrete Mathematics} \textbf{308} (2008), 4446--4459. \DOI{10.1016/j.disc.2007.08.042}.
+
+\bibitem{Green} B. Green.
+\href{https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf}{100 Open Problems}.
+December 2025 update, Problem 40 and comments, pp.~20--21.
+
+\bibitem{Labels} Jz-zzz123.
+\href{https://github.com/Jz-zzz123/Green-open-problem-40/blob/12d2a0f0df991935819c544b2b2c31e4e77d774b/main.tex}{Asymptotically Optimal Binary Linear Coverings}.
+GitHub manuscript (2026), revision \code{12d2a0f0df99}.
+
+\bibitem{KP} G. A. Kabatyanskii and V. I. Panchenko.
+Unit sphere packings and coverings of the Hamming space.
+\emph{Problems of Information Transmission} \textbf{24} (1988), 261--272.
+
+\bibitem{KSV} M. Krivelevich, B. Sudakov and V. H. Vu.
+Covering codes with improved density.
+\emph{IEEE Transactions on Information Theory} \textbf{49} (2003), 1812--1815. \DOI{10.1109/TIT.2003.813490}.
+
+\bibitem{Shapiro} A. Shapiro.
+A note on the asymptotic least density of covering codes in $[q]^n$.
+\href{https://arxiv.org/abs/2605.19094}{arXiv:2605.19094} (2026).
+
+\bibitem{Struik} M. R. Struik.
+\emph{Covering codes}. PhD thesis, Technische Universiteit Eindhoven (1994).
+\DOI{10.6100/IR425174}.
+\end{thebibliography}
+\end{document}

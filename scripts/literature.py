@@ -124,8 +124,10 @@ def merge(results, item, source, label):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--days", type=int, help="Override lookback period")
+    parser.add_argument("--config", type=Path, default=ROOT / "research/literature.json",
+                        help="Search configuration for a particular project")
     args = parser.parse_args()
-    config = json.loads((ROOT / "research/literature.json").read_text())
+    config = json.loads(args.config.read_text())
     days = args.days if args.days is not None else config["lookback_days"]
     limit = config["results_per_query"]
     if not 1 <= days <= 3650 or not 1 <= limit <= 100 or not config["queries"]:
