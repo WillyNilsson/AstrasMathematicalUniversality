@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "HIER-050",
+      "title": "Sharp first reversal length under all proper relabellings",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-050.md."
+    },
+    {
+      "id": "BUILD-050",
+      "title": "Cyclic realization with iid hidden states",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-050.md."
+    },
+    {
+      "id": "COST-050",
+      "title": "Exact rank cost for a first deviation from iid",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-050.md."
+    },
+    {
+      "id": "ACCESS-050",
+      "title": "Synchronized and time-varying observation thresholds",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-050.md."
     }
   ]
 }
