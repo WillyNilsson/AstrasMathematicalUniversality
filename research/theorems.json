@@ -276,6 +276,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-061.md."
+    },
+    {
+      "id": "REVERSE-062",
+      "title": "Layout and rank from represented symmetries",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-062.md."
+    },
+    {
+      "id": "SPECTRUM-062",
+      "title": "Recovering singular moments from symmetry directions",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-062.md."
+    },
+    {
+      "id": "SIMPLEX-062",
+      "title": "Higher-dimensional calibration and invisible corrections",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-062.md."
+    },
+    {
+      "id": "ORBIT-062",
+      "title": "Ordering by slot permutation orbits",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-062.md."
     }
   ]
 }
