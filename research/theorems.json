@@ -570,6 +570,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-082.md."
+    },
+    {
+      "id": "ORDER-083",
+      "title": "One nuisance direction, maximal interaction order and noisy sign recovery",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-083.md."
     }
   ]
 }
