@@ -531,6 +531,33 @@
       "notes": "Attained by the five-bit repetition code with two free suffix bits.",
       "module": "Astra.Suffix",
       "declaration": "Astra.Hamming.exactTwoSeven"
+    },
+    {
+      "id": "HAM-SUPP-PREP",
+      "title": "Quaternary checks with two binary repair blocks",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For j≥0 and n≥2^(2j+2)+3·2^j the price is at most 2·2^n/2^(4j+4). The target translate is chosen by averaging.",
+      "module": "Astra.PrepCover",
+      "declaration": "Astra.Hamming.prepCover"
+    },
+    {
+      "id": "HAM-SUPP-PREP-PRICE",
+      "title": "An exact finite estimate from the odd-degree quaternary construction",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Both minimum densities are bounded at each seed length and at all larger lengths with the given normalizing factor.",
+      "module": "Astra.PrepPrices",
+      "declaration": "Astra.Hamming.prepPrices"
+    },
+    {
+      "id": "HAM-SUPP-PREP-1072",
+      "title": "At most ten percent excess on 1072 bits",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For the exact-two optimum the density is at most 71757/65536. For ordinary balls of radius two the bound is 575129/524288.",
+      "module": "Astra.PrepPrices",
+      "declaration": "Astra.Hamming.prep1072"
     }
   ]
 }
