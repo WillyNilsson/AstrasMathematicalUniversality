@@ -416,6 +416,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-066.md."
+    },
+    {
+      "id": "EXEC-067",
+      "title": "Executable adaptive recovery for 100 slots",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-067.md."
+    },
+    {
+      "id": "SHEAR-067",
+      "title": "Path and cycle law for simultaneous coordinate shears",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-067.md."
+    },
+    {
+      "id": "CORRECT-067",
+      "title": "Constrained repair of a loss conjecture",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-067.md."
+    },
+    {
+      "id": "PROJECT-067",
+      "title": "Projection loss after refitting",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-067.md."
     }
   ]
 }
