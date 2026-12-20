@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "CUT-046",
+      "title": "Sum of first-discrepancy flattening ranks",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-046.md."
+    },
+    {
+      "id": "CORE-046",
+      "title": "Near-maximal reversal profiles and positive examples",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-046.md."
+    },
+    {
+      "id": "FORM-046",
+      "title": "Perfect pairings of graded word spans at saturation",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-046.md."
+    },
+    {
+      "id": "STABLE-046",
+      "title": "Absolute pooled singular-value bound and relative obstruction",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-046.md."
     }
   ]
 }
