@@ -332,6 +332,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-063.md."
+    },
+    {
+      "id": "GLUE-064",
+      "title": "Loop metrics and small conflicting families",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-064.md."
+    },
+    {
+      "id": "EMBED-064",
+      "title": "Sharp conflict size for common line embeddings",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-064.md."
+    },
+    {
+      "id": "CURVE-064",
+      "title": "Two-sided nonlinear repair estimate",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-064.md."
+    },
+    {
+      "id": "LEARN-064",
+      "title": "Learning balanced parity factors from entry queries",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-064.md."
     }
   ]
 }
