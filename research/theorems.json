@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "DETECT-036",
+      "title": "Exact depth intervals for chain-map detection",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Finite-length homology of bounded finite free complexes over a DVR. Readings are induced maps in all degrees. See research/observe-036.md."
+    },
+    {
+      "id": "FIXED-036",
+      "title": "Reusable pairing references and scalar comparison cost",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Assumes labelled reductions and full image sizes. Scalar lower bound is for unrestricted valuation queries. See research/observe-036.md."
+    },
+    {
+      "id": "OBSERVE-036",
+      "title": "Representing coefficient tests and measuring separation",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Restricted Yoneda interpretation and minimum distance for labelled observations. See research/observe-036.md."
     }
   ]
 }
