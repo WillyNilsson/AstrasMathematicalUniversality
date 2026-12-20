@@ -507,6 +507,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-073.md."
+    },
+    {
+      "id": "CHANGE-074",
+      "title": "Adaptive and fixed costs under a nonlinear change of coordinates",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-074.md."
     }
   ]
 }
