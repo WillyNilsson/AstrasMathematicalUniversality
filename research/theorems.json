@@ -500,6 +500,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-072.md."
+    },
+    {
+      "id": "OBSTRUCTION-073",
+      "title": "Product depth and a realizable 2048-candidate obstruction",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-073.md."
     }
   ]
 }

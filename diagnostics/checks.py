@@ -19,6 +19,7 @@ from diagnostics.check69 import check69
 from diagnostics.check70 import check70
 from diagnostics.check71 import check71
 from diagnostics.check72 import check72
+from diagnostics.check73 import check73
 
 
 def run():
@@ -36,4 +37,4 @@ def run():
         "description": "Exact telescoping sum for n=1 through 100",
         "cases_checked": checked,
         "status": "passed",
-    }, check_hamming(), check56(), check57(), check58(), check59(), check60(), check61(), check62(), check63(), check64(), check65(), check66(), check67(), check68(), check69(), check70(), check71(), check72()]
+    }, check_hamming(), check56(), check57(), check58(), check59(), check60(), check61(), check62(), check63(), check64(), check65(), check66(), check67(), check68(), check69(), check70(), check71(), check72(), check73()]
