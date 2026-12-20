@@ -56,3 +56,9 @@ An optional `OPENALEX_API_KEY` GitHub Actions secret increases the public API bu
 Always commit `lean-toolchain`, `lakefile.toml`, and `lake-manifest.json` together when upgrading Lean or Mathlib. Run `lake update` only for intentional dependency changes, review the resulting pins, and rerun verification and the source rebuild. A clean-source job builds only the required import closure from the pinned source dependencies and checks that lockfiles remain unchanged.
 
 To reproduce a past result, check out its recorded commit, install the pinned toolchain and Python version, and run the commands above. Keep manuscript claims tied to theorem IDs and source commits so that any mathematical assertion can be traced to its verification evidence.
+
+### Reviewing a research pull request
+
+Open a draft PR with a stable claim ID in the research note and registry. GitHub runs the build, axiom checks, kernel replay and numerical diagnostics on the proposed merge. A newer revision cancels the previous run for that PR. Download the research-verification artifact and open review.md for claim status, exact audited statements, source mentions and computational coverage. The commit in the file identifies the tested checkout. The generated research-notes.md is a starting point for editing. A passing run can include open conjectures.
+
+The literature-monitor artifact includes reading.md with up to 15 candidate works ranked by query overlap, source count and date. Review the coverage list for outages. Add public search terms in research/literature.json. A match across databases does not establish relevance or novelty. Both reports reuse existing results and run without an AI service.
