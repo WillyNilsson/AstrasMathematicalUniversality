@@ -248,6 +248,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-060.md."
+    },
+    {
+      "id": "METRIC-061",
+      "title": "Exact triangle calibration on block graphs",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-061.md."
+    },
+    {
+      "id": "HOLES-061",
+      "title": "Missing cycle measurements and repair",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-061.md."
+    },
+    {
+      "id": "FLOW-061",
+      "title": "Infinitesimal symmetry recovery",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-061.md."
+    },
+    {
+      "id": "FACTOR-061",
+      "title": "Factor recovery and optimal slot order",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-061.md."
     }
   ]
 }
