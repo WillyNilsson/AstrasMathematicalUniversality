@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "COMPOSE-033",
+      "title": "Depth shifts for compositions of adjoint maps",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Only the target composite is assumed to act by a scalar. See research/profiles-033.md."
+    },
+    {
+      "id": "RECOVER-033",
+      "title": "Recovery from unlabelled target profiles",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Alternating finite groups with known rank and sufficient line-kernel probes. See research/profiles-033.md."
+    },
+    {
+      "id": "COVER-033",
+      "title": "Linking pairings and finite covers of three-manifolds",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Transfer and pushforward on primary torsion with a lens space example. See research/profiles-033.md."
     }
   ]
 }
