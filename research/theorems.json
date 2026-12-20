@@ -405,6 +405,132 @@
       "notes": "Parity puncturing from length 112.",
       "module": "Astra.Numerical",
       "declaration": "Astra.Hamming.ball111"
+    },
+    {
+      "id": "HAM-SUPP-LOCAL-EXACT",
+      "title": "Local rounding bound for exact spheres",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Open neighborhoods yield an inequality with two residue parameters. There is no correction term for radius two with n congruent to 1 modulo 3.",
+      "module": "Astra.Excess",
+      "declaration": "Astra.Hamming.exactNeighborhoodLower"
+    },
+    {
+      "id": "HAM-SUPP-LOCAL-BALL",
+      "title": "Binary van Wee bound for ordinary balls",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Closed-neighborhood rounding with the least nonnegative residue of -(n+1) modulo r+1. See van Wee (1988) and Gijswijt and Polak, Eq. (5).",
+      "module": "Astra.Excess",
+      "declaration": "Astra.Hamming.ballNeighborhoodLower"
+    },
+    {
+      "id": "HAM-SUPP-FLOOR-TWO",
+      "title": "Density is at least 1 + 2/n for exact radius two and n congruent to 1 modulo 3",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Assumes n≥2 and n%3=1. These hypotheses ensure that the exact sphere problem is feasible.",
+      "module": "Astra.Barrier",
+      "declaration": "Astra.Hamming.exactTwoFloor"
+    },
+    {
+      "id": "HAM-SUPP-EXACT-OFTEN",
+      "title": "An inverse-length lower bound infinitely often for exact spheres",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For each fixed r≥2 and every positive ε the excess times n is at least r-ε infinitely often.",
+      "module": "Astra.Barrier",
+      "declaration": "Astra.Hamming.exactExcessOften"
+    },
+    {
+      "id": "HAM-SUPP-BALL-OFTEN",
+      "title": "An inverse-length lower bound infinitely often for balls",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For each fixed r≥2 and every positive ε the excess times n is at least r-ε infinitely often.",
+      "module": "Astra.Barrier",
+      "declaration": "Astra.Hamming.ballExcessOften"
+    },
+    {
+      "id": "HAM-SUPP-NO-LITTLE-O",
+      "title": "Neither all-length excess can be little-o of inverse length",
+      "kind": "research",
+      "status": "verified",
+      "notes": "This excludes faster uniform error rates. It does not assert that an O(1/n) upper bound is attainable.",
+      "module": "Astra.Barrier",
+      "declaration": "Astra.Hamming.neitherLittleO"
+    },
+    {
+      "id": "HAM-SUPP-VOLUME-EXACT",
+      "title": "Exact-two volume floor",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Every center has a partner at distance two. The forced overlap gives a sphere bound with the ball volume on n-2 bits.",
+      "module": "Astra.Overlap",
+      "declaration": "Astra.Hamming.exactTwoVolumeFloor"
+    },
+    {
+      "id": "HAM-SUPP-OVERLAP",
+      "title": "Inverse length excess for all n at least four",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For exact radius two the excess is at least 2/n.",
+      "module": "Astra.Overlap",
+      "declaration": "Astra.Hamming.exactTwoUniform"
+    },
+    {
+      "id": "HAM-SUPP-ROUND",
+      "title": "Stronger exact-two floor for lengths 2 modulo 3",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Round neighborhood counts after removing one partner overlap in each of two opposite orders.",
+      "module": "Astra.RoundPairs",
+      "declaration": "Astra.Hamming.exactTwoRounded"
+    },
+    {
+      "id": "HAM-SUPP-FIVE-HALVES",
+      "title": "Excess 5/(2n) on a residue class",
+      "kind": "research",
+      "status": "verified",
+      "notes": "All exact-two covers at n at least 6 congruent to 2 modulo 3.",
+      "module": "Astra.RoundPairs",
+      "declaration": "Astra.Hamming.exactTwoFiveHalves"
+    },
+    {
+      "id": "HAM-SUPP-START-10",
+      "title": "A necessary starting length for ten percent excess",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Every all-length ten percent cutoff for exact radius two must be at least 24. This does not claim feasibility at 24.",
+      "module": "Astra.RoundPairs",
+      "declaration": "Astra.Hamming.noEarlyTenPercent"
+    },
+    {
+      "id": "HAM-SUPP-SUFFIX",
+      "title": "Exact from ordinary at all radii",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Adjoining all r-bit suffixes to a radius-r ball code supplies all possible missing distances.",
+      "module": "Astra.Suffix",
+      "declaration": "Astra.Hamming.suffixCover"
+    },
+    {
+      "id": "HAM-SUPP-SANDWICH",
+      "title": "Exact-two density between two ball-volume expressions",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The floor is multiplied by at most the ordinary density on two fewer bits.",
+      "module": "Astra.Suffix",
+      "declaration": "Astra.Hamming.exactTwoSandwich"
+    },
+    {
+      "id": "HAM-SUPP-SEVEN",
+      "title": "Optimum exact two at length seven",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Attained by the five-bit repetition code with two free suffix bits.",
+      "module": "Astra.Suffix",
+      "declaration": "Astra.Hamming.exactTwoSeven"
     }
   ]
 }

@@ -8,3 +8,5 @@ public import Astra.Inflate
 public import Astra.TargetRate
 public import Astra.LogRate
 public import Astra.Numerical
+public import Astra.Barrier
+public import Astra.Suffix
