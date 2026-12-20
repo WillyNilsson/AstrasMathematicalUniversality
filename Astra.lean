@@ -28,3 +28,5 @@ public import Astra.GrayColors
 public import Astra.GrayClass
 public import Astra.Nested
 public import Astra.RepairOpt
+public import Astra.Repeated
+public import Astra.RepeatBound

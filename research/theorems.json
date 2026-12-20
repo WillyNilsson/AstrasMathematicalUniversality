@@ -792,6 +792,33 @@
       "notes": "The ratio of minimum tail length to the square root of the core length tends to one along m=2^(4j+4). This is a result for the specified class of designs.",
       "module": "Astra.RepairOpt",
       "declaration": "Astra.Hamming.minTailLimit"
+    },
+    {
+      "id": "HAM-SUPP-REPEATED",
+      "title": "Radius two lower bound using repetitions after trimming",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For exact spheres at n ≡ 2 mod 3 and n ≥ 3. Multiplicity contributes to the rounded cost at the neighbors of the repeated word.",
+      "module": "Astra.RepeatBound",
+      "declaration": "Astra.Hamming.exactTwoRepeated"
+    },
+    {
+      "id": "HAM-SUPP-26",
+      "title": "The exact sphere density at length 26 exceeds 1.1",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The unrounded rational lower bound from the corrected pair estimate is 32175/29247.",
+      "module": "Astra.RepeatBound",
+      "declaration": "Astra.Hamming.twentySixFloor"
+    },
+    {
+      "id": "HAM-SUPP-NO-EARLY-27",
+      "title": "The first uniform ten-percent length is at least 27",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Applies to exact spheres and hence to simultaneous guarantees for both metrics.",
+      "module": "Astra.RepeatBound",
+      "declaration": "Astra.Hamming.noEarlyTenPercent27"
     }
   ]
 }
