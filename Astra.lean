@@ -13,3 +13,4 @@ public import Astra.Suffix
 public import Astra.PrepPrices
 public import Astra.TenTable
 public import Astra.Compact
+public import Astra.SharpCases

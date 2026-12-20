@@ -621,6 +621,42 @@
       "notes": "The exact density is at most 141645/131072. The ordinary density bound is 283823/262144.",
       "module": "Astra.Compact",
       "declaration": "Astra.Hamming.compact1065"
+    },
+    {
+      "id": "HAM-SUPP-RIGID",
+      "title": "Equality forces unique partners",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For n≥5 the graph on centers joined at distance two has degree one at equality in the volume floor.",
+      "module": "Astra.Rigidity",
+      "declaration": "Astra.Hamming.Tight.oneMate"
+    },
+    {
+      "id": "HAM-SUPP-TILING",
+      "title": "An integral eigenvalue obstruction for pairs",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For n at least eight congruent to one modulo three, a tight exact-two cover forces n-3 to be a square.",
+      "module": "Astra.FaceTiling",
+      "declaration": "Astra.Hamming.Tight.forcesSquare"
+    },
+    {
+      "id": "HAM-SUPP-STRICT",
+      "title": "The volume floor is strict from length eight",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Every exact-two code of length n≥8 has size strictly greater than 2^n divided by the ball volume on n-2 bits.",
+      "module": "Astra.SharpCases",
+      "declaration": "Astra.Hamming.exactTwoStrict"
+    },
+    {
+      "id": "HAM-SUPP-SHARP",
+      "title": "All equality lengths for the exact-two floor",
+      "kind": "research",
+      "status": "verified",
+      "notes": "A code meets the exact-two volume lower bound with equality if and only if its length is 2, 3, 4 or 7.",
+      "module": "Astra.SharpCases",
+      "declaration": "Astra.Hamming.exactTwoEquality"
     }
   ]
 }
