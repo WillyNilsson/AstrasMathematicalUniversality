@@ -388,6 +388,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-065.md."
+    },
+    {
+      "id": "ADAPT-066",
+      "title": "Sharp adaptive depth for the balanced 100-slot family",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-066.md."
+    },
+    {
+      "id": "DEGEN-066",
+      "title": "Condition cost for near-isometric Jordan blocks",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-066.md."
+    },
+    {
+      "id": "CORE-066",
+      "title": "Minimal metric conflict extraction",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-066.md."
+    },
+    {
+      "id": "INFO-066",
+      "title": "Information lost under deterministic reports",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-066.md."
     }
   ]
 }
