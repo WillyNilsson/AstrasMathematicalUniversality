@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "SEPARATE-037",
+      "title": "Separation via simple submodules",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Finite-length linear observations on parallel maps. See research/tests-037.md."
+    },
+    {
+      "id": "ADAPT-037",
+      "title": "Adaptive recovery with faulty packets",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Independent components and fully decodable covered blocks. Repeats charged separately. See research/tests-037.md."
+    },
+    {
+      "id": "BOX-037",
+      "title": "Two-variable visibility rectangles",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Tensor resolutions and top-to-bottom maps only. See research/tests-037.md."
+    },
+    {
+      "id": "GRID-037",
+      "title": "Counting probes for sandpile groups",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Grid benchmark and fixed depth bound for primary types with known order. See research/tests-037.md."
     }
   ]
 }
