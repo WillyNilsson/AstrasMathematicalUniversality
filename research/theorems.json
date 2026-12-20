@@ -16,6 +16,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "For 1 ≤ d ≤ B, split a known multiset of lengths in [1,B] into unknown A and D, with unrestricted multiplicities. Write T(j) = sum of min(j,k) over A. A deterministic exact strategy recovering T(B) on every input from m adaptive queries T(a)+T(b)−T(a+b), with positive a,b and a+b ≤ B+d, requires B ≤ d(2^m−1). If B = d·2^h the optimum is h+1. See research/depth-019.md §4."
+    },
+    {
+      "id": "DEPTH-020",
+      "title": "Sharper query bound for a hidden length",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Under DEPTH-019 assumptions B ≤ d·2^(m−1). An addition chain to ceil(B/d) gives an upper bound of one plus its length. See research/depth-020.md."
+    },
+    {
+      "id": "NOISE-020",
+      "title": "Adversarial error for hidden lengths",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "In the real-weight relaxation of DEPTH-019 with arbitrary nonnegative weights, known combined profile and absolute errors ≤ ε per query, the unrestricted deterministic minimax absolute error is (2 ceil(B/d) − 1)ε. Integer qualifications in §2. See research/depth-020.md."
+    },
+    {
+      "id": "BRANCH-020",
+      "title": "Cycle ratios and stability for labeled lines",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "With labeled basis lines and fixed support, one nonzero field element per fundamental cycle classifies the remaining labeled lines. For positive real entries the optimal sup log residual equals the largest absolute alternating cycle sum per edge, or zero on forests. See research/depth-020.md."
     }
   ]
 }
