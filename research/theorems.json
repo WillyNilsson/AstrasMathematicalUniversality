@@ -558,6 +558,51 @@
       "notes": "For the exact-two optimum the density is at most 71757/65536. For ordinary balls of radius two the bound is 575129/524288.",
       "module": "Astra.PrepPrices",
       "declaration": "Astra.Hamming.prep1072"
+    },
+    {
+      "id": "HAM-SUPP-COUPON",
+      "title": "Hamming coloring with a change of alphabet",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The binary closed coloring projects to a q-ary projective coloring. The extra coordinate supplies the open-neighborhood conclusion.",
+      "module": "Astra.Coupon",
+      "declaration": "Astra.Hamming.projectiveCoupon"
+    },
+    {
+      "id": "HAM-SUPP-COUPON-LIFT",
+      "title": "Block lift with two independent colors",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Any two changed blocks of a binary exact-two seed permit the prescribed changes in both field checks. No balance of the colors is assumed.",
+      "module": "Astra.CouponLift",
+      "declaration": "Astra.Hamming.Exact.doubleLift"
+    },
+    {
+      "id": "HAM-SUPP-PALETTE",
+      "title": "Iterating the alphabet change",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Each iteration uses a binary multiplier and a prime alphabet, and outputs a field-valued open-neighborhood coloring.",
+      "module": "Astra.Palette",
+      "declaration": "Astra.Hamming.Palette.extend"
+    },
+    {
+      "id": "HAM-SUPP-PIECE",
+      "title": "Dilation of a calibrated interval",
+      "kind": "research",
+      "status": "verified",
+      "notes": "A price check for one interval covers every dyadic dilation of the interval.",
+      "module": "Astra.Palette",
+      "declaration": "Astra.Hamming.Palette.interval"
+    },
+    {
+      "id": "HAM-SUPP-TEN-ALL",
+      "title": "Ten percent excess at all sufficiently large lengths, explicitly",
+      "kind": "research",
+      "status": "verified",
+      "notes": "At every n≥2^162 both the exact and ball density at radius two are at most 1.1. No optimality claim about the cutoff.",
+      "module": "Astra.TenTable",
+      "declaration": "Astra.Hamming.tenPercentAll"
     }
   ]
 }
