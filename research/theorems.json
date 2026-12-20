@@ -9,6 +9,13 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "GAP-021",
+      "title": "Minimum query budget versus minimax error at one-step precision",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For B = 2^h − 1, h ≥ 3 and cap B+1, the unique spanning design of size h+1 uses the seed and doublings. With arbitrary nonnegative real weights and known combined profile, deterministic minimax error at this budget is (2B+1)ε versus (2B−1)ε unrestricted. Integer refinement and proof draft in research/gap-021.md."
     }
   ]
 }
