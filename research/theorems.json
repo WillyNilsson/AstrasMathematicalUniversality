@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "BASE-034",
+      "title": "Zero loss without a pairing",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Counting identity under a one-sided scalar condition and criterion for equality. See research/recovery-034.md."
+    },
+    {
+      "id": "SYMMETRIC-034",
+      "title": "Symmetric line measurements and abstract realization",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Perfect paired groups and isotropic reduction in an enlarged group. See research/recovery-034.md."
+    },
+    {
+      "id": "ROBUST-034",
+      "title": "Recovery with damaged depth measurements",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Known size and rank with a coverage hypothesis. Sharp rank-two boundary for all lines. See research/recovery-034.md."
     }
   ]
 }
