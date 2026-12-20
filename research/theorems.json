@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "VIEWS-049",
+      "title": "All-length compression of individual relabellings",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-049.md."
+    },
+    {
+      "id": "JOINT-049",
+      "title": "Unbounded common state cost and covariance robustness",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-049.md."
+    },
+    {
+      "id": "ARROW-049",
+      "title": "Binary reversal blindness and ternary directional recovery",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-049.md."
+    },
+    {
+      "id": "TEST-049",
+      "title": "Finite tape enumeration versus compressed recursion",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-049.md."
     }
   ]
 }
