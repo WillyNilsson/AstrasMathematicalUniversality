@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "FOLD-047",
+      "title": "Minimum positive realization of a first reversal gap up to scale",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-047.md."
+    },
+    {
+      "id": "PROFILE-047",
+      "title": "Feasible stationary reversal profiles",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-047.md."
+    },
+    {
+      "id": "SIZE-047",
+      "title": "Two-state ternary circulation threshold",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-047.md."
+    },
+    {
+      "id": "JOINT-047",
+      "title": "Shared linear contrasts and weighted stability bounds",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-047.md."
     }
   ]
 }
