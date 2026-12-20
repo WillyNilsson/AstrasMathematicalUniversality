@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "MATRIX-032",
+      "title": "All labelled alternating pairing matrices",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Depends on v31 local and variation formulas. Singular cases need not give independent classes. See research/transport-032.md."
+    },
+    {
+      "id": "FILTER-032",
+      "title": "Filtered kernel identity for adjoint maps",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Finite perfect alternating pairings and both composites multiplication by p. See research/transport-032.md."
+    },
+    {
+      "id": "LIFT-032",
+      "title": "Two quartic endpoints and order-eight lifting counts",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Uses external 2742b descent inputs. Equations for order-eight torsors remain open. See research/transport-032.md."
     }
   ]
 }
