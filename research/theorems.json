@@ -444,6 +444,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-067.md."
+    },
+    {
+      "id": "SCALE-068",
+      "title": "Balanced recovery with rounded Walsh splits",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-068.md."
+    },
+    {
+      "id": "FEATURE-068",
+      "title": "Learning the overlap term from dot products",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-068.md."
+    },
+    {
+      "id": "BRANCH-068",
+      "title": "Commutator ambiguity for refit loss",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-068.md."
+    },
+    {
+      "id": "NETWORK-068",
+      "title": "Rank-one shear interaction bounds",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-068.md."
     }
   ]
 }
