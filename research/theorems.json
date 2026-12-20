@@ -220,6 +220,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-059.md."
+    },
+    {
+      "id": "MOVES-060",
+      "title": "Recovering compression moves from polynomial symmetries",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-060.md."
+    },
+    {
+      "id": "CYCLE-060",
+      "title": "Consistency and distance on complete graphs",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-060.md."
+    },
+    {
+      "id": "PROBE-060",
+      "title": "Optimal translated queries for residual recovery",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-060.md."
+    },
+    {
+      "id": "ORDER-060",
+      "title": "Optimal ordering for disjoint tensor factors",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-060.md."
     }
   ]
 }
