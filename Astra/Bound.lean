@@ -90,16 +90,25 @@ theorem finiteCover (pr : Primary r u (accuracy u r) k)
       Nat.mul_le_mul_left _ total
     _ = _ := by ring
 
+def threshold (r u : ℕ) :=
+  let a := accuracy u r
+  2*u*r + 2*cutoff r u a (fieldOrder r u a)
+
 /-- A natural-number certificate uniform over all sufficiently large n. -/
-theorem uniformBound (rp : 1 ≤ r) (up : 1 ≤ u) :
-    ∃ N, ∀ n ≥ N, ∃ C : Finset (Word n), Exact r C ∧
+theorem explicitBound (rp : 1 ≤ r) (up : 1 ≤ u) :
+    ∀ n ≥ threshold r u, ∃ C : Finset (Word n), Exact r C ∧
       u^(2*r+1)*(n+r)^r*C.card ≤ (u+4)^(2*r+1)*r.factorial*2^n := by
   have ua : u ≤ accuracy u r := Nat.le_mul_of_pos_right _ (by positivity)
-  obtain ⟨k₀,ok⟩ := primary r up ua
-  refine ⟨2*u*r+2*k₀,?_⟩
+  have ok := primary r up ua
   intro n hn
+  unfold threshold at hn
   obtain ⟨k,d,kl,len,fit,res⟩ := splitLength up rp hn
   exact finiteCover (ok k kl) len fit res
+
+theorem uniformBound (rp : 1 ≤ r) (up : 1 ≤ u) :
+    ∃ N, ∀ n ≥ N, ∃ C : Finset (Word n), Exact r C ∧
+      u^(2*r+1)*(n+r)^r*C.card ≤ (u+4)^(2*r+1)*r.factorial*2^n :=
+  ⟨threshold r u,explicitBound rp up⟩
 
 end
 end Astra.Hamming

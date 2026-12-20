@@ -70,13 +70,13 @@ theorem splitTargets {W G : Type} [Fintype W] [AddCommGroup G] [Fintype G] [Deci
   exact hv
 
 /-- The finite output of the two averaging arguments, with all sizes preserved. -/
-theorem tagged {a L h : ℕ} (K : Type) [Field K] [Fintype K]
+theorem tagged {a L h u : ℕ} (K : Type) [Field K] [Fintype K]
     (Y : Type) [AddCommGroup Y] [Fintype Y]
-    (ap : 1 ≤ a) (mp : 0 < m)
+    (up : 1 ≤ u) (mp : 0 < m)
     (large : r+1 ≤ Fintype.card K) (big : 3*a+1 ≤ Fintype.card K)
-    (field : 2*a^3*L ≤ Fintype.card K)
-    (long : 4*a^2*L^2*(r+1)^2*Fintype.card K ≤ m)
-    (low : (a+1)*(Fintype.card K * Fintype.card Y) ≤ a*(s*m.choose r))
+    (field : 2*a*u^2*L ≤ Fintype.card K)
+    (long : 4*a*u*L^2*(r+1)^2*Fintype.card K ≤ m)
+    (low : (u+1)*(Fintype.card K * Fintype.card Y) ≤ u*(s*m.choose r))
     (lim : (m+s).choose (r+1) ≤ L*(Fintype.card K*Fintype.card Y))
     (room : 2*Fintype.card Y ≤ h) :
     ∃ (c : Fin m × (Fin (2*Fintype.card Y+(h-2*Fintype.card Y)) → K) → Y × Ambient (h-2*Fintype.card Y) K Y (r+1))
@@ -87,7 +87,7 @@ theorem tagged {a L h : ℕ} (K : Type) [Field K] [Fintype K]
   let l := h-2*Fintype.card Y
   have eq : 2*Fintype.card Y + l = h := Nat.add_sub_of_le room
   have sz : Fintype.card (Fin m ⊕ Fin s) = m+s := by simp
-  obtain ⟨w,miss⟩ := spread K Y (edges m s r) (j:=r+1) (by omega) ap
+  obtain ⟨w,miss⟩ := spread K Y (edges m s r) (j:=r+1) (by omega) up
     (by omega) large big field (by omega) edgeSize (by rw [edgeCard]; exact low)
     (by rw [sz]; exact lim) l
   obtain ⟨c,T,price,gen⟩ := splitTargets w r

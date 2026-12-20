@@ -45,6 +45,69 @@
       "module": "Astra.Limits",
       "declaration": "Astra.Hamming.exactCoverEventually",
       "notes": "The distance and the size bound are explicit, with no minimum operator needed."
+    },
+    {
+      "id": "HAM-KSV-FULL",
+      "title": "Conjecture 1.1 with the definition of the minimum expanded",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Statements",
+      "declaration": "Astra.Hamming.ksv",
+      "notes": "The limsup equals one. The distance is at most r, with unrestricted centers."
+    },
+    {
+      "id": "HAM-EXACT-FULL",
+      "title": "Exact sphere limit with the definition of the minimum expanded",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Statements",
+      "declaration": "Astra.Hamming.exactAllLengths",
+      "notes": "A full limit for equality of the Hamming distance to r."
+    },
+    {
+      "id": "HAM-RATE",
+      "title": "Quantitative exact-distance density",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Rate",
+      "declaration": "Astra.Hamming.exactRate",
+      "notes": "Logarithmic saving with denominator (3r+8)(r+1)."
+    },
+    {
+      "id": "HAM-BALL-RATE",
+      "title": "Quantitative ball density",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Rate",
+      "declaration": "Astra.Hamming.ballRate",
+      "notes": "The same logarithmic saving for ordinary covering codes."
+    },
+    {
+      "id": "HAM-DRAFT-RATE",
+      "title": "Original exact-distance rate",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Rate",
+      "declaration": "Astra.Hamming.draftRate",
+      "notes": "The weaker exponent 1/(8(r+1)^2) from the source note."
+    },
+    {
+      "id": "HAM-THRESHOLD",
+      "title": "Finite bound with explicit threshold",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Bound",
+      "declaration": "Astra.Hamming.explicitBound",
+      "notes": "Exact sphere cover for every n above the stated integer threshold."
+    },
+    {
+      "id": "HAM-GROWTH",
+      "title": "Growth of the explicit threshold",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Growth",
+      "declaration": "Astra.Hamming.thresholdGrowth",
+      "notes": "The length threshold is bounded by an exponential of a polynomial in the accuracy parameter."
     }
   ]
 }

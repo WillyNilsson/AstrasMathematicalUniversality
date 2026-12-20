@@ -21,30 +21,30 @@ theorem pair_eq (jp : 1 ≤ j) (dp : 1 ≤ d) :
     Nat.add_one_mul_choose_eq (d-1) (j-1)
 
 
-theorem few_heads {L : ℕ} (np : 1 ≤ n) (dp : 0 < d)
+theorem few_heads {L u : ℕ} (up : 1 ≤ u) (dp : 0 < d)
     (qp : 0 < q) (hp : 0 < Q)
-    (big : 2*n^3*L ≤ q) (long : 4*n^2*(L)^2*j^2*q ≤ d)
-    (gain : q*Q ≤ n*G) (lim : R ≤ L*(q*Q)) (link : d*W=R*j)
+    (big : 2*n*u^2*L ≤ q) (long : 4*n*u*L^2*j^2*q ≤ d)
+    (gain : q*Q ≤ u*G) (lim : R ≤ L*(q*Q)) (link : d*W=R*j)
     (loss : G^2 * B ≤ Q^2 * R + 2*G*R*j*W) : n*B ≤ Q := by
   have gp : 0 < G := Nat.pos_of_mul_pos_right
-    (show 0 < G*n from by rw [mul_comm]; exact lt_of_lt_of_le (by positivity) gain)
+    (show 0 < G*u from by rw [mul_comm]; exact lt_of_lt_of_le (by positivity) gain)
   have h1 : 2*n*Q*R ≤ G^2 := by
-    apply Nat.le_of_mul_le_mul_left _ (show 0 < n^2 by positivity)
+    apply Nat.le_of_mul_le_mul_left _ (show 0 < u^2 by positivity)
     calc
-      _ ≤ n^2*(2*n*Q*(L*(q*Q))) := Nat.mul_le_mul_left _ (Nat.mul_le_mul_left _ lim)
-      _ = (2*n^3*L)*(q*Q^2) := by ring
+      _ ≤ u^2*(2*n*Q*(L*(q*Q))) := Nat.mul_le_mul_left _ (Nat.mul_le_mul_left _ lim)
+      _ = (2*n*u^2*L)*(q*Q^2) := by ring
       _ ≤ q*(q*Q^2) := Nat.mul_le_mul_right _ big
       _ = (q*Q)^2 := by ring
-      _ ≤ _ := (Nat.pow_le_pow_left gain 2).trans_eq (mul_pow n G 2)
+      _ ≤ _ := (Nat.pow_le_pow_left gain 2).trans_eq (mul_pow u G 2)
   have h2 : 4*n*R*j*W ≤ Q*G := by
-    apply Nat.le_of_mul_le_mul_left _ (show 0 < n*d by positivity)
+    apply Nat.le_of_mul_le_mul_left _ (show 0 < u*d by positivity)
     calc
-      _ = 4*n^2*R*j*(d*W) := by ring
-      _ = 4*n^2*j^2*R^2 := by rw [link];ring
-      _ ≤ 4*n^2*j^2*(L*(q*Q))^2 :=
+      _ = 4*n*u*R*j*(d*W) := by ring
+      _ = 4*n*u*j^2*R^2 := by rw [link];ring
+      _ ≤ 4*n*u*j^2*(L*(q*Q))^2 :=
         Nat.mul_le_mul_left _ (Nat.pow_le_pow_left lim 2)
-      _ = (4*n^2*(L)^2*j^2*q)*(Q*(q*Q)) := by ring
-      _ ≤ d*(Q*(n*G)) := Nat.mul_le_mul long (Nat.mul_le_mul_left _ gain)
+      _ = (4*n*u*L^2*j^2*q)*(Q*(q*Q)) := by ring
+      _ ≤ d*(Q*(u*G)) := Nat.mul_le_mul long (Nat.mul_le_mul_left _ gain)
       _ = _ := by ring
   apply Nat.le_of_mul_le_mul_left _ (show 0 < 2*G^2 by positivity)
   calc
@@ -53,12 +53,6 @@ theorem few_heads {L : ℕ} (np : 1 ≤ n) (dp : 0 < d)
     _ = Q*(2*n*Q*R) + G*(4*n*R*j*W) := by ring
     _ ≤ Q*G^2+G*(Q*G) := Nat.add_le_add (Nat.mul_le_mul_left _ h1) (Nat.mul_le_mul_left _ h2)
     _ = _ := by ring
-
-theorem choose_field (j n L : ℕ) :
-    ∃ a : ℕ, a ≠ 0 ∧ j ≤ 2^a ∧ 2*n^3*L ≤ 2^a ∧ 3*n+1 ≤ 2^a := by
-  let a := 2*n^3*L+3*n+j+1
-  have := Nat.lt_two_pow_self (n:=a)
-  exact ⟨a,by unfold a;omega,by omega,by omega,by omega⟩
 
 theorem gain_le (np : 1 ≤ n) (low : (n+1)*(q*Q) ≤ n*R) :
     q*Q ≤ R ∧ q*Q ≤ n*(R-q*Q) := by
@@ -78,18 +72,18 @@ noncomputable section
 bounds collisions, while the mean uses only the allowed family. -/
 theorem spread {I : Type} [Fintype I] (K : Type) [Field K] [Fintype K]
     (Y : Type) [AddCommGroup Y] [Fintype Y] (T : Finset (Finset I))
-    {j n L : ℕ} (jp : 1 ≤ j) (np : 1 ≤ n) (dp : 0 < Fintype.card I)
+    {j n L u : ℕ} (jp : 1 ≤ j) (up : 1 ≤ u) (dp : 0 < Fintype.card I)
     (large : j ≤ Fintype.card K) (big : 3*n+1 ≤ Fintype.card K)
-    (field : 2*n^3*L ≤ Fintype.card K)
-    (long : 4*n^2*L^2*j^2*Fintype.card K ≤ Fintype.card I)
+    (field : 2*n*u^2*L ≤ Fintype.card K)
+    (long : 4*n*u*L^2*j^2*Fintype.card K ≤ Fintype.card I)
     (valid : ∀ A ∈ T, A.card = j)
-    (low : (n+1)*(Fintype.card K * Fintype.card Y) ≤ n*T.card)
+    (low : (u+1)*(Fintype.card K * Fintype.card Y) ≤ u*T.card)
     (lim : (Fintype.card I).choose j ≤ L*(Fintype.card K*Fintype.card Y))
     (l : ℕ) :
     ∃ w : I × (Fin (2*Fintype.card Y+l) → K) → Y × Ambient l K Y j,
       n*(expanded T w)ᶜ.card ≤ 2*Fintype.card (Y × Ambient l K Y j) := by
   let g := T.card - Fintype.card K * Fintype.card Y
-  obtain ⟨room,gain⟩ := gain_le np low
+  obtain ⟨room,gain⟩ := gain_le up low
   have eq : Fintype.card K * Fintype.card Y + g = T.card := Nat.add_sub_of_le room
   obtain ⟨u,B,P,bound,ok⟩ := Head.balanced Y T eq
   have sub : T ⊆ (univ : Finset I).powersetCard j :=
@@ -102,7 +96,7 @@ theorem spread {I : Type} [Fintype I] (K : Type) [Field K] [Fintype K]
     exact Head.mem_crowd.mpr ⟨sub a, sub c, ne, meet⟩
   have cl := (card_le_card cs).trans (Head.crowd_count I j)
   have few : n*B.card ≤ Fintype.card Y := by
-    apply few_heads np dp Fintype.card_pos Fintype.card_pos field long gain lim
+    apply few_heads up dp Fintype.card_pos Fintype.card_pos field long gain lim
       (pair_eq jp dp)
     exact bound.trans (Nat.add_le_add (Nat.mul_le_mul_left _ cnt)
       ((Nat.mul_le_mul_left (2*g) cl).trans_eq (by unfold g; ring)))

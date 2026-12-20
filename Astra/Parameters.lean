@@ -50,7 +50,7 @@ theorem upperAll (size : 2*r ≤ m) (sm : s ≤ m)
 which gives the requested margin above qP. -/
 theorem tune (ap : 1 ≤ a) (qp : 1 ≤ q)
     (ma : 4*a ≤ m) (mq : 2*q ≤ m) (mr : 2*r ≤ m) :
-    ∃ b s : ℕ, 2^b ≤ m^(r+1) ∧
+    ∃ b s : ℕ, q*2^b ≤ m^(r+1) ∧
       (a+1)*(q*2^b) ≤ a*(s*m.choose r) ∧ a*(s*m.choose r) ≤ (a+2)*(q*2^b) ∧
       (m+s).choose (r+1) ≤ slack r*(q*2^b) := by
   let M := m.choose r
@@ -90,20 +90,19 @@ theorem tune (ap : 1 ≤ a) (qp : 1 ≤ q)
       _ = _ := by ring
   refine ⟨b,s,?_,Nat.find_spec poss,last,upperAll mr sm upper⟩
   calc
-    _ ≤ x := lo
-    _ ≤ m*M := Nat.div_le_self _ _
+    _ ≤ m*M := by omega
     _ ≤ m*m^r := Nat.mul_le_mul_left _ (Nat.choose_le_pow m r)
     _ = _ := (pow_succ' m r).symm
 
 /-- Write k as m full blocks of length q^h and a remainder. We can
 force h above a threshold depending on all possible m at once. -/
 theorem scale {D : ℕ} (dp : 0 < D) (qp : 1 < q)
-    (large : D*q^(2*(q*D)^(r+1)) ≤ k) :
-    ∃ m h : ℕ, D ≤ m ∧ 2*m^(r+1) ≤ h ∧ m*q^h ≤ k ∧ k < (m+1)*q^h := by
+    (large : D*q^(2*((q*D)^(r+1)/q)) ≤ k) :
+    ∃ m h : ℕ, D ≤ m ∧ 2*(m^(r+1)/q) ≤ h ∧ m*q^h ≤ k ∧ k < (m+1)*q^h := by
   let h := Nat.log q (k/D)
-  have low : q^(2*(q*D)^(r+1)) ≤ k/D :=
+  have low : q^(2*((q*D)^(r+1)/q)) ≤ k/D :=
     (Nat.le_div_iff_mul_le dp).mpr (by rw [mul_comm]; exact large)
-  have high : 2*(q*D)^(r+1) ≤ h := Nat.le_log_of_pow_le qp low
+  have high : 2*((q*D)^(r+1)/q) ≤ h := Nat.le_log_of_pow_le qp low
   have p : 0 < k/D := lt_of_lt_of_le (by positivity) low
   have small : q^h ≤ k/D := Nat.pow_log_le_self q p.ne'
   have nextPow : k/D < q^h*q := by
@@ -114,7 +113,7 @@ theorem scale {D : ℕ} (dp : 0 < D) (qp : 1 < q)
     (by rw [mul_comm];exact (Nat.le_div_iff_mul_le dp).mp small)
   have mb : m < q*D := (Nat.div_lt_iff_lt_mul p').mpr
     (((Nat.div_lt_iff_lt_mul dp).mp nextPow).trans_eq (by ring))
-  exact ⟨m,h,md,(Nat.mul_le_mul_left _ (Nat.pow_le_pow_left mb.le _)).trans high,
+  exact ⟨m,h,md,(Nat.mul_le_mul_left _ (Nat.div_le_div_right (Nat.pow_le_pow_left mb.le _))).trans high,
     Nat.div_mul_le_self k _,(Nat.div_lt_iff_lt_mul p').mp (Nat.lt_succ_self m)⟩
 
 end Astra.Hamming
