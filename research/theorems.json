@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "ORDER-027",
+      "title": "Compatibility order and finite witnesses for adaptive recovery",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "With m sensors, independent adversarial choices across calls, bounded scalar loss target and k ≤ m calls, worst-case error is the supremum over priors with at most twice the falling factorial (m)_k states. See research/hierarchy-027.md."
+    },
+    {
+      "id": "CONVEX-027",
+      "title": "A continuous sharp example for convex reply sets",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Compact convex replies in dimension p have order at most p+1 by Helly. Continuous polynomial slabs attain the threshold and give strict adaptive separations on integer priors. See research/hierarchy-027.md."
+    },
+    {
+      "id": "PLACES-027",
+      "title": "Simultaneous local quadratic factor labels",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For r ≥ 2, at least 2^r−1 nontrivial rational square classes are required for every group of fewer than r places to share a locally square label. Equality requires all nonzero classes in an r-space of local rank at most one everywhere, and is attained. See research/hierarchy-027.md."
     }
   ]
 }
