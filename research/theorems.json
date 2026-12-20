@@ -360,6 +360,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-064.md."
+    },
+    {
+      "id": "CURVE-065",
+      "title": "Curvature from minimum repair costs",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-065.md."
+    },
+    {
+      "id": "STRETCH-065",
+      "title": "Exact distortion of three loop transports",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-065.md."
+    },
+    {
+      "id": "PROFILE-065",
+      "title": "Small subfamilies determining optimal distortion",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-065.md."
+    },
+    {
+      "id": "ADAPT-065",
+      "title": "Adaptive splitting of balanced parity candidates",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-065.md."
     }
   ]
 }
