@@ -563,6 +563,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-081.md."
+    },
+    {
+      "id": "TRANSFER-082",
+      "title": "Learning balanced Fisher objectives from one scale and the refitting boundary",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-082.md."
     }
   ]
 }
