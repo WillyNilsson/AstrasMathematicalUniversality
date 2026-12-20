@@ -577,6 +577,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-083.md."
+    },
+    {
+      "id": "DISCOVERY-084",
+      "title": "Relabeling, robust sign recovery and temporal direction sensors",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-084.md."
     }
   ]
 }
