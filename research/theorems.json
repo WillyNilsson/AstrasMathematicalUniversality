@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "RIGIDITY-022",
+      "title": "Classification of minimum designs near the doubling bound",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For h ≥ 1 and 7d·2^h/8 < B ≤ d·2^h with depth cap B+d, every spanning design of size h+1 is a seed s and h doubles with B ≤ 2^h s ≤ B+d, 1 ≤ s ≤ d. No smaller design spans. See research/rigidity-022.md."
+    },
+    {
+      "id": "GROWTH-022",
+      "title": "Growing absolute noise penalty at fixed precision allowance",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "At d=16, B=15·2^h and h ≥ 5, the shortest deterministic budget for a real split has an extra minimax factor 2^(h−3) over unrestricted measurement. See research/rigidity-022.md."
+    },
+    {
+      "id": "STRETCH-022",
+      "title": "Log-ratio queries and the cycle consistency penalty",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For positive planar lines with fixed axes, graph edge log comparisons and separate edge estimates, the factor is optimal spanner stretch. On an n-cycle with consistent estimates the ratio between shortest and full budgets is n/2. See research/rigidity-022.md."
     }
   ]
 }
