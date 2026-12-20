@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "EXTEND-031",
+      "title": "Prescribing alternating pairing matrices of every even rank",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proposed norm variation and Chebotarev argument for varying curves. See research/extension-031.md."
+    },
+    {
+      "id": "PARTNER-031",
+      "title": "A fourth class for D=16769",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proposed explicit quartic and rank-four pairing calculation. See research/extension-031.md."
+    },
+    {
+      "id": "LAYERS-031",
+      "title": "Prime-power ranks and an isogeny comparison",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Finite perfect alternating pairings and an order-eight lower bound using external descent data. See research/extension-031.md."
     }
   ]
 }
