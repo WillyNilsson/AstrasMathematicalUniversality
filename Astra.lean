@@ -14,3 +14,11 @@ public import Astra.PrepPrices
 public import Astra.TenTable
 public import Astra.Compact
 public import Astra.SharpCases
+public import Astra.PrimeBand
+public import Astra.Avoid
+public import Astra.Sieve
+public import Astra.Rough
+public import Astra.FieldLines
+public import Astra.LineLift
+public import Astra.Tune
+public import Astra.TunedRate

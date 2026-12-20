@@ -657,6 +657,51 @@
       "notes": "A code meets the exact-two volume lower bound with equality if and only if its length is 2, 3, 4 or 7.",
       "module": "Astra.SharpCases",
       "declaration": "Astra.Hamming.exactTwoEquality"
+    },
+    {
+      "id": "HAM-SUPP-ROUGH",
+      "title": "Composite coloring alphabets in a short interval",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The color count uses at most 400 primes with multiplicity, all above the requested power of two. Elementary interval sieve.",
+      "module": "Astra.Rough",
+      "declaration": "Astra.Alphabet.rough_exists"
+    },
+    {
+      "id": "HAM-SUPP-TUNED-CODE",
+      "title": "A tunable exact-two cover at every sufficiently large length",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For j at least 13 and z = 2^j the threshold is z^(401 z). The numerator in the covering price is 2.",
+      "module": "Astra.TunedRate",
+      "declaration": "Astra.Hamming.tunedWitness"
+    },
+    {
+      "id": "HAM-SUPP-TUNED-PRICE",
+      "title": "Explicit excess at radius two for both densities",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The excess over one is at most 2200/z at all n at least z^(401 z) for z = 2^j, j at least 13.",
+      "module": "Astra.TunedRate",
+      "declaration": "Astra.Hamming.tunedBound"
+    },
+    {
+      "id": "HAM-SUPP-TUNED-EXACT",
+      "title": "Radius two exact spheres at logarithmic rate",
+      "kind": "research",
+      "status": "verified",
+      "notes": "All lengths, excess O(log log n / log n), no unproved number-theory hypothesis.",
+      "module": "Astra.TunedRate",
+      "declaration": "Astra.Hamming.exactTwoRate"
+    },
+    {
+      "id": "HAM-SUPP-TUNED-BALL",
+      "title": "Radius two balls at logarithmic rate",
+      "kind": "research",
+      "status": "verified",
+      "notes": "All lengths, excess O(log log n / log n), transfers the same exact cover.",
+      "module": "Astra.TunedRate",
+      "declaration": "Astra.Hamming.ballTwoRate"
     }
   ]
 }
