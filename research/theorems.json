@@ -472,6 +472,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-068.md."
+    },
+    {
+      "id": "WEIGHT-069",
+      "title": "Candidate-weighted prefix and congruence bounds",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-069.md."
     }
   ]
 }
