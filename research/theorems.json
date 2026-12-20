@@ -882,6 +882,60 @@
       "notes": "For n ≥ 135·2^109 both normalized radius-two densities are at most 11/10. The proof checks 81 intervals and all their binary dilations.",
       "module": "Astra.RelabelTable",
       "declaration": "Astra.Hamming.tenPercentRelabeled"
+    },
+    {
+      "id": "HAM-SUPP-RECIPE-COST",
+      "title": "A logarithmic constraint for projective color changes",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Applies to the arithmetic recipes Builds. The width and price of arbitrary binary coverings need not satisfy this constraint.",
+      "module": "Astra.RecipeCost",
+      "declaration": "Astra.Recipe.Builds.logBudget"
+    },
+    {
+      "id": "HAM-SUPP-RECIPE-LINES",
+      "title": "Products of projective lines obey the recipe lower bound",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Counts the union of images with a common zero. All components of the input alphabet expand to the same degree.",
+      "module": "Astra.RecipeLift",
+      "declaration": "Astra.Recipe.Builds.fromLines"
+    },
+    {
+      "id": "HAM-SUPP-RECIPE-LOWER",
+      "title": "An infinite sequence of nominal prices with excess at least log log n divided by 10 log n",
+      "kind": "research",
+      "status": "verified",
+      "notes": "At lengths 3 times powers of two, for every fitting recipe. This bounds the nominal price in the model, not the true density.",
+      "module": "Astra.RecipeRate",
+      "declaration": "Astra.Recipe.nominalOften"
+    },
+    {
+      "id": "HAM-SUPP-RECIPE-UPPER",
+      "title": "The matching order of nominal prices is attainable",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The logarithmic construction gives certified recipes and actual exact-two covers.",
+      "module": "Astra.TunedRate",
+      "declaration": "Astra.Hamming.nominalUpper"
+    },
+    {
+      "id": "HAM-SUPP-RECIPE-OBSTRUCTION",
+      "title": "A finite obstruction to the ten-percent guarantee within the recipe model",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Both price formulas exceed 11/10 at 269·2^72. Different color changes can avoid the restriction.",
+      "module": "Astra.RecipeLimit",
+      "declaration": "Astra.Recipe.Builds.finiteObstruction"
+    },
+    {
+      "id": "HAM-SUPP-RECIPE-CUTOFF",
+      "title": "A lower bound for all-length thresholds in the recipe model",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For nominal prices only. This is separate from the unrestricted lower bound from n = 26.",
+      "module": "Astra.RecipeLimit",
+      "declaration": "Astra.Recipe.methodCutoff"
     }
   ]
 }

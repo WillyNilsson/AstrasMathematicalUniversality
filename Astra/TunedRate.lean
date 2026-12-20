@@ -1,7 +1,6 @@
 module
 
-public import Astra.Tune
-public import Astra.LogRate
+public import Astra.RecipeLift
 
 /-!
 # An all-length rate for radius two
@@ -13,16 +12,15 @@ certificate use the same lifting lemma, with different alphabet choices.
 @[expose] public section
 
 namespace Astra.Hamming
-open Finset Filter Asymptotics Astra.Alphabet
+open Finset Filter Asymptotics Astra.Alphabet Astra.Recipe
 open scoped Classical
 noncomputable section
 
 variable {b n m u q s z p h t v w j : ℕ}
 
 set_option exponentiation.threshold 500 in
-theorem tunedWitness (jp : 13 ≤ j) (large : tuneThreshold j ≤ n) :
-    ∃ B, 0 < B ∧ 2^j*(n+1) ≤ (2^j+1005)*B ∧
-      ∃ D : Finset (Word n), Exact 2 D ∧ D.card*B^2 ≤ 2*2^n := by
+theorem tunedCertified (jp : 13 ≤ j) (large : tuneThreshold j ≤ n) :
+    ∃ B, Certified n B ∧ 2^j*(n+1) ≤ (2^j+1005)*B := by
   let z := 2^j
   have big : 8192 ≤ z := Nat.pow_le_pow_right (by decide : 0 < 2) jp
   have zp : 0 < z := by omega
@@ -39,18 +37,28 @@ theorem tunedWitness (jp : 13 ≤ j) (large : tuneThreshold j ≤ n) :
     exact seed.trans (hh.le.trans (Nat.pow_le_pow_right (by decide) vp.le))
   have qp := r.positive
   have eq : 2^(j*400)=z^400 := pow_mul 2 _ _
-  refine ⟨_,by unfold prepBase;positivity,hi,line.scale (u:=j*400) (by omega) (by
-    rw [eq];exact r.size zp) enough ?_⟩
-  rw [eq]
-  apply Nat.le_of_mul_le_mul_left _ zp
-  linarith only [lo,Nat.mul_le_mul_right (2^v) width]
+  have small : q ≤ 2^(j*400) := by rw [eq];exact r.size zp
+  have fit : prepLength j*(((2^(j*400)-1)*h+1)*2^v) ≤ n := by
+    rw [eq]
+    apply Nat.le_of_mul_le_mul_left _ zp
+    linarith only [lo,Nat.mul_le_mul_right (2^v) width]
+  refine ⟨_,⟨?_,line.scale (u:=j*400) (by omega) small enough fit⟩,hi⟩
+  have src : Builds (2^(j*400)) (2^(j*400)) (j*400) := .seed le_rfl
+  have built := src.fromLines line qp small (by omega)
+  exact ⟨_,built.relabel (v:=v) (by positivity) le_rfl
+    (by unfold prepLength prepBase;omega : 2^(2*j+2) ≤ prepLength j) fit⟩
 
-theorem tunedBound (jp : 13 ≤ j) (large : tuneThreshold j ≤ n) :
-    exactDensity 2 n ∈ Set.Icc (1:ℝ) (1+2200/2^j) ∧
-    ballDensity 2 n ∈ Set.Icc (1:ℝ) (1+2200/2^j) := by
-  obtain ⟨B,pos,hi,C,cov,h⟩ := tunedWitness jp large
+theorem tunedWitness (jp : 13 ≤ j) (large : tuneThreshold j ≤ n) :
+    ∃ B, 0 < B ∧ 2^j*(n+1) ≤ (2^j+1005)*B ∧
+      ∃ D : Finset (Word n), Exact 2 D ∧ D.card*B^2 ≤ 2*2^n := by
+  obtain ⟨B,p,h⟩ := tunedCertified jp large
+  exact ⟨B,p.pos,h,p.2⟩
+
+theorem nominalBound (jp : 13 ≤ j) (large : tuneThreshold j ≤ n) :
+    ∃ B, Certified n B ∧ ballPrice n B ≤ (1:ℝ)+2200/2^j := by
+  obtain ⟨B,p,hi⟩ := tunedCertified jp large
+  have pos := p.pos
   have np : 0 < n := (show 0 < tuneThreshold j by unfold tuneThreshold;positivity).trans_le large
-  obtain ⟨x,y⟩ := densityPairCost (by positivity) cov h
   have big : 8192 ≤ 2^j := Nat.pow_le_pow_right (by decide : 0 < 2) jp
   have loss : (2^j+1005)^2 ≤ (2^j+2200)*2^j := by nlinarith only [big]
   have upper (k : ℕ) (hk : k ≤ volume n 2) : (2:ℝ)*k/↑(B^2:ℕ) ≤ 1+2200/2^j := by
@@ -64,17 +72,30 @@ theorem tunedBound (jp : 13 ≤ j) (large : tuneThreshold j ≤ n) :
     rw [show (1:ℝ)+2200/2^j=(2^j+2200)/2^j by field_simp,
       div_le_div_iff₀ (by positivity) (by positivity)]
     exact_mod_cast nat
+  have b : (2:ℝ)*volume n 2=(n:ℝ)^2+n+2 := by
+    exact_mod_cast (show 2*volume n 2=n^2+n+2 by linarith only [ballDouble n])
+  have e := upper _ le_rfl
+  rw [b,Nat.cast_pow] at e
+  exact ⟨B,p,e⟩
+
+theorem tunedBound (jp : 13 ≤ j) (large : tuneThreshold j ≤ n) :
+    exactDensity 2 n ∈ Set.Icc (1:ℝ) (1+2200/2^j) ∧
+    ballDensity 2 n ∈ Set.Icc (1:ℝ) (1+2200/2^j) := by
+  obtain ⟨B,p,h⟩ := nominalBound jp large
+  obtain ⟨D,cov,_⟩ := p.2
   obtain ⟨X,hx,sx⟩ := minimum_attained cov
   obtain ⟨Y,hy,sy⟩ := minimum_attained cov.covers
-  refine ⟨⟨?_,x.trans (upper _ (sphere_le_ball _ _))⟩,⟨?_,y.trans (upper _ le_rfl)⟩⟩
+  refine ⟨⟨?_,p.realizes.1.trans ((comparePrice _ _).trans h)⟩,⟨?_,p.realizes.2.trans h⟩⟩
   · rw [exactDensity,le_div_iff₀ (by positivity),one_mul,←sx]
     exact_mod_cast exactLower hx
   · rw [ballDensity,le_div_iff₀ (by positivity),one_mul,←sy]
     exact_mod_cast ballLower hy
 
-theorem tunedRate {f : ℕ → ℝ} (which : f = exactDensity 2 ∨ f = ballDensity 2) :
-    (fun n => f n - 1) =O[atTop] (fun n : ℕ => Real.log (Real.log n) / Real.log n) := by
-  apply IsBigO.of_bound ((2200:ℝ)*(16*802))
+/-- An arithmetic derivation and a real cover at the matching order of
+nominal excess. The lower bound for recipes is in Astra.RecipeRate. -/
+theorem nominalUpper :
+    ∀ᶠ n : ℕ in atTop, ∃ t, Certified n t ∧
+      ballPrice n t ≤ 1 + (2200*(16*802):ℝ)*Real.log (Real.log n)/Real.log n := by
   obtain ⟨K,big⟩ : ∃ K : ℕ, 802*13*4096 ≤ K := ⟨_,le_rfl⟩
   filter_upwards [eventually_ge_atTop (2^K : ℕ),
     eventually_ge_atTop (2^802:ℕ), eventually_ge_atTop (16:ℕ)] with n large base np
@@ -102,24 +123,41 @@ theorem tunedRate {f : ℕ → ℝ} (which : f = exactDensity 2 ∨ f = ballDens
     apply Nat.pow_le_pow_right (by decide)
     rw [pow_one]
     linarith only [Nat.mul_le_mul_left (401*binaryLength u) e]
-  have bd := tunedBound jp hn
-  have hx : f n ∈ Set.Icc (1:ℝ) (1+2200/2^binaryLength u) :=
-    which.elim (fun h => h.symm ▸ bd.1) (fun h => h.symm ▸ bd.2)
+  obtain ⟨t,c,hx⟩ := nominalBound jp hn
+  refine ⟨t,c,hx.trans (add_le_add le_rfl ?_)⟩
   have pl : 0 < Real.log n := by linarith [(logLarge np).1]
   have pp : 0 < Real.log (Real.log n) := by linarith [(logLarge np).2,logTwoBounds.1]
   have ls := logLogScale (C:=802) (d:=1) (by decide) le_rfl up np b hi
   norm_num only [Nat.cast_one,inv_one,Real.rpow_one,Nat.cast_ofNat] at ls
-  have price : (f n - 1)*u ≤ 2200 := by
-    have small : (u:ℝ) ≤ 2^binaryLength u := by
-      exact_mod_cast (Nat.lt_pow_succ_log_self (by decide : 1 < 2) u).le
-    apply (mul_le_mul_of_nonneg_left small (sub_nonneg.mpr hx.1)).trans
-    apply (le_div_iff₀ (by positivity)).mp
-    linarith only [hx.2]
-  rw [Real.norm_eq_abs,abs_of_nonneg (sub_nonneg.mpr hx.1),
-    Real.norm_eq_abs,abs_of_pos (div_pos pp pl),←mul_div_assoc,le_div_iff₀ pl]
+  have small : (u:ℝ) ≤ 2^binaryLength u := by
+    exact_mod_cast (Nat.lt_pow_succ_log_self (by decide : 1 < 2) u).le
   have sc := (div_le_iff₀ pp).mp ls
-  linarith only [mul_le_mul_of_nonneg_left sc (sub_nonneg.mpr hx.1),
-    mul_le_mul_of_nonneg_right price pp.le]
+  rw [div_le_div_iff₀ (by positivity) pl]
+  linarith only [sc,mul_le_mul_of_nonneg_right small pp.le]
+
+theorem tunedRate {f : ℕ → ℝ} (which : f = exactDensity 2 ∨ f = ballDensity 2) :
+    (fun n => f n - 1) =O[atTop] (fun n : ℕ => Real.log (Real.log n) / Real.log n) := by
+  apply IsBigO.of_bound ((2200:ℝ)*(16*802))
+  filter_upwards [nominalUpper,eventually_ge_atTop (16:ℕ)] with n exist np
+  obtain ⟨t,p,h⟩ := exist
+  obtain ⟨D,cov,_⟩ := p.2
+  have right : f n ≤ ballPrice n t := by
+    rcases which with rfl|rfl
+    · exact p.realizes.1.trans (comparePrice _ _)
+    · exact p.realizes.2
+  have left : 1 ≤ f n := by
+    rcases which with rfl|rfl
+    · obtain ⟨X,hx,sx⟩ := minimum_attained cov
+      rw [exactDensity,le_div_iff₀ (by positivity),one_mul,←sx]
+      exact_mod_cast exactLower hx
+    · obtain ⟨Y,hy,sy⟩ := minimum_attained cov.covers
+      rw [ballDensity,le_div_iff₀ (by positivity),one_mul,←sy]
+      exact_mod_cast ballLower hy
+  have pl : 0 < Real.log n := by linarith [(logLarge np).1]
+  have pp : 0 < Real.log (Real.log n) := by linarith [(logLarge np).2,logTwoBounds.1]
+  rw [Real.norm_eq_abs,abs_of_nonneg (sub_nonneg.mpr left),
+    Real.norm_eq_abs,abs_of_pos (div_pos pp pl),←mul_div_assoc]
+  linarith only [right,h]
 
 theorem exactTwoRate :
     (fun n => exactDensity 2 n - 1) =O[atTop]
