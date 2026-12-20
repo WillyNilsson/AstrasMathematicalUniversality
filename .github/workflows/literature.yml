@@ -6,6 +6,7 @@ on:
     paths:
       - 'research/literature.json'
       - 'scripts/literature.py'
+      - 'scripts/review_report.py'
       - '.github/workflows/literature.yml'
   workflow_dispatch:
   schedule:
@@ -30,12 +31,16 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           LITERATURE_CONTACT: ${{ vars.LITERATURE_CONTACT }}
         run: python3 scripts/literature.py
+      - name: Build a reading list from available results
+        if: always() && hashFiles('.research-build/literature.json') != ''
+        run: python3 scripts/review_report.py reading
       - name: Upload literature report even if one source failed
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: literature-monitor
           path: |
+            .research-build/reading.md
             .research-build/literature.json
             .research-build/literature.md
           include-hidden-files: true

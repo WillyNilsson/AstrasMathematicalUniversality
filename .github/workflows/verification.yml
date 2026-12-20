@@ -6,6 +6,10 @@ on:
   pull_request:
   workflow_dispatch:
 
+concurrency:
+  group: research-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
@@ -42,12 +46,27 @@ jobs:
           git rev-parse HEAD > .research-build/commit.txt
           lean --version > .research-build/lean-version.txt
           python3 --version > .research-build/python-version.txt
+          python3 scripts/review_report.py review
           git diff --exit-code -- lean-toolchain lake-manifest.json lakefile.toml
+      - name: Summarize coverage
+        run: |
+          python3 - <<'PYTHON'
+          import json, os
+          from pathlib import Path
+          out = Path(".research-build")
+          rows = json.loads((out/"theorems.json").read_text())["theorems"]
+          research = [e for e in rows if e["kind"] == "research"]
+          verified = sum(e["status"] == "verified" and e.get("audit_status") == "passed" for e in research)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              print(f"**{verified} of {len(research)} research entries have audited Lean proofs.**", file=summary)
+              print("Download research-verification for review.md, manuscript notes and numerical evidence.", file=summary)
+          PYTHON
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: research-verification
           path: |
             .research-build/kernel-check.txt
+            .research-build/review.md
             .research-build/theorems.json
             .research-build/numerics.json
             .research-build/research-notes.md
