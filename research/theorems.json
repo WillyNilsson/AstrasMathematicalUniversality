@@ -603,6 +603,24 @@
       "notes": "At every n≥2^162 both the exact and ball density at radius two are at most 1.1. No optimality claim about the cutoff.",
       "module": "Astra.TenTable",
       "declaration": "Astra.Hamming.tenPercentAll"
+    },
+    {
+      "id": "HAM-SUPP-41-REPAIR",
+      "title": "A 41-bit replacement for the 48-bit repair",
+      "kind": "research",
+      "status": "verified",
+      "notes": "A binary table supplies two distinct positions for each of the 512 high digits, including zero. The resulting exact-two construction works at all lengths from 1065 with the stated price.",
+      "module": "Astra.Compact",
+      "declaration": "Astra.Hamming.compactCover"
+    },
+    {
+      "id": "HAM-SUPP-1065",
+      "title": "Less than 8.1 percent exact excess at 1065 bits",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The exact density is at most 141645/131072. The ordinary density bound is 283823/262144.",
+      "module": "Astra.Compact",
+      "declaration": "Astra.Hamming.compact1065"
     }
   ]
 }

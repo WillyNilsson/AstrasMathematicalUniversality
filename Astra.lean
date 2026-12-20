@@ -12,3 +12,4 @@ public import Astra.Barrier
 public import Astra.Suffix
 public import Astra.PrepPrices
 public import Astra.TenTable
+public import Astra.Compact
