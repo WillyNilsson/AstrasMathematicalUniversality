@@ -549,6 +549,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-079.md."
+    },
+    {
+      "id": "FLAG-080",
+      "title": "Pairwise optimum deadlines without a common measurement sequence",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-080.md."
     }
   ]
 }
