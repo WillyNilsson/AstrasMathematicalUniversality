@@ -108,6 +108,34 @@
       "module": "Astra.Growth",
       "declaration": "Astra.Hamming.thresholdGrowth",
       "notes": "The length threshold is bounded by an exponential of a polynomial in the accuracy parameter."
+    },
+    {
+      "id": "TREE-053",
+      "title": "Rank-sensitive interval bound on witness span",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-053.md."
+    },
+    {
+      "id": "BUDGET-053",
+      "title": "A stronger randomized hiding lower bound",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-053.md."
+    },
+    {
+      "id": "CLOCK-053",
+      "title": "Stationary seven-symbol feedback experiment",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-053.md."
+    },
+    {
+      "id": "TRADE-053",
+      "title": "Feedback and noise in aligned parity blocks",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-053.md."
     }
   ]
 }
