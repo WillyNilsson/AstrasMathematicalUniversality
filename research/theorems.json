@@ -108,6 +108,34 @@
       "module": "Astra.Growth",
       "declaration": "Astra.Hamming.thresholdGrowth",
       "notes": "The length threshold is bounded by an exponential of a polynomial in the accuracy parameter."
+    },
+    {
+      "id": "BRIDGE-056",
+      "title": "Labelled copies and injective norm bounds",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-056.md."
+    },
+    {
+      "id": "RESOURCE-056",
+      "title": "Mixed access norms for distributed parity",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-056.md."
+    },
+    {
+      "id": "SEARCH-056",
+      "title": "Resource placement and automatic witness discovery",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-056.md."
+    },
+    {
+      "id": "RUN-056",
+      "title": "Conditional exponential bound at run cuts",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-056.md."
     }
   ]
 }
