@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "DIMENSION-038",
+      "title": "Visibility boxes in arbitrary dimension",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Top-to-bottom maps of product resolutions. See research/findings-038.md."
+    },
+    {
+      "id": "CONFLICT-038",
+      "title": "Conflict graph coloring and packet costs",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Arbitrary dimension allowed. One bad packet and repeated queries. See research/findings-038.md."
+    },
+    {
+      "id": "COUPLED-038",
+      "title": "A cyclic-test obstruction and a minimal replacement",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "The coupled module with square-zero maximal ideal and its linear dual. See research/findings-038.md."
+    },
+    {
+      "id": "PERSIST-038",
+      "title": "Selective persistence rank queries",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Instance-dependent savings against the triangular rank table. See research/findings-038.md."
     }
   ]
 }
