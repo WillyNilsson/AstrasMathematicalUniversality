@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "EXPAND-041",
+      "title": "Backward and forecast radii on the expanding circle",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Consecutive readings and strict no-wrap noise threshold. See research/findings-041.md."
+    },
+    {
+      "id": "COUPLING-041",
+      "title": "Role of the preceding coordinate in a nonlinear recurrence",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Known and unknown preceding states give different minimax behavior. See research/findings-041.md."
+    },
+    {
+      "id": "RATE-041",
+      "title": "Resolution and conditional entropy in expanding dynamics",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Separate deterministic and exact base-m observation models. See research/findings-041.md."
+    },
+    {
+      "id": "ACCEL-041",
+      "title": "Optimal bounded-error acceleration schedules",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Exact finite schedule benchmark with independent vertex check. See research/findings-041.md."
     }
   ]
 }
