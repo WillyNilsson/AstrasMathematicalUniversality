@@ -528,6 +528,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-076.md."
+    },
+    {
+      "id": "DELAY-077",
+      "title": "Optimal early error and Fisher trace with identical access deadlines",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-077.md."
     }
   ]
 }
