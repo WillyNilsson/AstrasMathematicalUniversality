@@ -9,6 +9,34 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "DUAL-039",
+      "title": "Top-degree detection via the dual module",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Finite-dimensional modules over a polynomial ring, labelled tensor homology maps. See research/findings-039.md."
+    },
+    {
+      "id": "MINIMUM-039",
+      "title": "Minimum coefficient dimension with input budgets",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Counts distinct indecomposable types and multiplicities for bounded cycles. See research/findings-039.md."
+    },
+    {
+      "id": "COVER-039",
+      "title": "Packet distance via type coverage",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Whole labelled maps and separate corruption budget per packet. See research/findings-039.md."
+    },
+    {
+      "id": "OPERATOR-039",
+      "title": "Recovery of operators commuting with a known shift",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Exact vector inputs with known chains. Comparison against rational elimination. See research/findings-039.md."
     }
   ]
 }
