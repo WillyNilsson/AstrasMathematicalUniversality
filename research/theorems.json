@@ -493,6 +493,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-071.md."
+    },
+    {
+      "id": "TAIL-072",
+      "title": "Exact conditional depth across five complete continuation trees",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-072.md."
     }
   ]
 }
