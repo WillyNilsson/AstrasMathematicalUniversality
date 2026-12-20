@@ -304,6 +304,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-062.md."
+    },
+    {
+      "id": "METRIC-063",
+      "title": "Invariant metric from strict minor symmetries",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-063.md."
+    },
+    {
+      "id": "PATCH-063",
+      "title": "Overlapping reports with nonlinear constraints",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-063.md."
+    },
+    {
+      "id": "RATIO-063",
+      "title": "Adjacent minor measurements and repair bounds",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-063.md."
+    },
+    {
+      "id": "COMPRESS-063",
+      "title": "Order optimization from product terms",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-063.md."
     }
   ]
 }
