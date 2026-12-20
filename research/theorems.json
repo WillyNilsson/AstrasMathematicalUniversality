@@ -108,6 +108,34 @@
       "module": "Astra.Growth",
       "declaration": "Astra.Hamming.thresholdGrowth",
       "notes": "The length threshold is bounded by an exponential of a polynomial in the accuracy parameter."
+    },
+    {
+      "id": "REV-054",
+      "title": "Stationary feedback discrimination of playback orientation",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-054.md."
+    },
+    {
+      "id": "PRODUCT-054",
+      "title": "Multiplicative bias under local payload measurements",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-054.md."
+    },
+    {
+      "id": "TEST-054",
+      "title": "CHSH comparison and aligned schedule enumeration",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-054.md."
+    },
+    {
+      "id": "LIMIT-054",
+      "title": "Polynomial rank profiles with large interval capacity",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-054.md."
     }
   ]
 }
