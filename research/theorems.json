@@ -479,6 +479,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-069.md."
+    },
+    {
+      "id": "LINEAR-070",
+      "title": "Linear address tables for near-optimal adaptive recovery",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-070.md."
     }
   ]
 }
