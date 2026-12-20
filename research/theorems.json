@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "TWISTS-030",
+      "title": "Quartic twists and tangent pairings on one elliptic curve",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For squarefree D with pairwise quadratic residue prime factors 1 mod 8, the quartics 2y²=u x⁴−D/u give classes z_2+z_u on E_D. Primitive conic triples determine the tangent pairing bits. See research/matrix-030.md."
+    },
+    {
+      "id": "MATRIX-030",
+      "title": "Explicit candidate rank certificates for Sha[2]",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Conditional on TWISTS-030 and the pairing calculation, four separate curves have binary pairing ranks at least 4, 6, 8 and 10 respectively on the supplied classes. See research/matrix-030.md."
+    },
+    {
+      "id": "MISSED-030",
+      "title": "A quartic passing the earlier sign and prime tangent tests",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "D=16769 passes both earlier tests. Rank zero rules out rational points under recorded arithmetic inputs. The proposed missing-coset analysis also uses PARI descent data. See research/matrix-030.md."
     }
   ]
 }
