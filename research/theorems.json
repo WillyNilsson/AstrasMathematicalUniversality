@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "INDUCED-028",
+      "title": "Minimal failures detected on induced complexes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For r ≥ 2, the reduced cohomology rank in degree r−2 on a set of r vertices is one exactly for a minimal incompatible set, and zero otherwise. See research/cohomology-028.md."
+    },
+    {
+      "id": "COST-028",
+      "title": "Recovering an identification budget from induced Euler sums",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Summing signed reduced Betti numbers by subset size determines the face counts and the identification cost with one distinguished sensor plus all pair sensors. See research/cohomology-028.md."
+    },
+    {
+      "id": "QUARTIC-028",
+      "title": "Simultaneous reciprocity signs on Reichardt–Lind type curves",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For D a nonempty squarefree product of primes p ≡ 1 mod 8, the smooth projective curve 2y²=x⁴−D is everywhere locally soluble. Negative product of the signs 2^((p−1)/4) mod p obstructs a rational point. For at least two factors the relaxed sign complex is then a simplex boundary. Classical inputs and torsor interpretation are distinguished in the note. See research/cohomology-028.md."
     }
   ]
 }
