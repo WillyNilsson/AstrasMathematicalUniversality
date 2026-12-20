@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "ENVELOPE-023",
+      "title": "Reconstruction via ordered projected rows",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For m independent rows spanning a coordinate target with retained minor Q, convex mixtures of ordered p u_i − u_j on ordinary columns give coefficient norm at most 2p^m / ((p−1)|det Q|) for p ≥ 2. See research/envelope-023.md."
+    },
+    {
+      "id": "DEPTH-023",
+      "title": "Subpolynomial relative loss at minimum budget",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For unrestricted nonnegative real splits at depth B+d, q=ceil(B/d), the real scalar minimax factor at the shortest budget divided by the unrestricted factor is at most exp(O(log q / log log q)) as q grows. Uniform boundedness remains open here. See research/envelope-023.md."
+    },
+    {
+      "id": "MARKOV-023",
+      "title": "Classical Markov inequality and endpoint differentiation",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Classical rederivation. Real degree at most n, n ≥ 1, interval [−1,1]. Chebyshev extrema uniquely attain factor n² among fixed sets of n+1 samples for the derivative at 1. The proof of the full Markov inequality uses an additional oscillation argument. Registry status refers to local verification. See research/envelope-023.md."
     }
   ]
 }
