@@ -514,6 +514,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-074.md."
+    },
+    {
+      "id": "REFIT-075",
+      "title": "Timing of efficient information in exact recovery trees",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-075.md."
     }
   ]
 }
