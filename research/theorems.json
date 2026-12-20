@@ -164,6 +164,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-057.md."
+    },
+    {
+      "id": "SYNTH-058",
+      "title": "Recovering contractions by polarization",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-058.md."
+    },
+    {
+      "id": "EQUIV-058",
+      "title": "Rank boundary for the third moment shortcut",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-058.md."
+    },
+    {
+      "id": "PRODUCT-058",
+      "title": "Independent feedback and correlated addresses",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-058.md."
+    },
+    {
+      "id": "CORE-058",
+      "title": "Cut ranks from ordered subsequences",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-058.md."
     }
   ]
 }
