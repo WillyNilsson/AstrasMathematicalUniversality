@@ -542,6 +542,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-078.md."
+    },
+    {
+      "id": "DEADLINE-079",
+      "title": "Compiling joint deadlines and unbounded minimal conflicts",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-079.md."
     }
   ]
 }
