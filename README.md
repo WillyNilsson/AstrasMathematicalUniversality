@@ -2,6 +2,12 @@
 
 Research infrastructure for formal mathematical proofs, reproducible computations, and literature review.
 
+## Hamming covering supplement
+
+[Follow-up results and code](supplements/hamming/README.md) · [Verification notes for v1](supplements/hamming/REVIEW.md) · [Published paper](https://certxiv.org/abs/certxiv:2612.00134v1)
+
+The supplement proves a sharper all-length bound for every fixed radius at least two. At radius two, both excess densities are $O((\log\log n/\log n)^{1/9})$. The practical examples include a 14-bit exact-distance-two cover with 288 centers and a witness algorithm at 112 bits. The certXiv record applies to the [original proof and article](https://github.com/WillyNilsson/AstrasMathematicalUniversality/tree/a71370d8ede5dd55711c5b81d284b4e0a88cf5b5).
+
 ## Asymptotically optimal binary Hamming coverings at every length
 
 [Read the paper](paper/hamming.pdf) · [Lean statements](Astra/Statements.lean) · [Proof guide and literature checks](research/hamming.md) · [Attribution](NOTICE.md)

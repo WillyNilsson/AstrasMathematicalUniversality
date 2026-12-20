@@ -1,0 +1,192 @@
+{
+  "theorems": [
+    {
+      "id": "INFRA-001",
+      "title": "Natural-number addition commutes",
+      "kind": "infrastructure",
+      "status": "verified",
+      "module": "Astra.Infrastructure",
+      "declaration": "Astra.Infrastructure.addition_commutes",
+      "notes": "Smoke test for the Lean compilation and axiom audit pipeline.",
+      "axioms": [],
+      "lean_statement": "Astra.Infrastructure.addition_commutes (a b : ℕ) : a + b = b + a",
+      "audit_status": "passed"
+    },
+    {
+      "id": "HAM-EXACT",
+      "title": "Exact binary sphere covers at every length",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For each fixed positive radius, every sufficiently large binary cube admits an exact-radius cover within any given relative error of the counting bound.",
+      "module": "Astra.Limits",
+      "declaration": "Astra.Hamming.exactDensity_tendsto_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lean_statement": "Astra.Hamming.exactDensity_tendsto_one (r : ℕ) (rp : 1 ≤ r) :\n  Filter.Tendsto (Astra.Hamming.exactDensity r) Filter.atTop (nhds 1)",
+      "audit_status": "passed"
+    },
+    {
+      "id": "HAM-KSV",
+      "title": "Binary covering density tends to one",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Conjecture 1.1 of Krivelevich, Sudakov and Vu for unrestricted binary ball covers, all lengths and every fixed positive radius.",
+      "module": "Astra.Limits",
+      "declaration": "Astra.Hamming.ballDensity_tendsto_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lean_statement": "Astra.Hamming.ballDensity_tendsto_one (r : ℕ) (rp : 1 ≤ r) :\n  Filter.Tendsto (Astra.Hamming.ballDensity r) Filter.atTop (nhds 1)",
+      "audit_status": "passed"
+    },
+    {
+      "id": "HAM-BOUND",
+      "title": "Uniform finite bound",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Bound",
+      "declaration": "Astra.Hamming.uniformBound",
+      "notes": "A uniform exact-radius cover upper bound for every positive accuracy parameter and every fixed positive radius.",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lean_statement": "Astra.Hamming.uniformBound {u r : ℕ} (rp : 1 ≤ r) (up : 1 ≤ u) :\n  ∃ N,\n    ∀ n ≥ N,\n      ∃ C,\n        Astra.Hamming.Exact r C ∧ u ^ (2 * r + 1) * (n + r) ^ r * C.card ≤ (u + 4) ^ (2 * r + 1) * r.factorial * 2 ^ n",
+      "audit_status": "passed"
+    },
+    {
+      "id": "HAM-EVENTUAL",
+      "title": "Eventual existence of exact Hamming covers",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Limits",
+      "declaration": "Astra.Hamming.exactCoverEventually",
+      "notes": "The distance and the size bound are explicit, with no minimum operator needed.",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lean_statement": "Astra.Hamming.exactCoverEventually {r : ℕ} (rp : 1 ≤ r) {ε : ℝ} (ep : 0 < ε) :\n  ∀ᶠ (n : ℕ) in Filter.atTop,\n    ∃ C, (∀ (x : Fin n → ZMod 2), ∃ y ∈ C, hammingDist x y = r) ∧ ↑C.card * ↑(n.choose r) < (1 + ε) * 2 ^ n",
+      "audit_status": "passed"
+    },
+    {
+      "id": "HAM-KSV-FULL",
+      "title": "Conjecture 1.1 with the definition of the minimum expanded",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Statements",
+      "declaration": "Astra.Hamming.ksv",
+      "notes": "The limsup equals one. The distance is at most r, with unrestricted centers.",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lean_statement": "Astra.Hamming.ksv (r : ℕ) (rp : 1 ≤ r) :\n  Filter.limsup\n      (fun n =>\n        ↑(sInf {m | ∃ C, (∀ (x : Fin n → ZMod 2), ∃ y ∈ C, hammingDist x y ≤ r) ∧ C.card = m}) *\n            ↑(∑ j ∈ Finset.range (r + 1), n.choose j) /\n          2 ^ n)\n      Filter.atTop =\n    1",
+      "audit_status": "passed"
+    },
+    {
+      "id": "HAM-EXACT-FULL",
+      "title": "Exact sphere limit with the definition of the minimum expanded",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Statements",
+      "declaration": "Astra.Hamming.exactAllLengths",
+      "notes": "A full limit for equality of the Hamming distance to r.",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lean_statement": "Astra.Hamming.exactAllLengths (r : ℕ) (rp : 1 ≤ r) :\n  Filter.Tendsto\n    (fun n =>\n      ↑(sInf {m | ∃ C, (∀ (x : Fin n → ZMod 2), ∃ y ∈ C, hammingDist x y = r) ∧ C.card = m}) * ↑(n.choose r) / 2 ^ n)\n    Filter.atTop (nhds 1)",
+      "audit_status": "passed"
+    },
+    {
+      "id": "HAM-RATE",
+      "title": "Quantitative exact-distance density",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Rate",
+      "declaration": "Astra.Hamming.exactRate",
+      "notes": "Logarithmic saving with denominator (3r+8)(r+1).",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lean_statement": "Astra.Hamming.exactRate (r : ℕ) (rp : 1 ≤ r) :\n  (fun n => Astra.Hamming.exactDensity r n - 1) =O[Filter.atTop] fun n => Real.log ↑n ^ (-(↑(Astra.Hamming.degree r))⁻¹)",
+      "audit_status": "passed"
+    },
+    {
+      "id": "HAM-BALL-RATE",
+      "title": "Quantitative ball density",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Rate",
+      "declaration": "Astra.Hamming.ballRate",
+      "notes": "The same logarithmic saving for ordinary covering codes.",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lean_statement": "Astra.Hamming.ballRate (r : ℕ) (rp : 1 ≤ r) :\n  (fun n => Astra.Hamming.ballDensity r n - 1) =O[Filter.atTop] fun n => Real.log ↑n ^ (-(↑(Astra.Hamming.degree r))⁻¹)",
+      "audit_status": "passed"
+    },
+    {
+      "id": "HAM-DRAFT-RATE",
+      "title": "Original exact-distance rate",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Rate",
+      "declaration": "Astra.Hamming.draftRate",
+      "notes": "The weaker exponent 1/(8(r+1)^2) from the source note.",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lean_statement": "Astra.Hamming.draftRate (r : ℕ) (rp : 1 ≤ r) :\n  (fun n => Astra.Hamming.exactDensity r n - 1) =O[Filter.atTop] fun n => Real.log ↑n ^ (-(↑(8 * (r + 1) ^ 2))⁻¹)",
+      "audit_status": "passed"
+    },
+    {
+      "id": "HAM-THRESHOLD",
+      "title": "Finite bound with explicit threshold",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Bound",
+      "declaration": "Astra.Hamming.explicitBound",
+      "notes": "Exact sphere cover for every n above the stated integer threshold.",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lean_statement": "Astra.Hamming.explicitBound {u r : ℕ} (rp : 1 ≤ r) (up : 1 ≤ u) (n : ℕ) :\n  n ≥ Astra.Hamming.threshold r u →\n    ∃ C, Astra.Hamming.Exact r C ∧ u ^ (2 * r + 1) * (n + r) ^ r * C.card ≤ (u + 4) ^ (2 * r + 1) * r.factorial * 2 ^ n",
+      "audit_status": "passed"
+    },
+    {
+      "id": "HAM-GROWTH",
+      "title": "Growth of the explicit threshold",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Growth",
+      "declaration": "Astra.Hamming.thresholdGrowth",
+      "notes": "The length threshold is bounded by an exponential of a polynomial in the accuracy parameter.",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lean_statement": "Astra.Hamming.thresholdGrowth {u : ℕ} (r : ℕ) (up : 1 ≤ u) :\n  Astra.Hamming.threshold r u ≤ 2 ^ (Astra.Hamming.coeff r * u ^ Astra.Hamming.degree r)",
+      "audit_status": "passed"
+    }
+  ]
+}

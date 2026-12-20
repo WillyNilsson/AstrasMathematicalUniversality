@@ -108,6 +108,303 @@
       "module": "Astra.Growth",
       "declaration": "Astra.Hamming.thresholdGrowth",
       "notes": "The length threshold is bounded by an exponential of a polynomial in the accuracy parameter."
+    },
+    {
+      "id": "HAM-SUPP-PARITY",
+      "title": "Puncturing an exact binary covering",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The minimum at distance r+1 on n+1 bits is twice the minimum at distances r or r+1 on n bits. The empty infimum convention applies on both sides for infeasible lengths.",
+      "module": "Astra.Puncture",
+      "declaration": "Astra.Hamming.adjacentOptimum"
+    },
+    {
+      "id": "HAM-SUPP-SHORTEN",
+      "title": "From exact spheres to one-bit-shorter balls",
+      "kind": "research",
+      "status": "verified",
+      "notes": "An exact cover at radius r+1 on n+1 bits with at most 2m centers gives a ball cover at radius r+1 on n bits with at most m centers.",
+      "module": "Astra.Puncture",
+      "declaration": "Astra.Hamming.shorterBall"
+    },
+    {
+      "id": "HAM-SUPP-E9",
+      "title": "Exact distance two on 9 bits with at most 24 centers",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Finite syndrome certificate checked by Lean kernel reduction. This is an upper bound for unrestricted exact sphere covers, without an optimality claim.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.N9.exact9"
+    },
+    {
+      "id": "HAM-SUPP-B8",
+      "title": "Radius two on 8 bits with at most 12 centers",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Parity puncturing from length 9. This is an upper bound for unrestricted balls, without an optimality claim.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.ball8"
+    },
+    {
+      "id": "HAM-SUPP-E10",
+      "title": "Exact distance two on 10 bits with at most 48 centers",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Finite syndrome certificate checked by Lean kernel reduction. This is an upper bound for unrestricted exact sphere covers, without an optimality claim.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.N10.exact10"
+    },
+    {
+      "id": "HAM-SUPP-B9",
+      "title": "Radius two on 9 bits with at most 24 centers",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Parity puncturing from length 10. This is an upper bound for unrestricted balls, without an optimality claim.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.ball9"
+    },
+    {
+      "id": "HAM-SUPP-E12",
+      "title": "Exact distance two on 12 bits with at most 112 centers",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Finite syndrome certificate checked by Lean kernel reduction. This is an upper bound for unrestricted exact sphere covers, without an optimality claim.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.N12.exact12"
+    },
+    {
+      "id": "HAM-SUPP-B11",
+      "title": "Radius two on 11 bits with at most 56 centers",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Parity puncturing from length 12. This is an upper bound for unrestricted balls, without an optimality claim.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.ball11"
+    },
+    {
+      "id": "HAM-SUPP-E13",
+      "title": "Exact distance two on 13 bits with at most 192 centers",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Finite syndrome certificate checked by Lean kernel reduction. This is an upper bound for unrestricted exact sphere covers, without an optimality claim.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.N13.exact13"
+    },
+    {
+      "id": "HAM-SUPP-B12",
+      "title": "Radius two on 12 bits with at most 96 centers",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Parity puncturing from length 13. This is an upper bound for unrestricted balls, without an optimality claim.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.ball12"
+    },
+    {
+      "id": "HAM-SUPP-E14",
+      "title": "Exact distance two on 14 bits with at most 288 centers",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Finite syndrome certificate checked by Lean kernel reduction. This is an upper bound for unrestricted exact sphere covers, without an optimality claim.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.N14.exact14"
+    },
+    {
+      "id": "HAM-SUPP-B13",
+      "title": "Radius two on 13 bits with at most 144 centers",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Parity puncturing from length 14. This is an upper bound for unrestricted balls, without an optimality claim.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.ball13"
+    },
+    {
+      "id": "HAM-SUPP-LIFT",
+      "title": "Vandermonde extension of exact-distance syndrome generation",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Each position has a distinct scalar label. All auxiliary syndromes are covered outside the Cartesian product of the previous exceptions with the new factor.",
+      "module": "Astra.Lift",
+      "declaration": "Astra.Hamming.Generates.lift"
+    },
+    {
+      "id": "HAM-SUPP-BOUND",
+      "title": "All lengths with a smaller finite threshold",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The auxiliary binary field keeps the initial number of blocks between D and 2D and preserves the price and the missed fraction. The bound is effective but enormous.",
+      "module": "Astra.Narrow",
+      "declaration": "Astra.Hamming.narrowBound"
+    },
+    {
+      "id": "HAM-SUPP-GROWTH",
+      "title": "Growth of the threshold using two fields",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For positive r and u the sufficient threshold is at most 2^(narrowCoeff r * u^(2*r^2+6*r+3)).",
+      "module": "Astra.NarrowRate",
+      "declaration": "Astra.Hamming.narrowGrowth"
+    },
+    {
+      "id": "HAM-SUPP-EXACT-RATE",
+      "title": "Improved logarithmic rate for the exact sphere density",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The power of the logarithm in the denominator is 1/(2*r^2+6*r+3), equal to 1/23 at r=2. This is an upper bound.",
+      "module": "Astra.NarrowRate",
+      "declaration": "Astra.Hamming.exactNarrowRate"
+    },
+    {
+      "id": "HAM-SUPP-BALL-RATE",
+      "title": "Improved logarithmic rate for the ball density",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The same all-length logarithmic bound holds for ordinary radius-r covers at every fixed positive r.",
+      "module": "Astra.NarrowRate",
+      "declaration": "Astra.Hamming.ballNarrowRate"
+    },
+    {
+      "id": "HAM-SUPP-INFLATE",
+      "title": "Scale any binary exact cover by a binary field",
+      "kind": "research",
+      "status": "verified",
+      "notes": "An exact r-cover with m bits and t centers gives one with at most 2^n t / (2^m L^r) centers when L=2^v, v≥1, m≤L and mL≤n. No linearity assumption.",
+      "module": "Astra.Inflate",
+      "declaration": "Astra.Hamming.Exact.inflate"
+    },
+    {
+      "id": "HAM-SUPP-TARGETS",
+      "title": "Greedy selection of disjoint representations in almost every row",
+      "kind": "research",
+      "status": "verified",
+      "notes": "At most an exp(-q/(20u²)) fraction of rows are deficient. The proof uses a single sequence of target labels shared by all rows.",
+      "module": "Astra.Matching",
+      "declaration": "Astra.Hamming.targetedHeads"
+    },
+    {
+      "id": "HAM-SUPP-TARGET-BOUND",
+      "title": "Finite all-length estimate after choosing target labels",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For r≥2, u≥1 and every n at least targetThreshold r u the exact-cover estimate in the article holds.",
+      "module": "Astra.Targeted",
+      "declaration": "Astra.Hamming.targetBound"
+    },
+    {
+      "id": "HAM-SUPP-TARGET-GROWTH",
+      "title": "Improved threshold with the binary logarithm retained",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For r≥2, 1≤u≤2^t and t positive the threshold is at most 2^(targetCoeff r * t * u^((r+1)^2)).",
+      "module": "Astra.TargetRate",
+      "declaration": "Astra.Hamming.targetGrowthLog"
+    },
+    {
+      "id": "HAM-SUPP-TARGET-EXACT",
+      "title": "Exact sphere logarithmic saving with denominator (r+1)²+1",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For every fixed integer radius at least two. The denominator is 10 at radius two.",
+      "module": "Astra.TargetRate",
+      "declaration": "Astra.Hamming.exactTargetRate"
+    },
+    {
+      "id": "HAM-SUPP-TARGET-BALL",
+      "title": "Ordinary ball logarithmic saving with denominator (r+1)²+1",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For every fixed integer radius at least two. The denominator is 10 at radius two.",
+      "module": "Astra.TargetRate",
+      "declaration": "Astra.Hamming.ballTargetRate"
+    },
+    {
+      "id": "HAM-SUPP-SHARP-EXACT",
+      "title": "Exact sphere saving using the change of logarithm base",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For every fixed integer radius at least two the excess is O((log log n / log n)^(1/(r+1)^2)). The Lean statement uses the reciprocal ratio and a negative exponent.",
+      "module": "Astra.LogRate",
+      "declaration": "Astra.Hamming.exactSharpRate"
+    },
+    {
+      "id": "HAM-SUPP-SHARP-BALL",
+      "title": "Ball saving using the change of logarithm base",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For every fixed integer radius at least two the excess is O((log log n / log n)^(1/(r+1)^2)).",
+      "module": "Astra.LogRate",
+      "declaration": "Astra.Hamming.ballSharpRate"
+    },
+    {
+      "id": "HAM-SUPP-DIRECTIONS",
+      "title": "Projective line extension from reusable pairs",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Each syndrome needs one witness using positions of different colors. Over a binary field of size L up to L+1 colors are allowed.",
+      "module": "Astra.PairLift",
+      "declaration": "Astra.Hamming.ColorPairs.cover"
+    },
+    {
+      "id": "HAM-SUPP-SCALE9",
+      "title": "Scale the 9-bit example with reused directions",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Requires a power of two width of at least 4. Extra padding permitted.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.N9.scaled"
+    },
+    {
+      "id": "HAM-SUPP-SCALE10",
+      "title": "Scale the 10-bit example with reused directions",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Requires a power of two width of at least 4. Extra padding permitted.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.N10.scaled"
+    },
+    {
+      "id": "HAM-SUPP-SCALE12",
+      "title": "Scale the 12-bit example with reused directions",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Requires a power of two width of at least 16. Extra padding permitted.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.N12.scaled"
+    },
+    {
+      "id": "HAM-SUPP-SCALE13",
+      "title": "Scale the 13-bit example with reused directions",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Requires a power of two width of at least 8. Extra padding permitted.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.N13.scaled"
+    },
+    {
+      "id": "HAM-SUPP-SCALE14",
+      "title": "Scale the 14-bit example with reused directions",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Requires a power of two width of at least 8. Extra padding permitted.",
+      "module": "Astra.SmallCover",
+      "declaration": "Astra.SmallCover.N14.scaled"
+    },
+    {
+      "id": "HAM-SUPP-E112",
+      "title": "Exact distance two with at most 9 times 2^97 centers on 112 bits",
+      "kind": "research",
+      "status": "verified",
+      "notes": "A seven-color certificate and a field of order eight suffice. No claim to be the best upper bound.",
+      "module": "Astra.Numerical",
+      "declaration": "Astra.Hamming.exact112"
+    },
+    {
+      "id": "HAM-SUPP-B111",
+      "title": "Ordinary radius two with at most 9 times 2^96 centers on 111 bits",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Parity puncturing from length 112.",
+      "module": "Astra.Numerical",
+      "declaration": "Astra.Hamming.ball111"
     }
   ]
 }

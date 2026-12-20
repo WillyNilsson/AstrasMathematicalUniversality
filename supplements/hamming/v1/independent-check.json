@@ -1,0 +1,43 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output":
+    {"proc":
+     {"stdout": "Skipped exported but unpermitted axioms [\"sorryAx\"]\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen: lean4lean took 59920\n[anonymous]:thmDecl Polynomial.iterate_derivative_comp_one_sub_X: lean4lean took 21568\n[anonymous]:thmDecl Polynomial.iterate_derivative_derivative_mul_X: lean4lean took 22047\n[anonymous]:thmDecl Polynomial.iterate_derivative_map: lean4lean took 18219\n[anonymous]:thmDecl LinearMap.lTensor_tensor: lean4lean took 1628\nchecked 353591 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 353594 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 353594 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 6.5s (index 0.2s), check 56.1s\ncon-leche: stats: check pool: 56.148s wall, 4 workers, 353594 records, busy 224.146s (99.8%); tail 0.054s after the last start, 4 busy then, 0.001s worker-time in it (0.5%)\ncon-leche: stats: peak RSS 1.68 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "check_axioms":
+  {"output":
+   {"str": {"string": "Uses axioms: propext, Classical.choice, Quot.sound"}},
+   "judgement": "success"},
+  "build_report":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+ "judgement": "accepted"}

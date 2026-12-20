@@ -11,10 +11,10 @@ Fix a positive integer radius. The length runs through **all sufficiently large 
 * [Rate.lean](../Astra/Rate.lean) proves the stronger logarithmic error estimates with denominator `(3*r+8)*(r+1)`, as well as the rate from the initial research note. [Bound.lean](../Astra/Bound.lean) and [Growth.lean](../Astra/Growth.lean) give the explicit finite statement and threshold bound. Neither the enormous cutoffs nor the existence argument give an efficient search algorithm.
 * [Tagged.lean](../Astra/Tagged.lean) enforces one target and exactly r distinct columns. [Primary.lean](../Astra/Primary.lean) proves the almost-cover at a prescribed length using [Parameters.lean](../Astra/Parameters.lean). [Repair.lean](../Astra/Repair.lean) handles all exceptions. [Transfer.lean](../Astra/Transfer.lean) uses one shift, without a surjectivity assumption. [Counting.lean](../Astra/Counting.lean) proves the lower bounds.
 
-The article cites proof revision [1ef880bc19f2](https://github.com/WillyNilsson/AstrasMathematicalUniversality/tree/1ef880bc19f2eaf11bf16ea9a3f9e82460e5bca9). To compare the proof files with that revision, run the following in a checkout with the full history.
+The article cites proof revision [1ef880bc19f2](https://github.com/WillyNilsson/AstrasMathematicalUniversality/tree/1ef880bc19f2eaf11bf16ea9a3f9e82460e5bca9). To compare the proof files with the submitted revision, run the following in a checkout with both commits. See the [supplement](../supplements/hamming/REVIEW.md) for the recorded comparison.
 
 ```sh
-git diff --exit-code 1ef880bc19f2eaf11bf16ea9a3f9e82460e5bca9 -- Astra Astra.lean lean-toolchain lakefile.toml lake-manifest.json research/axiom-policy.json research/theorems.json
+git diff --exit-code 1ef880bc19f2eaf11bf16ea9a3f9e82460e5bca9 a71370d8ede5dd55711c5b81d284b4e0a88cf5b5 -- Astra Astra.lean lean-toolchain lakefile.toml lake-manifest.json research/axiom-policy.json research/theorems.json
 ```
 
 See the [build instructions](../README.md#verification) for the kernel replay and audit. The [verification workflow for the proof snapshot](https://github.com/WillyNilsson/AstrasMathematicalUniversality/actions/runs/50669471307) records an independent checkout and build. The generated registry gives Lean's actual types and axiom lists. Its output is never substituted for a proof. To rebuild the article from the self-contained source, run `pdflatex hamming.tex` twice from `paper/`. The embedded bibliography also has a standalone BibTeX counterpart for indexing.
