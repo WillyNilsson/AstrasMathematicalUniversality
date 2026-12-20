@@ -1,0 +1,15 @@
+# Independent benchmark practice
+
+For each research round, reserve a section for a concrete independent check. Keep an unresolved or failed check visible if there is no suitable comparator.
+
+1. State the question, input, baseline, unit of cost and failure criterion before testing. Say what the observation method can access.
+2. Run an alternative derivation or implementation that does not use the proposed answer. Record shared assumptions, code and data. Where feasible, include a case expected to fail.
+3. Record both outputs and discrepancies. Separate exploratory queries, validation calls and total computational cost. Use “fewer measurements” only for the same measurement unit. Record timing only for comparable implementations.
+4. Save reproducible commands, versions, inputs and limitations. Distinguish an independent calculation from independent human review, formal proof and published priority.
+5. Carry forward a short ledger. A failed comparison should motivate an investigation or correction.
+
+| Round | Input | Baseline | Comparison | Limit |
+|---|---|---|---|---|
+| 37 | Grid graph | Integer Smith normal form | Both returned 4, 112, 224 | Same Laplacian model |
+| 38 | Eight-stage filtration | Filtered boundary reduction | Five of five intervals agree | Shared filtration. 21 versus 36 compares rank readings only |
+| 39 | 17 commuting 10 × 10 operators | Basis readings and separate rational elimination | All 100 entries matched on every instance. 102 corrupted cases recovered | Known shift symmetry, exact vector queries. Same four clean queries suffice for elimination |
