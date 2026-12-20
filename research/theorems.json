@@ -9,6 +9,42 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "HAM-EXACT",
+      "title": "Exact binary sphere covers at every length",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For each fixed positive radius, every sufficiently large binary cube admits an exact-radius cover within any given relative error of the counting bound.",
+      "module": "Astra.Limits",
+      "declaration": "Astra.Hamming.exactDensity_tendsto_one"
+    },
+    {
+      "id": "HAM-KSV",
+      "title": "Binary covering density tends to one",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Conjecture 1.1 of Krivelevich, Sudakov and Vu for unrestricted binary ball covers, all lengths and every fixed positive radius.",
+      "module": "Astra.Limits",
+      "declaration": "Astra.Hamming.ballDensity_tendsto_one"
+    },
+    {
+      "id": "HAM-BOUND",
+      "title": "Uniform finite bound",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Bound",
+      "declaration": "Astra.Hamming.uniformBound",
+      "notes": "A uniform exact-radius cover upper bound for every positive accuracy parameter and every fixed positive radius."
+    },
+    {
+      "id": "HAM-EVENTUAL",
+      "title": "Eventual existence of exact Hamming covers",
+      "kind": "research",
+      "status": "verified",
+      "module": "Astra.Limits",
+      "declaration": "Astra.Hamming.exactCoverEventually",
+      "notes": "The distance and the size bound are explicit, with no minimum operator needed."
     }
   ]
 }
