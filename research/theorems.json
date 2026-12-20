@@ -584,6 +584,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-084.md."
+    },
+    {
+      "id": "OBSERVE-085",
+      "title": "Observable equivalence, noisy certificates and position-only time asymmetry",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-085.md."
     }
   ]
 }
