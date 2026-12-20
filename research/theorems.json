@@ -535,6 +535,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-077.md."
+    },
+    {
+      "id": "NEST-078",
+      "title": "Sharp tradeoff for nested observations at competing deadlines",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-078.md."
     }
   ]
 }
