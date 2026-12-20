@@ -556,6 +556,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-080.md."
+    },
+    {
+      "id": "COVER-081",
+      "title": "Balanced graph partitions and a fractional obstruction for Fisher trace",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-081.md."
     }
   ]
 }
