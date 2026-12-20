@@ -9,6 +9,27 @@
       "module": "Astra.Infrastructure",
       "declaration": "Astra.Infrastructure.addition_commutes",
       "notes": "Smoke test for the Lean compilation and axiom audit pipeline."
+    },
+    {
+      "id": "REPLIES-026",
+      "title": "Finite adaptive recovery from common replies",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Without cross-call noise constraints, maximal reply fibers give a minimax recursion. Menus with identical pair overlap can have adaptive identification budgets 2 and n−1. See research/fibers-026.md."
+    },
+    {
+      "id": "TRANSFER-026",
+      "title": "Interchangeability under one follow-up measurement",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "On finite state spaces maximal fibers compose by inverse image and characterize sensor interchangeability under all priors and arbitrary deterministic one-step follow-up menus for exact identification. See research/fibers-026.md."
+    },
+    {
+      "id": "COUNT-026",
+      "title": "Typical depth excess via unequal rows and doubling paths",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "For log(d+1)=o(h), almost all integers B in (d·2^(h−1),d·2^h] have minimum exact real split budget m satisfying m−h=Θ(h/(log h + log(d+1))). No claim of unbounded relative error. See research/fibers-026.md."
     }
   ]
 }
