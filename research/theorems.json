@@ -108,6 +108,34 @@
       "module": "Astra.Growth",
       "declaration": "Astra.Hamming.thresholdGrowth",
       "notes": "The length threshold is bounded by an exponential of a polynomial in the accuracy parameter."
+    },
+    {
+      "id": "DELAY-051",
+      "title": "Quadratic deterministic hiding and near-onset lower bound",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-051.md."
+    },
+    {
+      "id": "KERNEL-051",
+      "title": "Fixed deterministic and randomized observation kernels",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-051.md."
+    },
+    {
+      "id": "MENU-051",
+      "title": "Binary setting costs for the delayed contrast family",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-051.md."
+    },
+    {
+      "id": "NOISE-051",
+      "title": "Exact onset leakage under channel perturbations",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-051.md."
     }
   ]
 }
