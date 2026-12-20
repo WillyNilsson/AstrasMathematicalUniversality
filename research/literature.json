@@ -1,0 +1,8 @@
+{
+  "queries": [
+    {"label": "Mathematical universality", "query": "mathematical universality", "arxiv_query": "all:universality AND (cat:math.* OR cat:math-ph)"},
+    {"label": "Universality theorems", "query": "universality theorem", "arxiv_query": "all:universality AND all:theorem AND (cat:math.* OR cat:math-ph)"}
+  ],
+  "lookback_days": 90,
+  "results_per_query": 15
+}

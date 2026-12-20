@@ -1,0 +1,61 @@
+name: Research verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12.8'
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1.8.0
+        with:
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'true'
+      - name: Install sandbox for independent proof replay
+        run: sudo apt-get update && sudo apt-get install -y bubblewrap
+      - name: Compile and audit proofs
+        run: python3 scripts/verify.py
+      - name: Independently recheck compiled proofs
+        run: lake check --paranoid --json > .research-build/independent-check.json
+      - name: Run numerical diagnostics
+        run: python3 scripts/numerics.py
+      - name: Generate manuscript notes and provenance
+        run: |
+          python3 scripts/manuscript.py --use-current-audit
+          git rev-parse HEAD > .research-build/commit.txt
+          lean --version > .research-build/lean-version.txt
+          python3 --version > .research-build/python-version.txt
+          git diff --exit-code -- lean-toolchain lake-manifest.json lakefile.toml
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: research-verification
+          path: |
+            .research-build/independent-check.json
+            .research-build/theorems.json
+            .research-build/numerics.json
+            .research-build/research-notes.md
+            .research-build/commit.txt
+            .research-build/lean-version.txt
+            .research-build/python-version.txt
+            lean-toolchain
+            lake-manifest.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 90
