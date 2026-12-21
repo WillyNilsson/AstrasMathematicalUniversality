@@ -89,3 +89,14 @@ The eight files here use only Mathlib and each other. [Twins](../twins.md) gives
 | [Factors](V88/Factors.lean), [Twins](V88/Twins.lean) | For any nonzero column entry the row span is determined. Varying the initial label preserves that span. There must be a full class of identical neighborhoods at **each** column. |
 | [Interface](V88/Interface.lean), [SixChain](V88/SixChain.lean) | Deduce invertibility from the equations. Rule out the six pairs on every nonempty finite set of coordinates. |
 | [Tail](V88/Tail.lean), [Squares](V88/Squares.lean) | Allow arbitrary sums over hidden inputs in the suffix, and test actual full recovery on complete squares by an explicit permutation. |
+
+## Grouped rank inequality
+
+[The proof guide](../ranks.md) explains the single-space argument and its relation to the hand proof with degenerate pairings. Each module below uses only Mathlib and the V88 material in this table or Exchange.
+
+| Modules | What to check |
+|---|---|
+| [Excess](V88/Excess.lean), [Between](V88/Between.lean), [Distances](V88/Distances.lean) | Insertion of a subspace, upper and lower bounds for the sum of dimensions, then the directed distance sum over all pairs. |
+| [Debt](V88/Debt.lean), [Position](V88/Position.lean) | Keep the common intersection while replacing each off-diagonal term. Account for the inherited column annihilator. |
+| [Children](V88/Children.lean), [WordRanks](V88/WordRanks.lean) | Combine the two estimates without division. Induct on the first letter with the row and annihilator constraints on the remaining letters. |
+| [Strips](V88/Strips.lean), [RankSum](V88/RankSum.lean) | Work in the row span, compare each submatrix rank with its dimension bound and finish with actual matrix ranks. |

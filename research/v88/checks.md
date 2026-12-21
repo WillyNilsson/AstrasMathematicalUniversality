@@ -152,3 +152,7 @@ python3 -B diagnostics/slabs88.py --all-pairs
 The remaining extended tests are 1,816 checks of matrix strips and examples attaining the rank bound, 2,646 graph and envelope tests and three comparisons for the finite dimension gap. These include binary reconstruction through four ternary coordinates, all subsets through two coordinates and the endpoints of every profile interval through depth 13 for six ratios. Seeds 88038 and 88039 fix the samples. All decisions use integers or fractions.
 
 **Review first.** In [the observer argument](observer.md) check the pullback of both annihilating subspaces, then compare the definition of the graph boundary against Theorems 1 and 10 of [Brakensiek](https://arxiv.org/abs/1702.04432). The choice of address in §3 optimizes the profile test. In [the center argument](slabs.md) check (4) on degenerate pairings, then confirm that the selected pivot entries actually recover both strips and that (8) persists in the closure. The numerical tests establish none of the algebraic geometry independently.
+
+## O · Grouped rank theorem
+
+The [replay](lean/README.md) includes nine modules from Excess through RankSum. Compare [the single-space proof](ranks.md) with the two-space argument in [slabs §1](slabs.md). The last statement uses Mathlib submatrices with rows and columns indexed by subtypes of the original labels. The hypotheses permit repeated words and zero rows. The diagnostics in N retain the separate finite tests. No audit entry covers the algebraic geometry applications.

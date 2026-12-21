@@ -126,3 +126,9 @@ These are hand proofs with [finite checks](v88/checks.md). The principal gap is 
 [The center test](v88/slabs.md) gives a different obstruction. When the ratio of center size to the minimum tends to one, the product of the two observer dimensions has to be at least $(4-o(1))$ times the product of their minima. Both tests apply to limits of dense linear maps in the given formats.
 
 The main mathematical step in the center test is useful beyond the price problem. For a matrix supported on pairs of ternary words differing at every letter, what is the number of free parameters if we cap the rank at $s$? For $s=o(3^n)$, keeping just $s$ rows gives the right answer to leading order, $s\,2^n$. The [rank inequality](v88/slabs.md) behind the upper bound works for every alphabet size. These are hand arguments with [finite checks](v88/checks.md). Constant factors in dimension vanish in the price per copy.
+
+## O · The grouped rank theorem in Lean
+
+[Slab.rank_sum](v88/lean/V88/RankSum.lean) checks the finite matrix inequality in N over arbitrary fields. Color the rows and columns by words of length $n$ on $l\ge2$ letters, allowing repetitions. Require a zero whenever the words agree anywhere. Group rows by their words and sum the group ranks, then do the same for columns. The total is at most $((l-1)^n+1)$ times the whole rank, with equality possible.
+
+[The formal proof](v88/ranks.md) uses kernels of ordinary column evaluations in a single space. That also handles pairs of groups whose interaction loses rank. The algebraic dimension and limit arguments of N are separate hand proofs.

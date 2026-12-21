@@ -71,6 +71,15 @@ MODULES = (
     "SixChain",
     "Tail",
     "Squares",
+    "Excess",
+    "Between",
+    "Distances",
+    "Debt",
+    "Position",
+    "Children",
+    "WordRanks",
+    "Strips",
+    "RankSum",
 )
 
 

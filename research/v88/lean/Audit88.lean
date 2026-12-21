@@ -53,6 +53,15 @@ import V88.Interface
 import V88.SixChain
 import V88.Tail
 import V88.Squares
+import V88.Excess
+import V88.Between
+import V88.Distances
+import V88.Debt
+import V88.Position
+import V88.Children
+import V88.WordRanks
+import V88.Strips
+import V88.RankSum
 import Lean
 
 open Lean Elab Command in
@@ -301,3 +310,29 @@ run_cmd do
 #print axioms V88.Join.six_tail
 #check V88.Join.Squares.works
 #print axioms V88.Join.Squares.works
+#check V88.Slab.excess_le
+#print axioms V88.Slab.excess_le
+#check V88.Slab.outgoing
+#print axioms V88.Slab.outgoing
+#check V88.Slab.incoming
+#print axioms V88.Slab.incoming
+#check V88.Slab.distances
+#print axioms V88.Slab.distances
+#check V88.Slab.loss_sum
+#print axioms V88.Slab.loss_sum
+#check V88.Slab.single_position
+#print axioms V88.Slab.single_position
+#check V88.Slab.children
+#print axioms V88.Slab.children
+#check V88.Slab.aggregate
+#print axioms V88.Slab.aggregate
+#check V88.Slab.word_bound
+#print axioms V88.Slab.word_bound
+#check V88.Slab.full_bound
+#print axioms V88.Slab.full_bound
+#check V88.Slab.rows_le
+#print axioms V88.Slab.rows_le
+#check V88.Slab.cols_le
+#print axioms V88.Slab.cols_le
+#check V88.Slab.rank_sum
+#print axioms V88.Slab.rank_sum

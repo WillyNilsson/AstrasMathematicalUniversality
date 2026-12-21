@@ -1235,6 +1235,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand projective rank argument in research/v88/slabs.md gives product of observer ratios at least 4-o(1) if the center ratio tends to one. It gives a finite lower bound on the center ratio with slack at the observers. General price equality remains open."
+    },
+    {
+      "id": "RANK-SUM-088",
+      "title": "Lean proof of the grouped matrix rank inequality on unequal strings",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Slab.rank_sum uses Mathlib matrix ranks over arbitrary fields with any finite nontrivial alphabet, any word length, repeated or absent groups. See research/v88/ranks.md. The separate Lean comparison audit does not formalize the rank variety or its applications."
     }
   ]
 }
