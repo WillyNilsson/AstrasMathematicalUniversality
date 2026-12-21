@@ -144,6 +144,10 @@ MODULES = (
     "PortFlux",
     "PortSigns",
     "PortRMS",
+    "Upgrade",
+    "PlaceBalance",
+    "CommonMask",
+    "LiftCaps",
 )
 
 

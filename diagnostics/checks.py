@@ -74,6 +74,7 @@ from diagnostics.envelope88 import check_envelope88
 from diagnostics.fusion88 import check_fusion88
 from diagnostics.oblique88 import check_oblique88
 from diagnostics.ports88 import check_ports88
+from diagnostics.caps88 import check_caps88
 
 
 def run():
@@ -96,4 +97,4 @@ def run():
         check_transfer(), check_regions(), check_visibility(), check_seam(), check_curvature(),
         check88(), check_crossing88(), check_linear88(), check_group88(), check_limits88(),
         check_comparison88(), check_slopes88(), check_gauss88(), check_operator88(), check_digits88(),
-        check_relations88(), check_states88(), check_boundary88(), check_paths88(), check_links88(), check_slabs88(), check_motion88(), check_carries88(), check_perimeter88(), check_axes88(), check_precision88(), check_window88(), check_orbit88(), check_laws88(), check_conjugates88(), check_arch88(), check_response88(), check_envelope88(), check_fusion88(), check_oblique88(), check_ports88()]
+        check_relations88(), check_states88(), check_boundary88(), check_paths88(), check_links88(), check_slabs88(), check_motion88(), check_carries88(), check_perimeter88(), check_axes88(), check_precision88(), check_window88(), check_orbit88(), check_laws88(), check_conjugates88(), check_arch88(), check_response88(), check_envelope88(), check_fusion88(), check_oblique88(), check_ports88(), check_caps88()]

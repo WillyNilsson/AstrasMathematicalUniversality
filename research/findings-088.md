@@ -270,3 +270,11 @@ Review handoff. Check the signs in the two movements and the cost of copying a v
 [The correlation consequence](v88/cosine.md) holds simultaneously at this one geometry for all unsigned abelian code targets, at each embedding. One can choose an ordinary complex extension passing all tests on complex inputs as well. This gives a point mass for the planar version of ATG Corollary 8.4 with these choices. It does not show that every ordinary complex extension works.
 
 Review handoff. [The proof boundary](v88/portchecks.md) gives the Lean components and 5,290 exact controls. Recheck the schedule when a port sends and receives, use of the same masks on every expansion term, and the difference between average log error and its positive part. The natural next question is how much survives when the label code is replaced by a quantum superposition with phases.
+
+## AI · An optimal comparison agrees on all abelian codes
+
+[The pointwise result](v88/codeagreement.md) is a hand theorem about a full number-field comparison. Every finite price in its support gives the ordinary geometric value on each unsigned abelian code. At any one real or complex place we can improve or preserve **every expected price** and attain the upper bounds on all such codes, while retaining every other law. Hence every comparison maximal in this sense has the stated values on all these codes, throughout the support.
+
+[The proof](v88/codeproduct.md) leaves an arbitrary tensor attached to each tile, and uses the product inequality on a small signed boundary to isolate even one infinite place. [The choice of law](v88/codechoice.md) uses compact selection. Arbitrary root phases on a code give a lower bound in expectation, with pointwise equality when the geometric upper bound matches. The complex phase extension for maximal choices also uses the earlier equivariant field-extension theorem.
+
+Review handoff. [The conditional Lean implication and 20,443 checks](v88/capchecks.md) separate the abstract steps from the geometric input. The first limit enlarges the tensor power at a fixed box. The construction might change one infinite-place law. It leaves open whether every original infinite law already attains the upper bounds.

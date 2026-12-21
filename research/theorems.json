@@ -1606,6 +1606,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "V88 AH, cosine.md. One embedding at a time using weak approximation and a code average. An ordinary complex extension works simultaneously via specializations. Not claimed for all ordinary complex extensions."
+    },
+    {
+      "id": "CODE-FINITE-088",
+      "title": "Every dominated finite price agrees on unsigned abelian codes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/codeagreement.md. Uses the small-dilation residue geometry on unit lifts and ATG Appendix A. A separate lower bound holds for phases surviving reduction."
+    },
+    {
+      "id": "CAP-MIXED-088",
+      "title": "One infinite envelope pays for the original expected price plus a code",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/codeproduct.md for a full comparison on a number field and an arbitrary spectator. Ports.one_mask and Ports.mixed_bound check the mask selection and the normalized inequalities under their moment and boundary hypotheses. The geometric and arithmetic realization remains by hand."
+    },
+    {
+      "id": "CAP-IMPROVE-088",
+      "title": "Replace one infinite law while preserving every other law and attaining all code caps",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/codechoice.md. At one infinite place dominate all old means and attain every unsigned code cap throughout the support. Ports.improve proves the conditional compact implication on additive scores and weighted estimates for the infinite places. Arbitrary root phases get only the stated mean lower bound unless the cap matches."
+    },
+    {
+      "id": "CAP-ASCENT-088",
+      "title": "Maximality at one infinite place ascends to its extensions in the equivariant comparison",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/codechoice.md relies on the earlier field-extension and equality-of-laws results. At a complex place arbitrary unit phases then give the same expected lower bound by density."
     }
   ]
 }

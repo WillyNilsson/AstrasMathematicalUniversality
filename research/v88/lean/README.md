@@ -186,3 +186,12 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 | [SplitDigits](V88/SplitDigits.lean), [Schedule](V88/Schedule.lean) | One digit reversal for all splits, strict direction of dependencies, unique evaluation. |
 | [PortFlux](V88/PortFlux.lean) | Cancellation of the check contributions in opposite directions. |
 | [PortSigns](V88/PortSigns.lean), [PortRMS](V88/PortRMS.lean) | Sign orthogonality and the second moment conditional on the permutation choices. |
+
+## AI · Agreement on codes at each place
+
+[Scope and controls](../capchecks.md) · [Theorem](../codeagreement.md)
+
+| Modules | What to check |
+|---|---|
+| [CommonMask](V88/CommonMask.lean), [PlaceBalance](V88/PlaceBalance.lean) | Simultaneous energy selection and the isolated infinite-place estimate with the order of the two limits. |
+| [Upgrade](V88/Upgrade.lean), [LiftCaps](V88/LiftCaps.lean) | From assumptions on the finite inequalities and compact family to a common improvement with prescribed caps. |

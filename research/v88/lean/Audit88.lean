@@ -126,6 +126,10 @@ import V88.Schedule
 import V88.PortFlux
 import V88.PortSigns
 import V88.PortRMS
+import V88.Upgrade
+import V88.PlaceBalance
+import V88.CommonMask
+import V88.LiftCaps
 import Lean
 
 open Lean Elab Command in
@@ -628,3 +632,15 @@ run_cmd do
 #print axioms V88.Ports.orthogonal
 #check V88.Ports.mass
 #print axioms V88.Ports.mass
+#check V88.Selection.upgrade
+#print axioms V88.Selection.upgrade
+#check V88.Ports.one_place
+#print axioms V88.Ports.one_place
+#check V88.Ports.squeeze
+#print axioms V88.Ports.squeeze
+#check V88.Ports.mixed_bound
+#print axioms V88.Ports.mixed_bound
+#check V88.Ports.one_mask
+#print axioms V88.Ports.one_mask
+#check V88.Ports.improve
+#print axioms V88.Ports.improve
