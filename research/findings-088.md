@@ -81,3 +81,17 @@ These differences across primes are a separate quantity from the price in B. The
 [The finite theorem](v88/lean/V88/FiniteImage.lean) works on the AAC tensors themselves. Take any specified finite output with a common finite set of active sites for the input and output. If the local comparisons hold and the displayed size and loss conditions in [digits §5](v88/digits.md) hold, we get the global test at half the charge per log unit of the sum of squares. One list works for every linear form. The last step recovers **exactly zero**, so large digit multipliers cannot spoil the estimate.
 
 The proof covers repeated samples, arbitrary number fields, every embedding simultaneously, all combinations of digits and the final remainder. The result still pays for output size. The proposed full comparison in H also needs uniform output restoration, asymptotic composition and spreading. Those steps are outside this finite theorem.
+
+## J · Back to the original six cards
+
+We now know a sharp limitation of one approach to the extra copy. Imagine a row of experiments. At each step two observers see overlapping parts of consecutive records. Can they write a new record while passing an independent state along the row? We allow them to take **linear combinations**, including cancellations. Require the exact rule in [states §1](v88/states.md) at every input and an invertible update for each required output.
+
+| Fraction of target pairs we require | Maximum dimension passed by a step |
+|---|---:|
+| All pairs | $3^n$ |
+| More than $3/4$, meeting every column | $3^n$ |
+| Exactly $3/4$, meeting every column, $n\ge3$ | $2\cdot3^n$ over the choice of targets |
+
+The full label has dimension $6^n$. [The boundary example](v88/boundary.md) gives explicit permutations where the maximum jumps. [The proof](v88/puncture.md) also controls entire missing columns. [A different bound](v88/deficit.md) allows arbitrary target deletions and counts how often cancellation can replace an ordinary local output.
+
+On the construction side, [the strict improvement over a complete helper](v88/relations.md) extends to regular relations beyond the six cards. It applies when a minimizing helper is away from the origin, the two positions are independent, and both degrees are at least two in an incomplete relation. These are hand proofs with [finite checks](v88/checks.md). The obstruction concerns a single step with a prescribed state space. A longer transformation that needs cancellation only at its **end** might do better.

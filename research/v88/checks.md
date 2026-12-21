@@ -96,3 +96,19 @@ python3 -B diagnostics/operator88.py --all-pairs
 Start with [Grid.finite](lean/V88/FiniteImage.lean) and [the explicit constants](digits.md). In [Descent](lean/V88/Descent.lean) verify the union of lists, the use of strict slack, and the order of quantifiers. In [Grid](lean/V88/Grid.lean) the same input row at two outputs must get the same code. Check how this condition forces every unsigned piece to be an actual box. The numerical script above also tests a stricter cutoff on its sampled remainders. The analytic estimate for the remainder is the one in [Masks](lean/V88/Masks.lean).
 
 The next verification target is the arbitrary-output step, including the cost of pulling a form back to a full product and the exact binary decomposition after a merge. The signed proof by itself has a constant depending on $|X|$.
+
+## J · Handoff on linear joins and other relations
+
+Run the following from the repository root.
+
+```sh
+python3 -B diagnostics/relations88.py
+python3 -B diagnostics/states88.py
+python3 -B diagnostics/boundary88.py --all-pairs
+```
+
+* The [relation checks](../../diagnostics/relations88.py) cover 639 exact polynomial tests, 162 requests on an irregular relation with 165 collisions in five families (seed 8802), and all 180 full-support biregular relations up to four letters on each side.
+* The [state checks](../../diagnostics/states88.py) cover 55,905 assignments on 183 group relations, 47,988 on the first three powers of the six pairs, and 1,134 deletion and permutation choices. The support and dimension tests applied to the latter are necessary conditions.
+* The [boundary checks](../../diagnostics/boundary88.py) use 66,903 cases normally and 2,611,140 with `--all-pairs`. The latter consist of 2,368,440 transitions, 3,629 rectangle choices up to translation and 239,071 binary product dictionaries. There are 1,254 nontrivial equality cases for the binary bound. An initial test expecting equality for the factor two over the binary field failed. The reason and the better factor $3/2$ are in [deficit §3](deficit.md). All three scripts use exact integer arithmetic.
+
+**Review first.** In [the upper bound](puncture.md) take a single common quotient after choosing pivot sets, and check independence across rows before combining lists. In [the sharp example](boundary.md) compare the table at a column and its predecessor. In [the loss-of-rank argument](deficit.md) check the block rank drop, then the matching for each target separately. In [the relation construction](relations.md) check the order of coefficient extraction and the independence of the permutations across labels. The natural next question on the six pairs is whether a chain with only a final invertibility condition has the same obstruction.

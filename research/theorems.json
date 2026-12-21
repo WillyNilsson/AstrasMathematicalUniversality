@@ -1116,6 +1116,41 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88.Grid.finite and V88.Pieces.descent in Lean, including the list size and strict product formula test. Requires a common finite support of input and output partitions and the stated dimension bounds. The unlimited-output and asymptotic arguments are separate. See research/v88/digits.md."
+    },
+    {
+      "id": "RELATION-088",
+      "title": "A strict improvement over complete helpers for finite relations",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof using separate permutations and polynomial coefficients. See research/v88/relations.md for the degree conditions and cases with a nonzero minimizing helper."
+    },
+    {
+      "id": "STATES-088",
+      "title": "Exact maximum dimension through the stated single linear join with every output",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof at an arbitrary field, with finite checks including noncommutative groups. Requires an invertible update for every retained target and an identity at every input. See research/v88/states.md."
+    },
+    {
+      "id": "PUNCTURE-088",
+      "title": "A rectangle bound allowing entire missing target columns",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand quotient and determinant proof with a common discarded row space. See research/v88/puncture.md for the rank bound and rate."
+    },
+    {
+      "id": "BOUNDARY-088",
+      "title": "Exact first and asymptotically sharp second density thresholds for the ternary join",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof. At density 3/4 with all columns the maximum is twice the number of rows for n at least three. Density above 3/4 forces just one per row. See research/v88/boundary.md."
+    },
+    {
+      "id": "DEFICIT-088",
+      "title": "Counting exceptional coordinate directions by state rank deficiency",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand rank argument and matching, for arbitrary deletions. The sharp multiplier for the abstract lemma is two over fields with more than two elements and three halves over the binary field. See research/v88/deficit.md."
     }
   ]
 }
