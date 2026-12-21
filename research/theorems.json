@@ -1424,6 +1424,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand reduction in research/v88/realperimeter.md with the external binary extraction input of perimeter.md. Absolute error at most a quarter and linear bit caps. All large moduli work with a uniform bound."
+    },
+    {
+      "id": "LOCAL-ORBIT-088",
+      "title": "Local extension and uniqueness up to the decomposition group at a specified prime",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/localorbit.md using the checked extension mechanism, AAC convexity and Galois trace encoding. The exact majorant test depends on the limiting geometry, and equality of the latter is a separate condition."
+    },
+    {
+      "id": "LIFT-LAWS-088",
+      "title": "A prescribed family of finite-place laws lifts uniquely with stabilizer symmetry over a finite Galois extension",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/fieldlaws.md. Requires a specified homogeneous geometric extension and the expected finite-place comparison for one ordinary norm. Preserves the mixture over the original valuations. The weights follow from testing algebraic integers."
+    },
+    {
+      "id": "ORBIT-MASS-088",
+      "title": "A price sample detects an orbit of primes with forced probability",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand corollary in research/v88/orbitmass.md. At split primes the finite observable is uniform on the possible conjugate geometries. No symmetry breaking example or converse is asserted."
     }
   ]
 }

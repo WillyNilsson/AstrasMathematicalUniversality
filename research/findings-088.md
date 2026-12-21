@@ -196,3 +196,11 @@ Keeping the two wires in the test gives [an exact formula for the arithmetic los
 [One arbitrary large residue ring at each size suffices](v88/idealtest.md). The moduli can be distinct primes to the first power. For powers of one specified ideal there is also a single-rate comparison by zero-one maps. A split Gaussian prime shows the necessity of the correct degree factor.
 
 [On the regular binary square perimeter](v88/realperimeter.md), a total absolute perturbation at most $1/4$ suffices, with a linear bit bound on a common denominator. Equivalently use any integer modulus at least $2^N$ at size $N$. The perimeter conclusion uses the earlier external extraction theorem. These are hand reductions. The unresolved issue is why a general homogeneous geometry should be stable on this growing family.
+
+## Z · What a local price remembers after a change of fields
+
+[An individual finite-place price](v88/localorbit.md) extends over a finite Galois field at a specified place, before imposing a global majorant. The ambiguity is exactly one substitution fixing that place. Its slope as the positions expand gives an exact compatibility test with a prescribed geometric extension.
+
+[An entire given family of finite-place laws](v88/fieldlaws.md) satisfying the expected product comparison lifts to a unique family invariant under the stabilizer of the chosen geometry. Restricting with the relative local weights returns the original laws. The arithmetic inequality itself forces the weights. This does not identify independent choices of laws.
+
+[At completely split primes](v88/orbitmass.md) a sample detects a uniformly distributed choice among the conjugate geometries. Thus determinism away from finitely many places would force uniqueness of extension of the global geometry. This is a conditional obstruction. We have no example with several conjugate geometries. These are hand proofs using the local change of coefficients and the trace mechanism.

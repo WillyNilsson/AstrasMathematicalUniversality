@@ -65,6 +65,7 @@ from diagnostics.perimeter88 import check_perimeter88
 from diagnostics.axes88 import check_axes88
 from diagnostics.precision88 import check_precision88
 from diagnostics.window88 import check_window88
+from diagnostics.orbit88 import check_orbit88
 
 
 def run():
@@ -87,4 +88,4 @@ def run():
         check_transfer(), check_regions(), check_visibility(), check_seam(), check_curvature(),
         check88(), check_crossing88(), check_linear88(), check_group88(), check_limits88(),
         check_comparison88(), check_slopes88(), check_gauss88(), check_operator88(), check_digits88(),
-        check_relations88(), check_states88(), check_boundary88(), check_paths88(), check_links88(), check_slabs88(), check_motion88(), check_carries88(), check_perimeter88(), check_axes88(), check_precision88(), check_window88()]
+        check_relations88(), check_states88(), check_boundary88(), check_paths88(), check_links88(), check_slabs88(), check_motion88(), check_carries88(), check_perimeter88(), check_axes88(), check_precision88(), check_window88(), check_orbit88()]
