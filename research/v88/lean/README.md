@@ -144,3 +144,12 @@ The statement and proof guide are in [price.md](../price.md). This part uses no 
 | [LocalBounds](V88/LocalBounds.lean), [Distinct](V88/Distinct.lean) | Reflect local implications in the ground ring. Maximize the positive loss per unit of rate within each fiber. |
 | [PrimeFamily](V88/PrimeFamily.lean), [Liouville](V88/Liouville.lean) | Allow different rates, normalize one family in the other direction, recover the original weighted predicate. |
 | [PrimeTests](V88/PrimeTests.lean), [Unpinned](V88/Unpinned.lean) | Remove the trivial test by the scalar argument. Apply AAC duality with no wire equalities in the local bounds. |
+
+## Simultaneous optimization
+
+| Modules | What to check |
+|---|---|
+| [Exposure](V88/Exposure.lean), [Fiber](V88/Fiber.lean) | Prove strictness of the binary relative-entropy penalty and the compact selection statement for an upper semicontinuous score. The approximation by actual prime products in [expose](../expose.md) remains by hand. |
+| [Orthant](V88/Orthant.lean) | Use density of normalized integer multiplicities, compact projection and separation from the positive orthant. |
+| [Thresholds](V88/Thresholds.lean) | Allow arbitrary index sets and finite truncations that charge a growing set of places. |
+| [Saturation](V88/Saturation.lean) | Prove the exact threshold criterion of [saturation](../saturation.md) for a compact space with continuous truncated scores, common mixing, additivity and monotonicity of the truncation. The instantiation with probabilities on arithmetic prices is by hand. |

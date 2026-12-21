@@ -95,6 +95,11 @@ import V88.PrimeFamily
 import V88.Liouville
 import V88.PrimeTests
 import V88.Unpinned
+import V88.Exposure
+import V88.Fiber
+import V88.Orthant
+import V88.Thresholds
+import V88.Saturation
 import Lean
 
 open Lean Elab Command in
@@ -489,3 +494,17 @@ run_cmd do
 #print axioms V88.Places.implied_of_upper
 #check V88.Places.iff_unpinned
 #print axioms V88.Places.iff_unpinned
+#check V88.Exposure.gap_pos
+#print axioms V88.Exposure.gap_pos
+#check V88.Exposure.gap_eq_zero
+#print axioms V88.Exposure.gap_eq_zero
+#check V88.Exposure.fiber_iff
+#print axioms V88.Exposure.fiber_iff
+#check V88.Selection.real_weights
+#print axioms V88.Selection.real_weights
+#check V88.Selection.orthant
+#print axioms V88.Selection.orthant
+#check V88.Selection.simultaneous
+#print axioms V88.Selection.simultaneous
+#check V88.Selection.threshold_iff
+#print axioms V88.Selection.threshold_iff

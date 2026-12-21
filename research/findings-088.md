@@ -236,3 +236,13 @@ Keeping the two wires in the test gives [an exact formula for the arithmetic los
 [The finite estimates](v88/response.md) recover a first moment or test a whole joint event. The latter handles exact ties and has bounded amplification of errors in two margin values at fixed place and rate. The cost is unbounded test size. These hand results are separate from the [exact diagonal checks](../diagnostics/response88.py). No identity of independently chosen witnesses follows without the matching data.
 
 Review handoff. Check the treatment of dummy sites, whether the same sample is used across a product, the two signs at the infinite places and the order in which the approximating scalar and the multiplicities are chosen. The full separate V87–V88 runner with the 19 selected upstream checkpoints completed through the 97 V88 modules at the earlier Lean checkpoint. It does not formalize AD.
+
+## AE · When can different winners be replaced by one choice?
+
+[Changing a coefficient by a large product of primes and its reciprocal](v88/expose.md) tests opposite errors in a proposed geometric value. The combined loss is a binary relative entropy. The best **whole margins** determine which global geometries are available and the best answer conditional on each one, even if the maximizing comparison changes with every tensor.
+
+[For a compact family closed under mixing within each fixed geometry](v88/order.md), if every tensor has a competitor matching or improving a given witness, one competitor does so simultaneously. It has the same geometry and dominates expected values at every place. A dominating comparison can differ from the original one.
+
+[Independent local suprema](v88/saturation.md) require a further step. The best feasible margin on a tensor is the infimum of the raw optimum on a power times an auxiliary tensor divided by the exponent. The gap is unchanged by the improvement of the finite-place budget from absolute sum to Frobenius under the hypotheses of [numberlaws](v88/numberlaws.md). This uses the preservation of the specified finite distributions.
+
+Review handoff. The [Lean proof](v88/lean/V88/Saturation.lean) checks the general threshold theorem, including integer multiplicities, ordered products, compact selection and arbitrary finite truncations. The [other compact argument](v88/lean/V88/Fiber.lean) takes the tests as input. The geometric realization and arithmetic applications are hand proofs. The [exact small controls](../diagnostics/envelope88.py) test the obstruction to simultaneous optimization in free monoids. A strict defect on actual tensor prices remains open.

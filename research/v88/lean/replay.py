@@ -113,6 +113,11 @@ MODULES = (
     "Liouville",
     "PrimeTests",
     "Unpinned",
+    "Exposure",
+    "Fiber",
+    "Orthant",
+    "Thresholds",
+    "Saturation",
 )
 
 

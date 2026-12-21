@@ -1515,6 +1515,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand proof in research/v88/response.md. After taking the local difference, large powers and direct sums test a union of strict exceedances including at atoms. No uniform format size or access to the margins is asserted. diagnostics/response88.py tests exact finite controls."
+    },
+    {
+      "id": "EXPOSURE-088",
+      "title": "A best-margin envelope determines the set of geometric choices and the conditional envelopes",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand arithmetic argument in research/v88/expose.md, uniform over the compact comparison family at a common rate. V88.Exposure.gap_eq_zero and fiber_iff formalize the scalar penalty and compact fiber step. The arithmetic realization by opposite prime products remains by hand."
+    },
+    {
+      "id": "MARGIN-ORDER-088",
+      "title": "Dominance of total margins gives exact geometry and local increasing convex order",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/order.md. For a compact family closed under common mixing in each geometry fiber, a single competitor dominates the target if for each tensor some competitor does. Equality is stronger than domination."
+    },
+    {
+      "id": "SATURATION-088",
+      "title": "The exact best feasible margin from independent values on auxiliary products",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Selection.threshold_iff in the separate V88 Lean audit proves the abstract threshold identity for continuous finite truncations with compactness, mixing, additive ordered products and antitone truncation. See research/v88/saturation.md for the hand arithmetic application. Does not prove additivity of a pointwise supremum."
+    },
+    {
+      "id": "NORM-GAP-088",
+      "title": "The simultaneous optimization gap is the same for absolute-sum and Frobenius budgets",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Conditional hand argument in research/v88/saturation.md using numberlaws.md. Refers to the pinned finite laws of a prescribed homogeneous geometry with feasibility. The unpinned space is a different optimization. Finite controls in diagnostics/envelope88.py are abstract examples only."
     }
   ]
 }
