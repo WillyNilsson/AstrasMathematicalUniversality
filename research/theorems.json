@@ -1319,6 +1319,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "V88 hand synthesis in research/v88/comparison.md. See external dependencies there. Neither uniqueness of witnesses nor equality of local decompositions with whole-plane suprema is asserted."
+    },
+    {
+      "id": "RETAINKERNEL-088",
+      "title": "Ordered integer expansion and the prime test imply a quantitative cost bound and order preservation",
+      "kind": "research",
+      "status": "partial",
+      "notes": "The V88 joint Lean audit covers Retain.regroup, precision, quantitative, carry and monotone. The hypotheses are explicit normalized cost laws, a power test and cleared approximation data. Applying this kernel to named interfaces still involves the hand translation in research/v88/transfer.md."
     }
   ]
 }

@@ -80,6 +80,12 @@ import V88.Polygon
 import V88.AllWidths
 import V88.Dilation
 import V88.Cold
+import V88.Collect
+import V88.Tilt
+import V88.Retention
+import V88.Covers
+import V88.Carry
+import V88.TwoError
 import Lean
 
 open Lean Elab Command in
@@ -418,3 +424,31 @@ run_cmd do
 #print axioms V88.Radial.cold_value
 #check V88.Radial.cold_field
 #print axioms V88.Radial.cold_field
+#check V88.Retain.single
+#print axioms V88.Retain.single
+#check V88.Retain.regroup
+#print axioms V88.Retain.regroup
+#check V88.Retain.precision
+#print axioms V88.Retain.precision
+#check V88.Retain.tilt
+#print axioms V88.Retain.tilt
+#check V88.Retain.depth
+#print axioms V88.Retain.depth
+#check V88.Retain.strict
+#print axioms V88.Retain.strict
+#check V88.Retain.quantitative
+#print axioms V88.Retain.quantitative
+#check V88.Retain.one
+#print axioms V88.Retain.one
+#check V88.Retain.two
+#print axioms V88.Retain.two
+#check V88.Retain.carry_mass
+#print axioms V88.Retain.carry_mass
+#check V88.Retain.mass_small
+#print axioms V88.Retain.mass_small
+#check V88.Retain.carry
+#print axioms V88.Retain.carry
+#check V88.Retain.data_bound
+#print axioms V88.Retain.data_bound
+#check V88.Retain.monotone
+#print axioms V88.Retain.monotone

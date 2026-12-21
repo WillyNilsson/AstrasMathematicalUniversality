@@ -98,6 +98,12 @@ MODULES = (
     "AllWidths",
     "Dilation",
     "Cold",
+    "Collect",
+    "Tilt",
+    "Retention",
+    "Covers",
+    "Carry",
+    "TwoError",
 )
 
 

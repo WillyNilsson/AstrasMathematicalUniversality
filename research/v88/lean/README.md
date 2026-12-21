@@ -122,3 +122,14 @@ The statement and proof guide are in [price.md](../price.md). This part uses no 
 | [Radon](V88/Radon.lean), [Minkowski](V88/Minkowski.lean) | Reduce to triples by a Radon partition. Prove the hull identity by reflection of the meeting point. |
 | [GaussianWidth](V88/GaussianWidth.lean), [Polygon](V88/Polygon.lean), [AllWidths](V88/AllWidths.lean) | Prove the two four-point identities, then compare the exact Gaussian width and AAC rate after calibration. |
 | [Dilation](V88/Dilation.lean), [Cold](V88/Cold.lean) | Commute site pushes and pass homogeneity to all field arrays. Construct a `ColdPrice K` and prove its value formula. |
+
+## Ordered words, a single prime and two integer errors
+
+[The proof guide](../transfer.md) separates the exact abstract Lean signature from the remaining translation.
+
+| Modules | What to check |
+|---|---|
+| [Collect](V88/Collect.lean), [Tilt](V88/Tilt.lean) | Prove integral divisibility and regrouping for the same selected tensor. Apply the normalized cost laws once per ordered subset. |
+| [Retention](V88/Retention.lean) | From the single-prime power hypothesis obtain the finite bound for every $z>1$. |
+| [Covers](V88/Covers.lean), [Carry](V88/Carry.lean) | Apply that estimate to two integral arrays and control both absolute sums. |
+| [TwoError](V88/TwoError.lean) | Pass from bounded denominator growth at each slack to order preservation. |
