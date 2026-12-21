@@ -24,3 +24,11 @@ For the normalization used in AAC's arithmetic construction the squared length o
 
 * [The joint audit](v88/lean/Audit88.lean) covers the passage from the actual ring-valued AAC definitions through the shifted crossing to this exact metric and its use on the two experiments.
 * [The hand argument in §§4–5](v88/rigidity.md) gives a geometric tensor functional in the sense of the OpenAI ERH manuscript on **all** placed tensors over the number field. This is a construction of one compatible price. Two prices satisfying the same axioms could still differ, including on the original six cards.
+
+## D · A different representation beats the complete-copy optimum
+
+[Give each color two coordinates](v88/linear.md). The three possibilities are $(1,0)$, $(0,1)$ and $(1,1)$. Two colors coincide exactly when the determinant vanishes. This lets a temporary site test many shifted versions of the question. A [deterministic choice of shifts](v88/group.md) keeps the same large set of successful differences in every test. We can count the recovered label separately, even though neither observer starts out knowing it.
+
+A sparse expansion lets the vector travel the last part more cheaply. The resulting hand bound for the original six cards is **strictly below $2.1914419$**. The gain over the complete-copy optimum exceeds $0.00000003$. Its significance is that the entire construction in B can be beaten. It barely narrows the numerical interval. The tests and the numerical implication are checked in Lean. The conversion and cost argument are by hand.
+
+[Three limitations](v88/limits.md) help decide where to look next. Even an optimal list of the specified product vectors would improve the tiny saving by less than a factor of two for this corner. A more promising route would allow cancellation across different input words, or seek a lower bound that detects the lack of a shared reversible operation.

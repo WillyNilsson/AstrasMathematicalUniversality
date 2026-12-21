@@ -32,3 +32,15 @@ python3 -B diagnostics/crossing88.py --all-pairs
 [crossing88.py](../../diagnostics/crossing88.py) uses integers and fractions throughout. There are 1,797 quick and 27,909 extended checks. In the extended run there are 81 tiny crossing checks, three rational inequalities rejecting the quartic norm, 27,096 checks of merged images and forms for powers through four (seed 8803), and 729 residual checks in a deliberately tilted quadratic geometry. A nonzero residual slope is consistent with the parallelogram law but violates the required limit.
 
 **Review first.** For binary indices the identity $\delta_{ij}\delta_{ab}=(a-i)(b-j)+\delta_{ib}\delta_{aj}$ uses two rank-one cuts. With endpoints at the signed coordinate vectors the original costs four bits of wire. Each individual routing costs at most $2\sqrt2$ by placing its centers at the appropriate midpoints. Dropping the sum charge at finite size would therefore be wrong. Check that [Rates](lean/V88/Rates.lean) divides by the growing rate only after [Crossing](lean/V88/Crossing.lean) has included this charge. Then review the difference between equality of the duplicated experiments and a common upper bound for the unmodified ones.
+
+## D · Partial vector messages
+
+```sh
+python3 -B diagnostics/linear88.py --all-pairs
+python3 -B diagnostics/group88.py --all-pairs
+python3 -B diagnostics/limits88.py
+```
+
+The 34,275 quick and 738,080 extended [linear checks](../../diagnostics/linear88.py) use integer matrices, deterministic sampling with seed 8802 and rational log enclosures. The extended run covers 551,880 determinant and sign cases, 119,743 unique-cell, covering and relabeling cases, 66,449 expansion and omission cases, and eight cost comparisons. The [group checks](../../diagnostics/group88.py) count 3,022 quick and 201,174 extended cases including full unique-cell comparisons through length 12 in the extended run and exact weight bounds through length 24. At length 12 all 27 shifts shared the same 3,686 surviving differences out of 4,096. The [4,688 list checks](../../diagnostics/limits88.py) cover 328 spanning two-coordinate dictionaries over the binary field, four support and square tests, and 4,356 ordered pairs of binary polynomial subspaces. No Monte Carlo estimate of the tensor price is used.
+
+**Review first.** Follow the shift label at every site and check that it is available when a permutation depends on it. Track the first covering index at the center to avoid cancellation in finite characteristic. Then check the charge for sharing the expansion index across the cut corner. The two small Lean modules check the determinant and the last numerical implication. Filling in the conversion between them remains a separate formalization task.

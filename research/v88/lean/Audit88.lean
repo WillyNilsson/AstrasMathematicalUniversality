@@ -9,6 +9,8 @@ import V88.Rates
 import V88.Rigidity
 import V88.Metric
 import V88.Fixed
+import V88.Detector
+import V88.Gain
 import Lean
 
 open Lean Elab Command in
@@ -75,3 +77,17 @@ run_cmd do
 #print axioms V88.Fixed.agreement
 #check V88.Fixed.common_bound
 #print axioms V88.Fixed.common_bound
+#check V88.Detector.bilinear
+#print axioms V88.Detector.bilinear
+#check V88.Detector.single
+#print axioms V88.Detector.single
+#check V88.Detector.indicator
+#print axioms V88.Detector.indicator
+#check V88.Detector.unique
+#print axioms V88.Detector.unique
+#check V88.Gain.relay_upper
+#print axioms V88.Gain.relay_upper
+#check V88.Gain.saving_lower
+#print axioms V88.Gain.saving_lower
+#check V88.Gain.conditional_bound
+#print axioms V88.Gain.conditional_bound

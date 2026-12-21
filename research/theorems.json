@@ -948,6 +948,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand proof for the placed tensor rules, including scalars, direct sums and identification of width. See research/v88/rigidity.md. Equality with any preselected global price is open."
+    },
+    {
+      "id": "DETECT-088",
+      "title": "Extract the original six cards and a shared index by integral determinants",
+      "kind": "research",
+      "status": "partial",
+      "notes": "The bilinear rows, their word products and the subgroup test are checked in V88.Detector. The extraction, convexity and charging argument are hand proofs in research/v88/linear.md."
+    },
+    {
+      "id": "SPARSE-088",
+      "title": "A strict improvement over the best complete relay via sparse vector expansions",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand construction with numerical implication V88.Gain.conditional_bound. The Lean result assumes the sparse price inequality. The full value remains open. See research/v88/linear.md."
+    },
+    {
+      "id": "SHIFTS-088",
+      "title": "A deterministic shift subgroup with one common set of surviving differences",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Constructive proof and exact tests of the finite overlap potential in research/v88/group.md. The indicator portion is in V88.Detector.unique."
+    },
+    {
+      "id": "LISTS-088",
+      "title": "Three limitations of sparse lists and direct interpolation for vector words",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proofs for three restricted models in research/v88/limits.md, with binary examples. These do not bind general tensor prices."
     }
   ]
 }

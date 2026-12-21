@@ -27,6 +27,8 @@ MODULES = (
     "Rigidity",
     "Metric",
     "Fixed",
+    "Detector",
+    "Gain",
 )
 
 
@@ -109,6 +111,13 @@ def main():
     if set(p.stem for p in (HERE / "V88").glob("*.lean")) != set(MODULES):
         raise RuntimeError("V88 module list is out of sync")
     with workdir(args.output) as folder:
+        # Snapshot this round before the lengthy dependency and kernel replay.
+        # The next checkpoint can then be edited while this build is running.
+        (folder / "V88").mkdir()
+        for mod in MODULES:
+            name = Path("V88") / (mod + ".lean")
+            shutil.copyfile(HERE / name, folder / name)
+        shutil.copy2(HERE / "Audit88.lean", folder)
         get_sources(folder, args.openai)
         get_books(folder, args.openai, MATH)
         (folder / "V87").mkdir()
@@ -138,12 +147,9 @@ def main():
             run(folder, env, checker, "-v", "V87." + mod)
         if args.roots:
             run(folder, env, lean, "-DwarningAsError=true", PREVIOUS / "Roots.lean")
-        (folder / "V88").mkdir()
         for mod in MODULES:
             name = Path("V88") / (mod + ".lean")
-            shutil.copyfile(HERE / name, folder / name)
             run(folder, env, lean, "-DwarningAsError=true", "-o", name.with_suffix(".olean"), name)
-        shutil.copy2(HERE / "Audit88.lean", folder)
         run(folder, env, lean, "-DwarningAsError=true", "Audit88.lean")
         for mod in MODULES:
             run(folder, env, checker, "-v", "V88." + mod)

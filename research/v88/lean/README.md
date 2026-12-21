@@ -30,3 +30,7 @@ Optionally supply `--openai ../math` with the V87 pinned OpenAI files available 
 | [Rigidity](V88/Rigidity.lean) | Supply the eight positions, construct the normed structure, and invoke shifted crossing rigidity. |
 | [Metric](V88/Metric.lean) | The vertical limit together with the parallelogram law identifies every squared length. |
 | [Fixed](V88/Fixed.lean) | The same linear map works for all balanced translated experiments. The original experiment gets a common bound. |
+
+## Partial checks for the six-pair improvement
+
+[Detector](V88/Detector.lean) proves the signed indicator identity over the integers and its uniqueness rule for arbitrary finite words and a subgroup. [Gain](V88/Gain.lean) proves the bounds on the relay and the saving. `conditional_bound` takes the explicit sparse price inequality as a hypothesis. Neither module claims a formal derivation of the asymptotic price inequality.
