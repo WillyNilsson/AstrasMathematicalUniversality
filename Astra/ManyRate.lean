@@ -21,16 +21,17 @@ variable {m n r b w t u v q h k a : ℕ} {Y A G I : Type}
 open Sequential
 
 theorem manyBound (rp : 3 ≤ r) :
-    ∃ C : ℕ, 1 ≤ C ∧ ∀ u, 1 ≤ u → ∀ n ≥ 2^(C*binaryLength u*u^(r^2)), Rich r u n := by
+    ∃ C : ℕ, 1 ≤ C ∧ ∀ u, 1 ≤ u → ∀ n ≥ 2^(C*binaryLength u*u^(r^2-1)), Rich r u n := by
   obtain ⟨J,gap⟩ := Split.dyadicDense
-  let L := 4*templateCoeff r*5^(r^2)
+  let L := 4*templateCoeff r*5^(r^2-1)
   let C := J+50+r+L
   refine ⟨7+20*C,by omega,?_⟩
   intro u up n large
   let t := binaryLength u
-  let h := t*u^(r^2)
+  let h := t*u^(r^2-1)
   have tp : 1 ≤ t := Nat.succ_pos _
-  have uh : u ≤ h := (Nat.le_self_pow (by positivity : r^2 ≠ 0) u).trans
+  have sq : 2 ≤ r^2 := by nlinarith
+  have uh : u ≤ h := (Nat.le_self_pow (by omega : r^2-1 ≠ 0) u).trans
     (Nat.le_mul_of_pos_left _ tp)
   have hp := up.trans uh
   have lg : 5*u ≤ 2^(t+3) := by
@@ -47,7 +48,7 @@ theorem manyBound (rp : 3 ≤ r) :
     apply le_trans _ large
     rw [show (128:ℕ)=2^7 by decide,←pow_mul,←pow_add]
     apply Nat.pow_le_pow_right (by decide)
-    change 7+j*20 ≤ (7+20*C)*t*u^(r^2)
+    change 7+j*20 ≤ (7+20*C)*t*u^(r^2-1)
     unfold j h at *
     linarith only [hp]
   have ample : (50+r)*u ≤ 2^j := ((Nat.mul_le_mul
@@ -69,10 +70,13 @@ theorem manyBound (rp : 3 ≤ r) :
 theorem manyPartitionRate (r : ℕ) (rp : 3 ≤ r) :
     ∃ K : ℝ, 0 < K ∧ ∀ᶠ n : ℕ in atTop, ∃ (Y : Type) (_ : Fintype Y),
       SphereColors n r Y ∧ (volume n r:ℝ) ≤
-        (1+K*(Real.log n / Real.log (Real.log n))^(-((r^2:ℕ):ℝ)⁻¹))*Fintype.card Y := by
+        (1+K*(Real.log n / Real.log (Real.log n))^(-((r^2-1:ℕ):ℝ)⁻¹))*Fintype.card Y := by
   obtain ⟨C,cp,estimate⟩ := manyBound rp
-  let d := r^2
-  have dp : 1 ≤ d := Nat.one_le_pow _ _ (by omega)
+  let d := r^2-1
+  have dp : 1 ≤ d := by
+    have : 2 ≤ r^2 := by nlinarith
+    unfold d
+    omega
   refine ⟨(5:ℝ)^(2*r+1) * (16*C),by positivity,?_⟩
   filter_upwards [eventually_ge_atTop (2^C : ℕ),eventually_ge_atTop (16:ℕ)] with n large np
   obtain ⟨u,up,b,lo,hi⟩ := betweenLog cp dp large
@@ -93,19 +97,20 @@ theorem manyPartitionRate (r : ℕ) (rp : 3 ≤ r) :
 theorem manySaving (rp : 3 ≤ r) {f : ℕ → ℝ}
     (which : f = exactDensity r ∨ f = ballDensity r) :
     (fun n => f n - 1) =O[atTop]
-      (fun n : ℕ => (Real.log n / Real.log (Real.log n)) ^ (-((r^2:ℕ):ℝ)⁻¹)) := by
+      (fun n : ℕ => (Real.log n / Real.log (Real.log n)) ^ (-((r^2-1:ℕ):ℝ)⁻¹)) := by
   obtain ⟨C,cp,estimate⟩ := manyBound rp
-  exact sharpRateOfEstimate cp (by nlinarith : 1 ≤ r^2)
+  have sq : 2 ≤ r^2 := by nlinarith
+  exact sharpRateOfEstimate cp (by omega : 1 ≤ r^2-1)
     (fun u up n hn => (estimate u up n hn).estimate) which
 
 theorem exactManyRate (r : ℕ) (rp : 3 ≤ r) :
     (fun n => exactDensity r n - 1) =O[atTop]
-      (fun n : ℕ => (Real.log n / Real.log (Real.log n)) ^ (-((r^2:ℕ):ℝ)⁻¹)) :=
+      (fun n : ℕ => (Real.log n / Real.log (Real.log n)) ^ (-((r^2-1:ℕ):ℝ)⁻¹)) :=
   manySaving rp (Or.inl rfl)
 
 theorem ballManyRate (r : ℕ) (rp : 3 ≤ r) :
     (fun n => ballDensity r n - 1) =O[atTop]
-      (fun n : ℕ => (Real.log n / Real.log (Real.log n)) ^ (-((r^2:ℕ):ℝ)⁻¹)) :=
+      (fun n : ℕ => (Real.log n / Real.log (Real.log n)) ^ (-((r^2-1:ℕ):ℝ)⁻¹)) :=
   manySaving rp (Or.inr rfl)
 
 end

@@ -1,6 +1,7 @@
 module
 
 public import Astra.RowGrowth
+public import Astra.LocalPlace
 
 /-!
 # An almost-spanning exact binary shell with controlled length
@@ -27,18 +28,17 @@ def Almost (r u t : ℕ) : Prop :=
     (_ : Module (ZMod 2) G) (c : I → G) (E : Finset G),
       Generates r c {0} E ∧
       (2*u*r)^2 ≤ Fintype.card I ∧
-      Fintype.card I ≤ 2^(shellCoeff r*t*u^(r^2)) ∧
+      Fintype.card I ≤ 2^(shellCoeff r*t*u^(r^2-1)) ∧
       Fintype.card G ≤ (Fintype.card I)^r ∧
       (u*Fintype.card I)^r ≤ (u+2)^r*(r.factorial*Fintype.card G) ∧
       tolerance r u*E.card ≤ 2*Fintype.card G
 
-theorem shellField (K Y : Type) [Field K] [Fintype K] [Module (ZMod 2) K]
+theorem shellField (K Y : Type) [Field K] [Fintype K] [Module (ZMod 2) K] [CharP K 2]
     [AddCommGroup Y] [Fintype Y] [Module (ZMod 2) Y]
     (rp : 3 ≤ r) (up : 1 ≤ u) (tp : 1 ≤ t) (log : u ≤ 2^t)
     (ord : Fintype.card K = order r u)
     (lo : baseCount r u (order r u) ≤ m)
     (hi : m ≤ 6*r.factorial*baseCount r u (order r u))
-    (top : order r u*Fintype.card Y ≤ 2*(baseCount r u (order r u))^r)
     (low : (u+1)*(Fintype.card K*Fintype.card Y) ≤ u*m.choose r)
     (cost : (u*m)^r ≤ (u+2)^r*(r.factorial*(Fintype.card K*Fintype.card Y)))
     (room : m.choose r ≤ 3^r*(Fintype.card K*Fintype.card Y)) : Almost r u t := by
@@ -48,17 +48,39 @@ theorem shellField (K Y : Type) [Field K] [Fintype K] [Module (ZMod 2) K]
   rw [ord] at long len mr
   obtain ⟨c,B,F,few,pack⟩ := matched Y (by omega : 2 ≤ r) up (tol_pos (by omega : 1 ≤ r) up)
     (mr.trans lo) low room (by rw [ord];exact long.trans lo) high
-  obtain ⟨w,miss⟩ := place 0 K (by omega : 1 ≤ r) rq large few (u:=c) (P:=F) pack
-  let W := Fin (2*Fintype.card Y+0) → K
-  let G := Y × Ambient 0 K Y r
-  let N := Fintype.card K^(2*Fintype.card Y)
+  have cp : 0 < fieldDegree r := by unfold fieldDegree;positivity
+  have pm : r ≤ m := by omega
+  have mp : 0 < m := by omega
+  have dp : 0 < touch r m := by unfold touch;positivity
+  have small : touch r m ≤ m^r :=
+    (Nat.mul_le_mul_right _ pm).trans_eq (by rw [←pow_succ',Nat.sub_add_cancel (by omega : 1 ≤ r)])
+  have a : Fintype.card K*Fintype.card Y ≤ m.choose r := by
+    apply Nat.le_of_mul_le_mul_left _ up
+    exact (Nat.mul_le_mul_right _ (Nat.le_succ u)).trans low
+  let _ : NeZero (fieldDegree r) := ⟨cp.ne'⟩
+  let L := FiniteField.Extension K 2 (fieldDegree r)
+  let _ : Fintype L := Fintype.ofFinite _
+  have ext : Fintype.card L = Fintype.card K^(fieldDegree r) := by
+    rw [←Nat.card_eq_fintype_card,←Nat.card_eq_fintype_card]
+    exact FiniteField.natCard_extension _ _ _
+  have points : m^r ≤ Fintype.card L := by
+    rw [ext,ord]
+    exact enoughPoints rp up hi
+  have yc : Fintype.card Y ≤ Fintype.card L :=
+    (Nat.le_mul_of_pos_left _ Fintype.card_pos).trans
+      (a.trans ((Nat.choose_le_pow _ _).trans points))
+  obtain ⟨w,miss⟩ := LocalPlanes.place (d:=touch r m) ext yc le_rfl (small.trans points) cp dp
+    (by omega : 1 ≤ r) rq large few (u:=c) (P:=F) pack
+  let W := Fin (2*fieldDegree r*touch r m) → K
+  let G := Y × LocalPlanes.Space K L r (fieldDegree r) (touch r m)
+  let N := Fintype.card K^(2*fieldDegree r*touch r m)
   have gs : Fintype.card G = Fintype.card K*Fintype.card Y*N^r := by
     unfold G N
-    rw [Fintype.card_prod,card_ambient 0 K Y (by omega : 1 ≤ r),←pow_mul,
-      mul_comm (2*Fintype.card Y) r,pow_succ]
+    rw [Fintype.card_prod,LocalPlanes.spaceCard ext (by omega : 1 ≤ r),←pow_mul,
+      mul_comm (2*fieldDegree r*touch r m) r,pow_succ]
     ring
   have count : Fintype.card (Fin m × W) = m*N := by
-    simp only [W,N,Fintype.card_prod,Fintype.card_fun,Fintype.card_fin,add_zero]
+    simp only [W,N,Fintype.card_prod,Fintype.card_fun,Fintype.card_fin]
   refine ⟨Fin m × W,G,inferInstance,inferInstance,inferInstance,inferInstance,
     w,_,?_,?_,?_,?_,?_,miss⟩
   · intro g hg
@@ -73,11 +95,8 @@ theorem shellField (K Y : Type) [Field K] [Fintype K] [Module (ZMod 2) K]
   · rw [count]
     unfold N
     rw [ord]
-    exact sizes rp up tp log hi top
-  · have a : Fintype.card K*Fintype.card Y ≤ m.choose r := by
-      apply Nat.le_of_mul_le_mul_left _ up
-      exact (Nat.mul_le_mul_right _ (Nat.le_succ u)).trans low
-    rw [gs,count,mul_pow]
+    exact sizes rp up tp log hi
+  · rw [gs,count,mul_pow]
     exact Nat.mul_le_mul_right _ (a.trans (Nat.choose_le_pow _ _))
   · rw [gs,count,←mul_assoc u,mul_pow]
     exact (Nat.mul_le_mul_right (N^r) cost).trans_eq (by ring)
@@ -93,7 +112,7 @@ theorem almost (rp : 3 ≤ r) (up : 1 ≤ u) (tp : 1 ≤ t) (log : u ≤ 2^t) :
   obtain ⟨en,_,big,_,_⟩ := base_limits (r:=r) up uq
   obtain ⟨b,low,top⟩ := dyadicHead (by omega : 1 ≤ r) (up.trans uq) en
   obtain ⟨m,lo,hi,x,y,z⟩ := roundRoot (by omega : 1 ≤ r) up big low top
-  exact shellField (m:=m) K (Word b) rp up tp log ord lo hi (by rw [wordCard];exact top)
+  exact shellField (m:=m) K (Word b) rp up tp log ord lo hi
     (by rw [wordCard,ord];exact x) (by rw [wordCard,ord];exact y)
     (by rw [wordCard,ord];exact z)
 

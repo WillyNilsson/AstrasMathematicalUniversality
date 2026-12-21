@@ -1203,7 +1203,7 @@
       "title": "A finite almost-spanning exact shell with a cardinality bound",
       "kind": "research",
       "status": "verified",
-      "notes": "For r ≥ 3 the logarithm of the length is O_r(u^(r²) log u).",
+      "notes": "For r ≥ 3 the logarithm of the length is O_r(u^(r²−1) log u).",
       "module": "Astra.RowShell",
       "declaration": "Astra.Hamming.Sequential.almost"
     },
@@ -1239,7 +1239,7 @@
       "title": "An all-length partition bound at every fixed radius above two",
       "kind": "research",
       "status": "verified",
-      "notes": "For r ≥ 3 and u ≥ 1 the threshold has logarithm at most C_r u^(r²) times the binary length of u.",
+      "notes": "For r ≥ 3 and u ≥ 1 the threshold has logarithm at most C_r u^(r²−1) times the binary length of u.",
       "module": "Astra.ManyRate",
       "declaration": "Astra.Hamming.manyBound"
     },
@@ -1248,7 +1248,7 @@
       "title": "Quantitative exact-sphere partitions at fixed radius above two",
       "kind": "research",
       "status": "verified",
-      "notes": "Every sphere sees every label and the ball-volume excess is O_r((log log n / log n)^(1/r²)).",
+      "notes": "Every sphere sees every label and the ball-volume excess is O_r((log log n / log n)^(1/(r²−1))).",
       "module": "Astra.ManyRate",
       "declaration": "Astra.Hamming.manyPartitionRate"
     },
@@ -1257,7 +1257,7 @@
       "title": "Improved all-length exact covering rate",
       "kind": "research",
       "status": "verified",
-      "notes": "Fixed r ≥ 3, excess O_r((log log n / log n)^(1/r²)).",
+      "notes": "Fixed r ≥ 3, excess O_r((log log n / log n)^(1/(r²−1))).",
       "module": "Astra.ManyRate",
       "declaration": "Astra.Hamming.exactManyRate"
     },
@@ -1266,7 +1266,7 @@
       "title": "Improved all-length ball covering rate",
       "kind": "research",
       "status": "verified",
-      "notes": "Fixed r ≥ 3, excess O_r((log log n / log n)^(1/r²)).",
+      "notes": "Fixed r ≥ 3, excess O_r((log log n / log n)^(1/(r²−1))).",
       "module": "Astra.ManyRate",
       "declaration": "Astra.Hamming.ballManyRate"
     },
@@ -1332,6 +1332,33 @@
       "notes": "The least color class suffices for both covering problems.",
       "module": "Astra.WindowRate",
       "declaration": "Astra.Hamming.PartitionEstimate.covers"
+    },
+    {
+      "id": "HAM-SUPP-LOCAL-READ",
+      "title": "Prescribe any small set of row planes by polynomial interpolation",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Two polynomials over an extension field serve all rows. Their projected values can be prescribed on any d positions.",
+      "module": "Astra.LocalRead",
+      "declaration": "Astra.Hamming.LocalPlanes.available"
+    },
+    {
+      "id": "HAM-SUPP-LOCAL-SPAN",
+      "title": "The compressed position spaces still span the required slice",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Only r m^(r−1) rows need to be prescribed jointly at one time.",
+      "module": "Astra.LocalSpan",
+      "declaration": "Astra.Hamming.LocalPlanes.span"
+    },
+    {
+      "id": "HAM-SUPP-LOCAL-PLACE",
+      "title": "Transfer the rank and missed-value estimates after compression",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The number of row coordinates in each position is 2cd for extension degree c and interpolation capacity d.",
+      "module": "Astra.LocalPlace",
+      "declaration": "Astra.Hamming.LocalPlanes.place"
     }
   ]
 }

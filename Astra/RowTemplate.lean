@@ -26,7 +26,7 @@ def Template (r u t : ℕ) : Prop :=
   ∃ (I G : Type) (_ : Fintype I) (_ : AddCommGroup G) (_ : Fintype G)
     (_ : Module (ZMod 2) G) (w : I → G),
       Generates r w {0} ∅ ∧ 0 < Fintype.card I ∧
-      Fintype.card I ≤ 2^(templateCoeff r*t*u^(r^2)) ∧
+      Fintype.card I ≤ 2^(templateCoeff r*t*u^(r^2-1)) ∧
       (u*Fintype.card I)^r ≤ (u+5)^r*(r.factorial*Fintype.card G)
 
 theorem repairCost (up : 1 ≤ u) (amount : u*M ≤ (u+1)*(N*Q))
@@ -44,8 +44,8 @@ theorem repairCost (up : 1 ≤ u) (amount : u*M ≤ (u+1)*(N*Q))
 
 theorem repairLength (rp : 1 ≤ r) (up : 1 ≤ u) (tp : 1 ≤ t)
     (amount : u*M ≤ (u+1)*(N*Q))
-    (before : N ≤ 2^(shellCoeff r*t*u^(r^2))) (lift : Q ≤ N^(r-1)) :
-    M ≤ 2^(templateCoeff r*t*u^(r^2)) := by
+    (before : N ≤ 2^(shellCoeff r*t*u^(r^2-1))) (lift : Q ≤ N^(r-1)) :
+    M ≤ 2^(templateCoeff r*t*u^(r^2-1)) := by
   have b : M ≤ 2*(N*Q) := by
     apply Nat.le_of_mul_le_mul_left _ up
     exact amount.trans (by rw [←mul_assoc u];exact Nat.mul_le_mul_right _ (by omega))
@@ -53,13 +53,13 @@ theorem repairLength (rp : 1 ≤ r) (up : 1 ≤ u) (tp : 1 ≤ t)
   calc
     _ ≤ 2*(N*N^(r-1)) := Nat.mul_le_mul_left _ (Nat.mul_le_mul_left _ lift)
     _ = 2*N^r := by rw [←pow_succ',Nat.sub_add_cancel rp]
-    _ ≤ 2^1 * (2^(shellCoeff r*t*u^(r^2)))^r :=
+    _ ≤ 2^1 * (2^(shellCoeff r*t*u^(r^2-1)))^r :=
       Nat.mul_le_mul (by decide) (Nat.pow_le_pow_left before _)
     _ ≤ _ := by
       rw [←pow_mul,←pow_add]
       apply Nat.pow_le_pow_right (by decide)
       unfold templateCoeff
-      linarith only [show 1 ≤ t*u^(r^2) from Nat.mul_pos tp (Nat.one_le_pow _ _ up)]
+      linarith only [show 1 ≤ t*u^(r^2-1) from Nat.mul_pos tp (Nat.one_le_pow _ _ up)]
 
 theorem template (rp : 3 ≤ r) (up : 1 ≤ u) (tp : 1 ≤ t) (log : u ≤ 2^t) :
     Template r u t := by

@@ -49,3 +49,8 @@ public import Astra.OneRate
 public import Astra.PrimeWindow
 public import Astra.WindowPrice
 public import Astra.WindowRate
+public import Astra.LocalRead
+public import Astra.LocalSpan
+public import Astra.LocalMark
+public import Astra.LocalRank
+public import Astra.LocalPlace
