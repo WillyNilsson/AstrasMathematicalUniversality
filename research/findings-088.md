@@ -188,3 +188,11 @@ Keeping the two wires in the test gives [an exact formula for the arithmetic los
 [Height-free divisibility implies the two-error comparison](v88/free.md). One good subsequence of rates tending to infinity is enough. Fix a single block after choosing the desired rates, pay for the exceptional copies and round only at the end. Consequently (Mod) implies Eto's height-free modularity condition.
 
 [For one prescribed spectral point](v88/precision.md), the full absolute-sum or Frobenius congruence estimate at a placement is equivalent to a comparison at **one** precision, the first integer rate above the log-base-two size of the target. Testing a single zero-one image at every power suffices, with a supply fixed before the power varies. No general upgrade from that one precision to all precisions is established. [Primitive diagonal matrices](v88/precisionlimit.md) prove that lowering the threshold by any fixed fraction would lose even matrix rank.
+
+## Y · A test by ordinary distance, or one large prime at a time
+
+[The distance criterion](v88/window.md) keeps the number field and price fixed. Start with a nonzero integral tensor, perturb it by less than a fixed amount in **all** infinite embeddings and bound the log size by $s$. If the product inequality holds, the log value can fall by at most $O(\log s)$. A failure produces drops of order $s$ for every sufficiently large $s$, even with a cap on denominators. The proof uses a single scalar to balance the errors, with no passage to a new field.
+
+[One arbitrary large residue ring at each size suffices](v88/idealtest.md). The moduli can be distinct primes to the first power. For powers of one specified ideal there is also a single-rate comparison by zero-one maps. A split Gaussian prime shows the necessity of the correct degree factor.
+
+[On the regular binary square perimeter](v88/realperimeter.md), a total absolute perturbation at most $1/4$ suffices, with a linear bit bound on a common denominator. Equivalently use any integer modulus at least $2^N$ at size $N$. The perimeter conclusion uses the earlier external extraction theorem. These are hand reductions. The unresolved issue is why a general homogeneous geometry should be stable on this growing family.

@@ -1403,6 +1403,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "V88 hand example in research/v88/precisionlimit.md. Primitive diagonal matrices and partial permutations work at every power. Includes an explicit 49 versus 48 rank example at one bit per copy."
+    },
+    {
+      "id": "DISTANCE-088",
+      "title": "A uniform ordinary-distance criterion for the residual product inequality",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/window.md. Fixed placement and number field. All infinite embeddings, absolute sum or Frobenius throughout. A common exponentially bounded denominator suffices in the failure direction."
+    },
+    {
+      "id": "IDEAL-088",
+      "title": "One ideal per size detects the product condition, even first powers of changing primes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/idealtest.md. Uniform in ideals of large norm, same price. Includes a one-rate zero-one variant at a fixed ideal with the exact field weight. No intrinsic proof that all geometries pass."
+    },
+    {
+      "id": "ORDINARY-PERIMETER-088",
+      "title": "Ordinary perturbations on one binary perimeter test the prescribed rational geometry",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand reduction in research/v88/realperimeter.md with the external binary extraction input of perimeter.md. Absolute error at most a quarter and linear bit caps. All large moduli work with a uniform bound."
     }
   ]
 }
