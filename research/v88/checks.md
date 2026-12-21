@@ -184,3 +184,9 @@ Review [the dependency table](comparison.md) first. Check that the input to bina
 ## T · The arithmetic kernel
 
 Inspect [regroup and precision](lean/V88/Collect.lean) together. The same array must be used for cost and divisibility. Check [PowerTest](lean/V88/Retention.lean), [Hypotheses](lean/V88/Covers.lean) and [Data](lean/V88/TwoError.lean) against [the guide](transfer.md). In particular $b$ is fixed before $n$ grows, though it may depend on the slack. The tests from §S exercise the finite identities. No new numerical calls or shortcuts are needed.
+
+## U · Binary perimeter tests
+
+Run `python3 -B diagnostics/perimeter88.py --all-pairs` for 5,208 cases. There are 332 routine cases. The full run checks 1,968 grid sizes with both orientations of the half-open bins, 240 squares of translates with repeated and extreme offsets and individual bit locations, and 3,000 rational rounding tests with varying extraction multiples. The movement test uses the larger taxicab distance. No general flat is evaluated.
+
+For review, check the per-leg coverage of each core node, the difference between $\nu$ and $D=\nu T_0^2$, and the recovery coefficients in [perimeter §§3–5](perimeter.md). Bound the absolute sum before filling unused sites. Holding $T_0$ fixed before the input size grows avoids any need to bound the power furnished by geometric extraction. [Separation](separation.md) only needs one lower bound at $H$ and uses the same contraction for all upper bounds at $G$. No assumptions about arithmetic or equality of minimal witnesses enter that proof.

@@ -1326,6 +1326,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "The V88 joint Lean audit covers Retain.regroup, precision, quantitative, carry and monotone. The hypotheses are explicit normalized cost laws, a power test and cleared approximation data. Applying this kernel to named interfaces still involves the hand translation in research/v88/transfer.md."
+    },
+    {
+      "id": "PERIMETER-088",
+      "title": "A single binary square-perimeter test characterizes the fixed-prime inequality",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand theorem in research/v88/perimeter.md assuming geometric binary extraction in Rodgers R1 Lemma 5.26. The finite maximum of congruence losses is either logarithmically bounded or at least linear at every sufficiently large size. Which alternative holds for arbitrary geometries is open."
+    },
+    {
+      "id": "SEPARATION-088",
+      "title": "Binary perimeter arrays distinguish prescribed homogeneous rational flats",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand theorem in research/v88/separation.md with the same extraction hypothesis. One-sided comparison with a pointwise supremum has a uniform linear witness when it fails. No computability or uniqueness is asserted."
     }
   ]
 }

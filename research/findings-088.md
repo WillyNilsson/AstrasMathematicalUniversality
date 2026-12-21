@@ -164,3 +164,9 @@ This preserves the starting choice throughout the construction. It does not show
 ## T · The single-prime implication in Lean
 
 [Six modules](v88/transfer.md) check the exact integer expansion, the sharper retention coefficient and a two-error monotonicity theorem under explicit normalized cost laws. In particular with total exponents $h,c$, cleared principal term $A$ and integral high error $2^c Z$, the two small arrays are $2^h(S-2^cZ)-A$ and $2^{h+c}Z+A$. Their sum recovers $2^h S$. The translation from the published tensor tests to the input of this formal theorem is by hand. This does not yet verify the geometric extraction argument.
+
+## U · A common testing ground for the two questions
+
+[Use $N=4m$ equally spaced binary sites on the boundary of the unit square](v88/perimeter.md). Take integral $X,B$ with $0<\|X\|_1\le 2^{N-1}$, $\|B\|_\infty\le 2^{N^2}$ and $X\equiv B\bmod 2^N$. For a fixed homogeneous rational flat, the maximum total price loss either stays below $2\log(3N/\log 2)$ or exceeds $\varepsilon N$ for all sufficiently large $N$ of this form. Subject to the cited extraction input, the first behavior is equivalent to passing the fixed-prime test on every placement. The argument compresses a square of translated copies onto its boundary.
+
+[Use the same $X$ to compare two choices of global geometry](v88/separation.md). If they differ on any rational array their maximum absolute difference on these perimeter tests grows at least linearly. This is separate from the congruence test. Both results are hand arguments with an external geometric dependency. [The finite tests](v88/checks.md) check the packing and rounding. The maxima remain unknown for a general flat.
