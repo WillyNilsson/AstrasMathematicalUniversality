@@ -109,3 +109,12 @@ These are hand proofs with [finite checks](v88/checks.md). The principal gap is 
 [Every column must have a full set of twins](v88/twins.md). In a regular graph, exact recovery in K works for some choice of updates precisely when the allowed pairs split into complete square blocks. One square in a graph that also contains the six-pair component is insufficient.
 
 [Lean checks the obstruction](v88/lean/V88/Tail.lean) for the six pairs in every positive power over every field, including sums over arbitrary hidden labels. It also checks the [positive example](v88/lean/V88/Squares.lean) in block coordinates. Reindexing the physical graph, iterating the permutations and the claims about limits in K are hand arguments. The proof isolates the exact obstacle for a smaller initial space. We may no longer be able to select a single input by choosing a test at the endpoint.
+
+## M · Can three links reach the lower price directly?
+
+[The cost of connecting the three original sites in pairs](v88/links.md) would equal the lower price if all three dimension constraints could be met at once. Allow an extra common label as well. We get a sharp tradeoff between cost and how many symbols each observer can output, **when testing only assignments of pairs to slots**.
+
+* At one symbol per input the best assignment cost is between $2.177862$ and $2.177864$.
+* To reach the lower cost $2.078466\ldots$, the product of the two list sizes must grow with base at least $1.109059$. The assignment test allows base $1.109060$. The lower bound survives arbitrary changes of the two output bases.
+
+[An explicit counterexample](v88/spare.md) separates that test from actual linear maps. For two copies we can assign all 36 edges to distinct slots with three channels. Even fully dense linear maps need at least four there. A rank calculation controls extra slots too. For some balanced parameters it forces at least $(1-o(1))4^n/4$ extra slots. That is still a vanishing fraction of $6^n$. Neither calculation moves the general price interval. The results are hand proofs with [finite checks](v88/checks.md).

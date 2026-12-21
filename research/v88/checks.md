@@ -130,3 +130,13 @@ The remaining extended checks comprise 2,000 weighted rectangles, 384 path ensem
 [The Lean replay](lean/README.md) includes eight modules on this calculation. First check [Tail.Output](lean/V88/Tail.lean) against the shared sites of [chain §1](chain.md). Check that the input and target label orders differ in [Squares](lean/V88/Squares.lean), which constructs an actual permissible map. [Exact.twins](lean/V88/Interface.lean) only needs injectivity of the updates. It imposes a condition on every column. For the six pairs, [six_tail](lean/V88/Tail.lean) uses dimension $6^n$ at the initial endpoint and unrestricted dimension at the final one.
 
 The graph classification in [twins.md](twins.md) is in part a hand argument. The dimension test and both explicit families are checked in Lean. No density, quantitative error or limiting statement follows from these eight files alone.
+
+## M · The three links
+
+```sh
+python3 -B diagnostics/links88.py --all-pairs
+```
+
+[links88.py](../../diagnostics/links88.py) reports 9,981 quick and 16,289 extended checks. The extended total includes 9,326 subtriangles in the two certificates, nine exact numerical comparisons, 38 tests of the two-copy example, 3,136 binary matrices on the six-pair supports and 3,780 projection counts over the binary field. Seeds 88036 and 88037 fix the random choices. Powers of rational numbers are rounded by integer tests. A floating-point guess only initializes the integer search. The price comparisons use the first 64 terms of the atanh series and a rational upper bound on the positive tail.
+
+**Review first.** In [links §2](links.md) the distinction between coverage and assignment matters for arbitrary changes of basis. Check the collision argument in §4 and the two exponents in §5. In [spare §3](spare.md) the set of discarded coordinates depends on a generic matrix. Only finitely many candidate subspaces are needed in (2). The projection checks test the rank count on coordinate projections. They do not model general specialization over a finite field. All claims in M are outside the Lean audit.

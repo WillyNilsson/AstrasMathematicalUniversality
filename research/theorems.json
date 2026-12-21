@@ -1186,6 +1186,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88.Join.Exact.twins proves the class-size inequality over any field and V88.Join.six_tail rules out recovery for the six pairs with arbitrary hidden sums. V88.Join.Squares.works supplies the converse in block coordinates. Reindexing a regular graph and grouping the physical sites are hand steps in research/v88/twins.md. No closure or rate conclusion here."
+    },
+    {
+      "id": "LINKS-088",
+      "title": "A sharp information tradeoff for assigning six pairs to three links",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof of the assignment relaxation in research/v88/links.md, including the rank conditions at all sites. With symbol outputs its cost lies between 2.177862 and 2.177864. The optimal cut bill requires observer list product at least 1.109059 to the power n up to subexponential factors even after output basis changes. The matching construction only attains the relaxation."
+    },
+    {
+      "id": "SPARE-088",
+      "title": "A center dimension excess forced by dense linear maps",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof over arbitrary fields in research/v88/spare.md uses ranks on subcubes and generic subspaces of the source. Full center size forces at least 2^n shared and pairwise channel combinations. A two-copy assignment with 36 slots and three channels witnesses a strict difference from the support condition. A subexponential-factor overhead remains possible."
     }
   ]
 }
