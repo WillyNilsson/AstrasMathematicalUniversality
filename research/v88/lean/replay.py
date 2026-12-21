@@ -12,9 +12,22 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1] / "v87" / "lean"))
-from check import ABC, LOCAL, OPENAI, get_sources, run, HERE as PREVIOUS
+from books import BOOKS, get_books
+from check import ABC, LOCAL, MATH, OPENAI, get_sources, run, HERE as PREVIOUS
 
-MODULES = ("One", "Relay", "Six")
+MODULES = (
+    "One",
+    "Relay",
+    "Six",
+    "Local",
+    "Matrix",
+    "Network",
+    "Crossing",
+    "Rates",
+    "Rigidity",
+    "Metric",
+    "Fixed",
+)
 
 
 @contextmanager
@@ -97,6 +110,7 @@ def main():
         raise RuntimeError("V88 module list is out of sync")
     with workdir(args.output) as folder:
         get_sources(folder, args.openai)
+        get_books(folder, args.openai, MATH)
         (folder / "V87").mkdir()
         for mod in LOCAL:
             shutil.copyfile(PREVIOUS / f"V87/{mod}.lean", folder / f"V87/{mod}.lean")
@@ -105,7 +119,7 @@ def main():
         # leanchecker treats a target as a namespace prefix. Replay each
         # parent (notably Tensor.Layout) before any children are compiled,
         # so the invocation always sees exactly one target.
-        for _, name in OPENAI:
+        for _, name in OPENAI + BOOKS:
             run(folder, env, lean, "-o", Path(name).with_suffix(".olean"), name)
             run(folder, env, checker, "-v", name[:-5].replace("/", "."))
         for mod in LOCAL:

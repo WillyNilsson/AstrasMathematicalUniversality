@@ -1,6 +1,14 @@
 import V88.One
 import V88.Relay
 import V88.Six
+import V88.Local
+import V88.Matrix
+import V88.Network
+import V88.Crossing
+import V88.Rates
+import V88.Rigidity
+import V88.Metric
+import V88.Fixed
 import Lean
 
 open Lean Elab Command in
@@ -43,3 +51,27 @@ run_cmd do
 #print axioms V88.Relay.six_relay
 #check V88.Relay.right_angle
 #print axioms V88.Relay.right_angle
+#check V88.Local.multiply
+#print axioms V88.Local.multiply
+#check V88.Local.matrix
+#print axioms V88.Local.matrix
+#check V88.Network.contract
+#print axioms V88.Network.contract
+#check V88.Crossing.finite
+#print axioms V88.Crossing.finite
+#check V88.Crossing.limiting
+#print axioms V88.Crossing.limiting
+#check V88.Rigid.crossing
+#print axioms V88.Rigid.crossing
+#check V88.Rigid.parallelogram
+#print axioms V88.Rigid.parallelogram
+#check V88.Rigid.norm_sq
+#print axioms V88.Rigid.norm_sq
+#check V88.Rigid.wire
+#print axioms V88.Rigid.wire
+#check V88.Fixed.distance
+#print axioms V88.Fixed.distance
+#check V88.Fixed.agreement
+#print axioms V88.Fixed.agreement
+#check V88.Fixed.common_bound
+#print axioms V88.Fixed.common_bound

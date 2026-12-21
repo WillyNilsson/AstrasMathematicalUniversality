@@ -920,6 +920,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand proof by replacing a polygon with a single segment. Restricted optimum only. See research/v88/relay.md."
+    },
+    {
+      "id": "LOCALMAP-088",
+      "title": "Local integral matrices in AAC functional evaluations",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Local.multiply and matrix in the joint build. The weight multiplier depends only on the part at one slot. New indices can be appended and the old one forgotten. Cross-check by binary expansions in research/v88/rigidity.md."
+    },
+    {
+      "id": "CROSSING-088",
+      "title": "OpenAI shifted crossing forces the parallelogram law on each AAC plane",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Network.contract, Crossing.finite, Crossing.limiting and Rigid.parallelogram in the joint comparison. This invokes the two external spectral books proofs. See research/v88/rigidity.md."
+    },
+    {
+      "id": "FIXED-088",
+      "title": "The normalized wire metric and fixed linear placement for all calibrated comparisons",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Rigid.norm_sq, Rigid.wire and Fixed.agreement in the joint build. IsCurved fixes the coordinates. The two-report price equality uses the translated experiment and IsHomogeneous. See research/v88/rigidity.md."
+    },
+    {
+      "id": "GEOMETRIC-088",
+      "title": "AAC homogeneous functional over a ring of integers induces an ERH geometric price",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof for the placed tensor rules, including scalars, direct sums and identification of width. See research/v88/rigidity.md. Equality with any preselected global price is open."
     }
   ]
 }

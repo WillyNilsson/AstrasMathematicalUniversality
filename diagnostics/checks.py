@@ -44,6 +44,7 @@ from diagnostics.visibility87 import check_visibility
 from diagnostics.seam87 import check_seam
 from diagnostics.curvature87 import check_curvature
 from diagnostics.check88 import check88
+from diagnostics.crossing88 import check_crossing88
 
 
 def run():
@@ -64,4 +65,4 @@ def run():
     }, check_hamming(), check56(), check57(), check58(), check59(), check60(), check61(), check62(), check63(), check64(), check65(), check66(), check67(), check68(), check69(), check70(), check71(), check72(), check73(), check74(), check75(), check76(), check77(), check78(), check79(), check80(), check81(), check82(), check83(), check84(), check85(), check86(),
         check87(), check_derivative87(), check_geometry(), check_sampling(), check_planar(),
         check_transfer(), check_regions(), check_visibility(), check_seam(), check_curvature(),
-        check88()]
+        check88(), check_crossing88()]

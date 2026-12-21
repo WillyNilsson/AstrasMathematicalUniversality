@@ -15,3 +15,12 @@ For unit distances from the center and a right angle, V87 had a lower bound of $
 Take a temporary copy of the complete card a distance of about $0.13207$ toward the middle of the two observers. The two colors can now travel part of the way together. Erase the temporary copy. This costs at most **2.191441929**, with a [Lean certificate](v88/lean/V88/Six.lean) for the original OpenAI price at the trivial absolute value. [The optimization](v88/relay.md) shows that the best value from this construction, even with arbitrarily many complete helpers, is $2.191441927389\ldots$.
 
 The lower bound and the optimized upper bound play different roles. Neither proves equality for the original price. The next test is to send a partial linear description in place of a complete card.
+
+## C · A common geometry forced by the tensor rules
+
+[AAC and OpenAI meet in a single proof](v88/rigidity.md). Think of two wires crossing. A construction in OpenAI's paper lets us express the two wires as a sum of two different routings, using integers. We checked that AAC's rules allow every local operation required by this construction. The cost cannot get cheaper in both routings by more than the charge for adding the terms. In the large-copy limit, that constraint forces the **parallelogram law** on the given AAC plane.
+
+For the normalization used in AAC's arithmetic construction the squared length of $(x,y)$ is therefore exactly $2x^2+y^2$. The one map $(s,r)\mapsto(s/\sqrt2,r)$ works everywhere. This explains why the previous successful calibration on three distances can be strengthened, despite the freedom seen for general norms in A.
+
+* [The joint audit](v88/lean/Audit88.lean) covers the passage from the actual ring-valued AAC definitions through the shifted crossing to this exact metric and its use on the two experiments.
+* [The hand argument in §§4–5](v88/rigidity.md) gives a geometric tensor functional in the sense of the OpenAI ERH manuscript on **all** placed tensors over the number field. This is a construction of one compatible price. Two prices satisfying the same axioms could still differ, including on the original six cards.

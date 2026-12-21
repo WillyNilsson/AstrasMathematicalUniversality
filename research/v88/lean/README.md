@@ -15,3 +15,18 @@ Optionally supply `--openai ../math` with the V87 pinned OpenAI files available 
 | [Six](V88/Six.lean) | The original six pairs, the rational witness and a strict bound for arbitrary orthonormal positions. |
 
 [Audit88.lean](Audit88.lean) rejects new axioms or theorem dependencies beyond `propext`, `Classical.choice` and `Quot.sound` in the V88 modules. The main repository audit never implies verification of the hand arguments or this separate joint build. Read the Lean statement for each precise scope.
+
+## From the actual crossing identity to a common coordinate system
+
+[books.py](books.py) adds seven files at the same OpenAI pin to the previous manifest. The original source SHA-256 digests are checked before adaptation. Three files require proof-only edits on Mathlib 4.36. The runner also checks their resulting bytes. The edits qualify `Matrix.mul_apply`, add `Finsupp.single_apply` to a simplification, and specify the product type and membership proof in a convex-hull argument. No theorem statements are edited.
+
+| Module | What to check |
+|---|---|
+| [Local](V88/Local.lean) | The box condition for a product of local multipliers is tested on each type, with the original seminorm and valuation. |
+| [Matrix](V88/Matrix.lean) | Append a vector of ones, apply the multiplier and forget the old local index. This is a separate generalization of the operation used in Network. |
+| [Network](V88/Network.lean) | The explicit five-wire network charges two local contractions, sums the internal index, and reads all four outer indices. |
+| [Crossing](V88/Crossing.lean) | Evaluate an integral factorization in the ring. Include the two-term sum charge. |
+| [Rates](V88/Rates.lean) | Use the actual OpenAI factor construction and logarithmic rates to remove the finite overhead. |
+| [Rigidity](V88/Rigidity.lean) | Supply the eight positions, construct the normed structure, and invoke shifted crossing rigidity. |
+| [Metric](V88/Metric.lean) | The vertical limit together with the parallelogram law identifies every squared length. |
+| [Fixed](V88/Fixed.lean) | The same linear map works for all balanced translated experiments. The original experiment gets a common bound. |
