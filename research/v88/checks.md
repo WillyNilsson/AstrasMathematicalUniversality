@@ -156,3 +156,13 @@ The remaining extended tests are 1,816 checks of matrix strips and examples atta
 ## O · Grouped rank theorem
 
 The [replay](lean/README.md) includes nine modules from Excess through RankSum. Compare [the single-space proof](ranks.md) with the two-space argument in [slabs §1](slabs.md). The last statement uses Mathlib submatrices with rows and columns indexed by subtypes of the original labels. The hypotheses permit repeated words and zero rows. The diagnostics in N retain the separate finite tests. No audit entry covers the algebraic geometry applications.
+
+## P · Directional entropy and separate motions
+
+```sh
+python3 -B diagnostics/motion88.py --all-pairs
+```
+
+[motion88.py](../../diagnostics/motion88.py) reports 1,786 quick and 26,356 extended checks. The bounds on the constants and (8) of [sixloss](sixloss.md) use fractions and integer square roots. The 159 intervals have certified margin at least $0.000939$ after rounding. In the extended run there are 8,188 cases of the two arcs, 18,001 tests of the mixed area estimate against a segment and randomly generated convex hulls including 2,847 triangles, and six entropy and incidence checks. The floating tests use seed 88040 where randomized, absolute tolerance $10^{-12}$ for the arc formulas, $10^{-11}$ for the profile inequality and $10^{-10}$ for the limiting entropy ratio at $\epsilon=10^{-100}$. The profile inputs are integrated fractions of two arcs. No tensor functional is evaluated.
+
+**Review first.** Check the placement of the chord in [exponent §2](exponent.md) when one radius vanishes. In [movable §1](movable.md) the starting copy at each site must be an actual point of the spread. Verify the order of the liminf and finite-prime selection in §3. In [sixloss §§2–4](sixloss.md) the hull shortcut uses oriented costs. Taking an arbitrary point order could invalidate that estimate for a nonsymmetric shape. Distinguish the linear estimate in $\Delta$ from the stronger exact-contact statement in §5. No declaration in the joint Lean audit covers these hand arguments.

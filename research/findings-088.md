@@ -132,3 +132,13 @@ The main mathematical step in the center test is useful beyond the price problem
 [Slab.rank_sum](v88/lean/V88/RankSum.lean) checks the finite matrix inequality in N over arbitrary fields. Color the rows and columns by words of length $n$ on $l\ge2$ letters, allowing repetitions. Require a zero whenever the words agree anywhere. Group rows by their words and sum the group ranks, then do the same for columns. The total is at most $((l-1)^n+1)$ times the whole rank, with equality possible.
 
 [The formal proof](v88/ranks.md) uses kernels of ordinary column evaluations in a single space. That also handles pairs of groups whose interaction loses rank. The algebraic dimension and limit arguments of N are separate hand proofs.
+
+## P · A sharper arithmetic comparison from the same six pairs
+
+[The spread shape has an exact geometric interpretation](v88/inradius.md). Put the entropy of what each site knows on the angles from which that site is visible. This determines a curve. Its largest inscribed disk gives the sharp guaranteed credit in the multilinear estimate. A segment or a triangle realizes the worst case among all shapes. On [two equally distant reports](v88/exponent.md) the sharp right-angle power is $2.34314575\ldots$ for the original method, or twice that with squared entries. Testing just opposite vertices of a hexagon misses a counterexample.
+
+[Move the observers separately](v88/movable.md) and there is a second source of credit. For the six equally likely cards, let $\Delta$ be the amount by which their original right-angle price exceeds $2.0784665967\ldots$, using the exact lower endpoint in [the proof](v88/sixloss.md). Under the squared comparison we can choose simultaneous laws with
+$$
+ \text{total finite-place loss}<\lambda(0.282209-0.17186\,\Delta).
+$$
+The earlier bound for an arbitrary fixed orientation was $0.2958191\,\lambda$. If the lower endpoint is attained exactly the new argument gives less than $0.249081\,\lambda$. For the original mass the corresponding bounds are twice as large. These are hand arguments with [numerical certificates and tests](v88/checks.md). The loss could still be zero. The price interval itself is unchanged by these estimates.

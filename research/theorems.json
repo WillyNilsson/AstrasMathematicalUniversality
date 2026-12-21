@@ -1242,6 +1242,34 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88.Slab.rank_sum uses Mathlib matrix ranks over arbitrary fields with any finite nontrivial alphabet, any word length, repeated or absent groups. See research/v88/ranks.md. The separate Lean comparison audit does not formalize the rank variety or its applications."
+    },
+    {
+      "id": "INRADIUS-088",
+      "title": "Worst directional entropy credit is an inradius",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof for the multilinear estimate in research/v88/inradius.md. The optimization over spreads is extremized by a segment or triangle. No realizability assertion."
+    },
+    {
+      "id": "EXPONENT-088",
+      "title": "Power law for a record with two equidistant observers",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/exponent.md. The exponent is sharp as a bound on the multilinear norm for the stated supports, with a choice of one translation before seeing the coefficients."
+    },
+    {
+      "id": "MOTION-088",
+      "title": "Separate site motions in simultaneous arithmetic bounds",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/movable.md. Uses one subgradient, transitive arrays and the designated spread comparisons. Formalization open."
+    },
+    {
+      "id": "SIXLOSS-088",
+      "title": "A tradeoff for the original six pairs between price and arithmetic loss",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/sixloss.md given the respective assumptions of the original or modified comparison. Includes rational numerical checks. Does not determine the price."
     }
   ]
 }
