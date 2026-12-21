@@ -1018,6 +1018,55 @@
       "kind": "research",
       "status": "partial",
       "notes": "Lean V88.Slope.swap_least treats reversed count b ≤ max(a,p). An explicit counterexample violates the formula outside this range. The fixed-dimension large-M statement is by hand."
+    },
+    {
+      "id": "WEIGHTED-088",
+      "title": "Weighted row tests are exactly expansions with the indicated coefficient bounds",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean V88.Weighted.iff_expansion and strict_iff. The weighted field statement allows arbitrary nonnegative real weights. See research/v88/finite.md §2."
+    },
+    {
+      "id": "CONSTANTS-088",
+      "title": "The AAC local criterion on the constant ring",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean V88.Change.relation and extend, V88.Constants.lift_iff and restrict. Faithful finite-place absolute value with zero seminorm. Both use the actual AAC definitions."
+    },
+    {
+      "id": "GROUND-088",
+      "title": "Preservation and reflection of global comparisons along number field inclusions",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Trace.asymptotic and extend in Lean. Fixed finite trace multipliers control masses without loss in the limiting rate. See research/v88/ground.md."
+    },
+    {
+      "id": "TOWER-088",
+      "title": "Minimal extensions that preserve every old tensor value",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean V88.Tower.extend retains the same norm, with homogeneity and the AAC Liouville bound. No claim that an arbitrary restriction remains minimal."
+    },
+    {
+      "id": "FINITE-088",
+      "title": "Equality of the sets of allowed prices at a finite place",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand conversion to and from ERH §4.2 with the same global calibration. Assumes the tensor and geometric arguments in research/v88/rigidity.md. See research/v88/finite.md."
+    },
+    {
+      "id": "GREATEST-088",
+      "title": "Simultaneous greatest lift through real powers",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof adapted from Simultaneous adelic comparison, Proposition 2.5. Uses one extra residue variable and a unit substitution argument. No uniqueness on general tensors. See research/v88/characters.md."
+    },
+    {
+      "id": "VISIBLE-088",
+      "title": "Coefficient changes readable locally, including the original six cards",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Value.visible_le, reports and six in Lean. Two lifts must agree on constant classes. The admissibility inequalities alone do not imply this hypothesis. See research/v88/visible.md."
     }
   ]
 }

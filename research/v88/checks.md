@@ -66,3 +66,14 @@ python3 -B diagnostics/slopes88.py --all-pairs
 The 11,491 quick and 140,285 extended checks are exact. In the extended run there are 829 box-feasibility and negative-control cases, 139,302 checks of factored forms and 154 of the all-reversed example. The coefficient search visits only the boxes selected by the explicit size cutoff. The construction tests reach seven blocks at $M=1,3,10^{12}+39$. The all-reversed control reaches twelve blocks. No search is used as a proof of optimality.
 
 **Review first.** Distinguish fewer than $p$ free blocks from at most $p$. In [the two minima](slopes.md) the second formula has a range restriction. Check the lowest-coefficient argument in §5 independently of the formally proved range. In applications to E, the size of the cheap vectors must be bounded before the required test exponent is chosen.
+
+## G · Weighted tests, field changes and readable coefficients
+
+```sh
+python3 -B diagnostics/gauss88.py
+python3 -B diagnostics/gauss88.py --all-pairs
+```
+
+[gauss88.py](../../diagnostics/gauss88.py) has 3,903 quick checks and 122,209 extended checks. In the extended run there are 8,000 checks of weighted elimination using exact rational arithmetic and seed 8811. The procedure must return either valid coefficients or a strict separating row, also for singular inputs and bounds equal to zero. The 2,228 interpolation checks include the collapse of distinct monomials on the units of small residue fields and recovery using a transcendental residue. The 111,981 remaining cases include six-card counts through length six, paired weights, the sign counterexample and the trace multiplier. No numerical tolerances are used.
+
+**Review first.** Distinguish the zero seminorm in [finite](finite.md) from the house in [ground](ground.md). For [the greatest lift](characters.md) check the order of quantifiers. The same extension has to approximate two suprema, so optimization separately for each tensor would not suffice. For [the original reports](visible.md) the two prices must agree on constant classes before adding any readable weights. [The Lean statement](lean/V88/Labels.lean) imposes this explicitly. A high-priority remaining question is whether a common set of prices determines the same simultaneous arithmetic bounds or even a preferred law.

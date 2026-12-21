@@ -21,6 +21,19 @@ import V88.Pairs
 import V88.Minimum
 import V88.Degree
 import V88.Swap
+import V88.Weighted
+import V88.LogHull
+import V88.IntegralHull
+import V88.Change
+import V88.Extend
+import V88.Constants
+import V88.Trace
+import V88.House
+import V88.Ground
+import V88.Tower
+import V88.Scalar
+import V88.Visible
+import V88.Labels
 import Lean
 
 open Lean Elab Command in
@@ -145,3 +158,57 @@ run_cmd do
 #print axioms V88.Slope.swap_lower
 #check V88.Slope.swap_least
 #print axioms V88.Slope.swap_least
+#check V88.Weighted.iff_expansion
+#print axioms V88.Weighted.iff_expansion
+#check V88.Weighted.strict_iff
+#print axioms V88.Weighted.strict_iff
+#check V88.Weighted.faithful
+#print axioms V88.Weighted.faithful
+#check V88.Weighted.strict_change
+#print axioms V88.Weighted.strict_change
+#check V88.Change.hull
+#print axioms V88.Change.hull
+#check V88.Change.asymptotic
+#print axioms V88.Change.asymptotic
+#check V88.Change.relation
+#print axioms V88.Change.relation
+#check V88.Change.extend
+#print axioms V88.Change.extend
+#check V88.Constants.transfer
+#print axioms V88.Constants.transfer
+#check V88.Constants.lift_iff
+#print axioms V88.Constants.lift_iff
+#check V88.Constants.restrict
+#print axioms V88.Constants.restrict
+#check V88.Trace.house_bound
+#print axioms V88.Trace.house_bound
+#check V88.Trace.separates
+#print axioms V88.Trace.separates
+#check V88.Trace.descend_row
+#print axioms V88.Trace.descend_row
+#check V88.Trace.preserve
+#print axioms V88.Trace.preserve
+#check V88.Trace.reflect
+#print axioms V88.Trace.reflect
+#check V88.Trace.asymptotic
+#print axioms V88.Trace.asymptotic
+#check V88.Trace.extend
+#print axioms V88.Trace.extend
+#check V88.Tower.below
+#print axioms V88.Tower.below
+#check V88.Tower.minimal
+#print axioms V88.Tower.minimal
+#check V88.Tower.extend
+#print axioms V88.Tower.extend
+#check V88.Value.reverse_scalar
+#print axioms V88.Value.reverse_scalar
+#check V88.Value.scalar_eq
+#print axioms V88.Value.scalar_eq
+#check V88.Value.visible_le
+#print axioms V88.Value.visible_le
+#check V88.Value.read_eq
+#print axioms V88.Value.read_eq
+#check V88.Value.reports
+#print axioms V88.Value.reports
+#check V88.Value.six
+#print axioms V88.Value.six

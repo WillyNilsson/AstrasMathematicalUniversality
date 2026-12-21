@@ -50,3 +50,11 @@ This goes beyond comparing numerical predictions on a handful of tensors. Agreem
 Swap the two coordinates of the cheap vector in just half the blocks, leaving the target fixed. Every individual block has the same minimum test size as before. The joint test now needs only **ones, minus ones and zeros**.
 
 Lean proves the two exact formulas for the indicated ranges. [An independent search](../diagnostics/slopes88.py) also catches a false extension of one of them. The example explains why E has to control the way blocks are combined. It concerns a finite family of generators and does not change the asymptotic comparison in E.
+
+## G · Which choices survive a change of coefficients?
+
+[At a prime](v88/finite.md), the AAC local witnesses and the finite-place prices allowed by the OpenAI comparison give the same set of prices on ordinary arrays, under the same global calibration. This correspondence is a hand proof. Lean checks the central step that converts the tests to exact linear combinations with bounded coefficients. It also checks the extension and restriction criterion on the AAC side. [A hand argument](v88/characters.md) selects one greatest lift to formal real powers by varying unit coefficients. It does not show uniqueness on every tensor.
+
+[For the original six cards](v88/visible.md), all lifts of a **fixed** price agree, even with arbitrary coefficients of prescribed sizes. The origin knows the whole card. It can select repeated trials by how often each card appeared. The result extends to products of factors readable at different sites. Lean checks both the general argument and its application to the actual six-card layout. Changing one sign in an array without a full label can change the price.
+
+[Globally](v88/ground.md), Lean checks that enlarging the number field preserves and reflects AAC comparisons. It also proves that a prescribed minimal witness extends to a minimal witness with the same norm and every old value unchanged. These results rule out two possible sources of disagreement. They do not prove a unique starting price on constants or identify the probability laws selected by the two constructions.

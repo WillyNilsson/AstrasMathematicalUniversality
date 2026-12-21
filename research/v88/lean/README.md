@@ -54,3 +54,15 @@ The [integer examples](../slopes.md) have a separate finite proof.
 * [Slope](V88/Slope.lean) and [Pairs](V88/Pairs.lean) give divisibility and construct witnesses on disjoint groups of slots.
 * [Minimum](V88/Minimum.lean) transports the witnesses to arbitrary orderings and proves the least height for consecutive slopes.
 * [Degree](V88/Degree.lean) detects the lowest nonzero coefficient from its complement. [Swap](V88/Swap.lean) gives the other exact minimum when the number of reversed slots is at most the larger of the ordinary slot count and $p$.
+
+## G · Coefficient and field changes
+
+The next modules use the actual AAC relations and functionals. See [the finite-place proof](../finite.md), [the number-field argument](../ground.md) and [the tests on the six pairs](../visible.md). The full comparison with ERH local prices, the greatest lift on arbitrary arrays, and the adelic laws remain hand work.
+
+| Modules | What to check |
+|---|---|
+| [Weighted](V88/Weighted.lean), [LogHull](V88/LogHull.lean), [IntegralHull](V88/IntegralHull.lean) | Weighted elimination. Clear to the fraction field, test every linear functional and clear back. |
+| [Change](V88/Change.lean), [Extend](V88/Extend.lean), [Constants](V88/Constants.lean) | Preserve and reflect comparisons for zero seminorms. Restrict, extend and characterize the constants of an actual local witness. |
+| [Trace](V88/Trace.lean), [House](V88/House.lean), [Ground](V88/Ground.lean) | Preserve and reflect global tests along any number field extension and extend each functional. |
+| [Tower](V88/Tower.lean) | Retain minimality, the norm and every old value simultaneously. |
+| [Scalar](V88/Scalar.lean), [Visible](V88/Visible.lean), [Labels](V88/Labels.lean) | Exact scalar rule. Under local readability, propagate comparisons on the constants through arbitrary factors on either side. Apply to the original six cards. |

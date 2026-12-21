@@ -39,6 +39,19 @@ MODULES = (
     "Minimum",
     "Degree",
     "Swap",
+    "Weighted",
+    "LogHull",
+    "IntegralHull",
+    "Change",
+    "Extend",
+    "Constants",
+    "Trace",
+    "House",
+    "Ground",
+    "Tower",
+    "Scalar",
+    "Visible",
+    "Labels",
 )
 
 
