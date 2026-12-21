@@ -46,3 +46,6 @@ public import Astra.PartitionFloor
 public import Astra.AllRepairs
 public import Astra.ManyRate
 public import Astra.OneRate
+public import Astra.PrimeWindow
+public import Astra.WindowPrice
+public import Astra.WindowRate

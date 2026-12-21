@@ -1296,6 +1296,42 @@
       "notes": "All-length excess O(n^(−1/8)).",
       "module": "Astra.OneRate",
       "declaration": "Astra.Hamming.ballOnePowerRate"
+    },
+    {
+      "id": "HAM-SUPP-WINDOW",
+      "title": "Prime gaps imply two partition power laws",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Conditional on PrimeWindow a b, with a = b+d and d positive. Exponents d/(2a+d) and d/(2a+3d). The prime theorem is a premise.",
+      "module": "Astra.WindowRate",
+      "declaration": "Astra.Hamming.PrimeWindow.power"
+    },
+    {
+      "id": "HAM-SUPP-WIN525",
+      "title": "Specialization to windows of exponent 0.525",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Explicit hypothesis PrimeWindow 40 21. The analytic input is external.",
+      "module": "Astra.WindowRate",
+      "declaration": "Astra.Hamming.PrimeWindow.for525"
+    },
+    {
+      "id": "HAM-SUPP-WIN520",
+      "title": "Specialization to windows of exponent 0.52",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Explicit hypothesis PrimeWindow 25 13. The analytic input is external.",
+      "module": "Astra.WindowRate",
+      "declaration": "Astra.Hamming.PrimeWindow.for520"
+    },
+    {
+      "id": "HAM-SUPP-WIN-COVERS",
+      "title": "Convert a power-law partition estimate into both density estimates",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The least color class suffices for both covering problems.",
+      "module": "Astra.WindowRate",
+      "declaration": "Astra.Hamming.PartitionEstimate.covers"
     }
   ]
 }
