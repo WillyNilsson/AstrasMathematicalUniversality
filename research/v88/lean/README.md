@@ -112,3 +112,13 @@ The statement and proof guide are in [price.md](../price.md). This part uses no 
 | [Kernel](V88/Kernel.lean) | Require a bound only on the combined kernel. Construct `FlexPrice` using the imported definition. |
 | [Orders](V88/Orders.lean), [Tag](V88/Tag.lean), [Untag](V88/Untag.lean) | Repeated products at a fixed count vector, the soft law for tagged sums at every width, the equivalence to disjoint blocks. |
 | [FieldPrice](V88/FieldPrice.lean), [RingPrice](V88/RingPrice.lean) | Produce `Price (rate F) α` over a fraction field. Specialize at the trivial absolute value on a number field and check the rule on all arrays. |
+
+## Plane width and the actual ColdPrice
+
+[The proof guide](../cold.md) gives the statement, assumptions and boundary.
+
+| Modules | What to check |
+|---|---|
+| [Radon](V88/Radon.lean), [Minkowski](V88/Minkowski.lean) | Reduce to triples by a Radon partition. Prove the hull identity by reflection of the meeting point. |
+| [GaussianWidth](V88/GaussianWidth.lean), [Polygon](V88/Polygon.lean), [AllWidths](V88/AllWidths.lean) | Prove the two four-point identities, then compare the exact Gaussian width and AAC rate after calibration. |
+| [Dilation](V88/Dilation.lean), [Cold](V88/Cold.lean) | Commute site pushes and pass homogeneity to all field arrays. Construct a `ColdPrice K` and prove its value formula. |

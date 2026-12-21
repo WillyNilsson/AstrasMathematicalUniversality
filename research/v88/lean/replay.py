@@ -91,6 +91,13 @@ MODULES = (
     "Untag",
     "FieldPrice",
     "RingPrice",
+    "Radon",
+    "Minkowski",
+    "GaussianWidth",
+    "Polygon",
+    "AllWidths",
+    "Dilation",
+    "Cold",
 )
 
 

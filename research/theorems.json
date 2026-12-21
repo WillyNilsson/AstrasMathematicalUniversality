@@ -1277,6 +1277,13 @@
       "kind": "research",
       "status": "partial",
       "notes": "Research Lean module V88.FieldPrice and specialization V88.RingPrice. Nonempty sites, a valued domain and its fraction field with compatible non-archimedean absolute value. Direct sum includes zero width. The plane width identification is separate."
+    },
+    {
+      "id": "COLD-088",
+      "title": "Every curved homogeneous AAC number-field witness gives an OpenAI ColdPrice",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Joint Lean build from V88.Radon through V88.Cold checks all nonempty finite widths after one fixed calibration, the full ColdPrice and its evaluation rule. No minimality or Liouville assumption, no equality to an arbitrary other choice."
     }
   ]
 }

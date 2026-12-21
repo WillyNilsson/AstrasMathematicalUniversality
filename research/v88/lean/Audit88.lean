@@ -73,6 +73,13 @@ import V88.Tag
 import V88.Untag
 import V88.FieldPrice
 import V88.RingPrice
+import V88.Radon
+import V88.Minkowski
+import V88.GaussianWidth
+import V88.Polygon
+import V88.AllWidths
+import V88.Dilation
+import V88.Cold
 import Lean
 
 open Lean Elab Command in
@@ -385,3 +392,29 @@ run_cmd do
 #print axioms V88.Format.globalPrice
 #check V88.Format.clear_value
 #print axioms V88.Format.clear_value
+#check V88.Radial.split
+#print axioms V88.Radial.split
+#check V88.Radial.reduce
+#print axioms V88.Radial.reduce
+#check V88.Radial.hull_split
+#print axioms V88.Radial.hull_split
+#check V88.Radial.width_split
+#print axioms V88.Radial.width_split
+#check V88.Radial.rate_body
+#print axioms V88.Radial.rate_body
+#check V88.Radial.rate_split
+#print axioms V88.Radial.rate_split
+#check V88.Radial.rate_three
+#print axioms V88.Radial.rate_three
+#check V88.Radial.all_widths
+#print axioms V88.Radial.all_widths
+#check V88.Radial.size_scale
+#print axioms V88.Radial.size_scale
+#check V88.Radial.field_scale
+#print axioms V88.Radial.field_scale
+#check V88.Radial.cold
+#print axioms V88.Radial.cold
+#check V88.Radial.cold_value
+#print axioms V88.Radial.cold_value
+#check V88.Radial.cold_field
+#print axioms V88.Radial.cold_field

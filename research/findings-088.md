@@ -148,3 +148,9 @@ The earlier bound for an arbitrary fixed orientation was $0.2958191\,\lambda$. I
 [The joint proof](v88/price.md) now constructs an OpenAI `Price` directly from any AAC functional on a nonempty site set, at the widths assigned by that functional. This works over any domain and fraction field with compatible nonarchimedean absolute value, including the ring of integers inside a number field. It handles arbitrary allowed kernels, disjoint blocks, empty formats and width zero. It checks the value on all finite layouts.
 
 This is a one-way construction. It neither identifies arbitrary independent choices nor decides the original six-card price. For the plane there is still a geometric step between this result and the exact `ColdPrice` type.
+
+## R · The full plane construction in Lean
+
+[One AAC functional gives an actual OpenAI ColdPrice](v88/cold.md). Start with a homogeneous curved AAC geodesic functional over the integers of a number field. Use the same linear map for all sites. The new proof checks the OpenAI Gaussian width for every nonempty finite configuration, homogeneity for arbitrary field coefficients, and the evaluation formula with any common denominator. The reduction from finite sets to triangles uses Radon's theorem.
+
+This preserves the starting choice throughout the construction. It does not show that independently obtained witnesses agree, or that a given arithmetic theorem uses this choice. Those are different tests.

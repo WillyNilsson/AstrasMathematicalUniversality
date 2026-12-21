@@ -170,3 +170,7 @@ python3 -B diagnostics/motion88.py --all-pairs
 ## Q · A general Price in Lean
 
 Review [Format.price](lean/V88/FieldPrice.lean), [Format.on_ring](lean/V88/FieldPrice.lean) and [Format.clear_value](lean/V88/RingPrice.lean) in the joint audit. The finite-site example is no longer needed to establish the passage from one definition to the other at the AAC width. Inspect the joint product inequality in [Kernel](lean/V88/Kernel.lean), the width-zero branch of [Tag](lean/V88/Tag.lean) and the tag map on nonzero samples in [Untag](lean/V88/Untag.lean). See [scope](price.md). No new numerical test is used for this implication.
+
+## R · The plane construction
+
+Inspect [cold_field](lean/V88/Cold.lean) for the value on the original coefficients. Check how [the reduction](lean/V88/Radon.lean) treats a singleton on the small side of a Radon partition and how [Polygon](lean/V88/Polygon.lean) compares the pullback rate with the AAC compact-set supremum. The set may contain arbitrary interior points. There is no assertion about equality to an externally specified price. The next comparison should specify the arithmetic properties of the input functional.
