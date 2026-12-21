@@ -62,6 +62,17 @@ import V88.Children
 import V88.WordRanks
 import V88.Strips
 import V88.RankSum
+import V88.Format
+import V88.Legs
+import V88.Known
+import V88.Fraction
+import V88.Operations
+import V88.Kernel
+import V88.Orders
+import V88.Tag
+import V88.Untag
+import V88.FieldPrice
+import V88.RingPrice
 import Lean
 
 open Lean Elab Command in
@@ -336,3 +347,41 @@ run_cmd do
 #print axioms V88.Slab.cols_le
 #check V88.Slab.rank_sum
 #print axioms V88.Slab.rank_sum
+#check V88.Format.entry
+#print axioms V88.Format.entry
+#check V88.Format.ones
+#print axioms V88.Format.ones
+#check V88.Format.contract
+#print axioms V88.Format.contract
+#check V88.Format.products_le
+#print axioms V88.Format.products_le
+#check V88.Format.scaled
+#print axioms V88.Format.scaled
+#check V88.Format.quote_spec
+#print axioms V88.Format.quote_spec
+#check V88.Format.quote_zero
+#print axioms V88.Format.quote_zero
+#check V88.Format.quote_tmul
+#print axioms V88.Format.quote_tmul
+#check V88.Format.pure_scale
+#print axioms V88.Format.pure_scale
+#check V88.Format.kernel
+#print axioms V88.Format.kernel
+#check V88.Format.flex_on_ring
+#print axioms V88.Format.flex_on_ring
+#check V88.Direct.chunk_eq
+#print axioms V88.Direct.chunk_eq
+#check V88.Direct.tag_soft
+#print axioms V88.Direct.tag_soft
+#check V88.Format.disjoint
+#print axioms V88.Format.disjoint
+#check V88.Format.quote_direct
+#print axioms V88.Format.quote_direct
+#check V88.Format.price
+#print axioms V88.Format.price
+#check V88.Format.on_ring
+#print axioms V88.Format.on_ring
+#check V88.Format.globalPrice
+#print axioms V88.Format.globalPrice
+#check V88.Format.clear_value
+#print axioms V88.Format.clear_value

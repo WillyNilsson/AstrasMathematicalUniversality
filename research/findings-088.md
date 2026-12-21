@@ -142,3 +142,9 @@ $$
  \text{total finite-place loss}<\lambda(0.282209-0.17186\,\Delta).
 $$
 The earlier bound for an arbitrary fixed orientation was $0.2958191\,\lambda$. If the lower endpoint is attained exactly the new argument gives less than $0.249081\,\lambda$. For the original mass the corresponding bounds are twice as large. These are hand arguments with [numerical certificates and tests](v88/checks.md). The loss could still be zero. The price interval itself is unchanged by these estimates.
+
+## Q · A general passage between the definitions in Lean
+
+[The joint proof](v88/price.md) now constructs an OpenAI `Price` directly from any AAC functional on a nonempty site set, at the widths assigned by that functional. This works over any domain and fraction field with compatible nonarchimedean absolute value, including the ring of integers inside a number field. It handles arbitrary allowed kernels, disjoint blocks, empty formats and width zero. It checks the value on all finite layouts.
+
+This is a one-way construction. It neither identifies arbitrary independent choices nor decides the original six-card price. For the plane there is still a geometric step between this result and the exact `ColdPrice` type.

@@ -100,3 +100,15 @@ The eight files here use only Mathlib and each other. [Twins](../twins.md) gives
 | [Debt](V88/Debt.lean), [Position](V88/Position.lean) | Keep the common intersection while replacing each off-diagonal term. Account for the inherited column annihilator. |
 | [Children](V88/Children.lean), [WordRanks](V88/WordRanks.lean) | Combine the two estimates without division. Induct on the first letter with the row and annihilator constraints on the remaining letters. |
 | [Strips](V88/Strips.lean), [RankSum](V88/RankSum.lean) | Work in the row span, compare each submatrix rank with its dimension bound and finish with actual matrix ranks. |
+
+## General price construction
+
+The statement and proof guide are in [price.md](../price.md). This part uses no metric, so it works before treating the plane width.
+
+| Modules | What to check |
+|---|---|
+| [Format](V88/Format.lean), [Legs](V88/Legs.lean) | Read an OpenAI layout by AAC partitions, use separation for entries and gluing to create all-ones outputs. |
+| [Known](V88/Known.lean), [Fraction](V88/Fraction.lean), [Operations](V88/Operations.lean) | Restrict to finite slots, compare readable products, clear denominators and prove the field laws. |
+| [Kernel](V88/Kernel.lean) | Require a bound only on the combined kernel. Construct `FlexPrice` using the imported definition. |
+| [Orders](V88/Orders.lean), [Tag](V88/Tag.lean), [Untag](V88/Untag.lean) | Repeated products at a fixed count vector, the soft law for tagged sums at every width, the equivalence to disjoint blocks. |
+| [FieldPrice](V88/FieldPrice.lean), [RingPrice](V88/RingPrice.lean) | Produce `Price (rate F) α` over a fraction field. Specialize at the trivial absolute value on a number field and check the rule on all arrays. |

@@ -80,6 +80,17 @@ MODULES = (
     "WordRanks",
     "Strips",
     "RankSum",
+    "Format",
+    "Legs",
+    "Known",
+    "Fraction",
+    "Operations",
+    "Kernel",
+    "Orders",
+    "Tag",
+    "Untag",
+    "FieldPrice",
+    "RingPrice",
 )
 
 

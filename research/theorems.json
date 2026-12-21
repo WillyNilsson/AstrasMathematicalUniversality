@@ -1270,6 +1270,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand proof in research/v88/sixloss.md given the respective assumptions of the original or modified comparison. Includes rational numerical checks. Does not determine the price."
+    },
+    {
+      "id": "PRICE-088",
+      "title": "AAC functionals give OpenAI prices at their own GHZ widths",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Research Lean module V88.FieldPrice and specialization V88.RingPrice. Nonempty sites, a valued domain and its fraction field with compatible non-archimedean absolute value. Direct sum includes zero width. The plane width identification is separate."
     }
   ]
 }
