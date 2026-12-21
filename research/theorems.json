@@ -444,6 +444,160 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-067.md."
+    },
+    {
+      "id": "SCALE-068",
+      "title": "Balanced recovery with rounded Walsh splits",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-068.md."
+    },
+    {
+      "id": "FEATURE-068",
+      "title": "Learning the overlap term from dot products",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-068.md."
+    },
+    {
+      "id": "BRANCH-068",
+      "title": "Commutator ambiguity for refit loss",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-068.md."
+    },
+    {
+      "id": "NETWORK-068",
+      "title": "Rank-one shear interaction bounds",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-068.md."
+    },
+    {
+      "id": "WEIGHT-069",
+      "title": "Candidate-weighted prefix and congruence bounds",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-069.md."
+    },
+    {
+      "id": "LINEAR-070",
+      "title": "Linear address tables for near-optimal adaptive recovery",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-070.md."
+    },
+    {
+      "id": "WORD-071",
+      "title": "Small-word recovery with guarded binomial differences",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-071.md."
+    },
+    {
+      "id": "TAIL-072",
+      "title": "Exact conditional depth across five complete continuation trees",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-072.md."
+    },
+    {
+      "id": "OBSTRUCTION-073",
+      "title": "Product depth and a realizable 2048-candidate obstruction",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-073.md."
+    },
+    {
+      "id": "CHANGE-074",
+      "title": "Adaptive and fixed costs under a nonlinear change of coordinates",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-074.md."
+    },
+    {
+      "id": "REFIT-075",
+      "title": "Timing of efficient information in exact recovery trees",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-075.md."
+    },
+    {
+      "id": "JOINT-076",
+      "title": "Realizing every downward-closed family of joint information deadlines",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-076.md."
+    },
+    {
+      "id": "DELAY-077",
+      "title": "Optimal early error and Fisher trace with identical access deadlines",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-077.md."
+    },
+    {
+      "id": "NEST-078",
+      "title": "Sharp tradeoff for nested observations at competing deadlines",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-078.md."
+    },
+    {
+      "id": "DEADLINE-079",
+      "title": "Compiling joint deadlines and unbounded minimal conflicts",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-079.md."
+    },
+    {
+      "id": "FLAG-080",
+      "title": "Pairwise optimum deadlines without a common measurement sequence",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-080.md."
+    },
+    {
+      "id": "COVER-081",
+      "title": "Balanced graph partitions and a fractional obstruction for Fisher trace",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-081.md."
+    },
+    {
+      "id": "TRANSFER-082",
+      "title": "Learning balanced Fisher objectives from one scale and the refitting boundary",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-082.md."
+    },
+    {
+      "id": "ORDER-083",
+      "title": "One nuisance direction, maximal interaction order and noisy sign recovery",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-083.md."
+    },
+    {
+      "id": "DISCOVERY-084",
+      "title": "Relabeling, robust sign recovery and temporal direction sensors",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-084.md."
+    },
+    {
+      "id": "OBSERVE-085",
+      "title": "Observable equivalence, noisy certificates and position-only time asymmetry",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-085.md."
+    },
+    {
+      "id": "HIERARCHY-086",
+      "title": "Sharp observation alphabet and time reversal hierarchies",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-086.md."
     }
   ]
 }
