@@ -38,7 +38,8 @@ def split(row, tests, rng):
     terms.append(rest)
     require([sum((2**index)*v for index, v in enumerate(col)) for col in transpose(terms)]
             == list(row), "digit reconstruction")
-    # 2^-length sqrt(d) <= 1 <= a, so the residual is also bounded by a.
+    # Stress-test the residual against the same cutoff on these samples.
+    # The proof allows the larger cutoff (1+a) for the residual.
     require(all(100*dot(term, x)**2 <= b for term in terms for x, b in constraints),
             "signed or residual row bound")
     return terms, Q(bound, 100)

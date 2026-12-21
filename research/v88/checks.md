@@ -90,3 +90,9 @@ python3 -B diagnostics/operator88.py --all-pairs
 [operator88.py](../../diagnostics/operator88.py) has 19,029 quick and 326,278 extended checks with seed 8809. Extended counts are 7,141 product-norm, 89,760 marginal-type and 229,377 ordering checks. Rational exponents are cleared by powers. In the last group the increasing order is a negative control for the required decreasing order.
 
 **Review first.** Trace the strict inequality in [digits §3](digits.md), then the dimension loss in [square §§3–4](square.md). Check the modified norm on the full array including repeated samples. In [the spreading proof](square.md), test every use of a mass split and the two different constants. Finally check that [the simultaneous selection](combined.md) uses a common spread and the same local price within a product. For an independent route to the ordinary Frobenius bound see [blocks §5](blocks.md). That route alone gives no proof of the strengthened estimate here.
+
+## I · Handoff on the finite theorem
+
+Start with [Grid.finite](lean/V88/FiniteImage.lean) and [the explicit constants](digits.md). In [Descent](lean/V88/Descent.lean) verify the union of lists, the use of strict slack, and the order of quantifiers. In [Grid](lean/V88/Grid.lean) the same input row at two outputs must get the same code. Check how this condition forces every unsigned piece to be an actual box. The numerical script above also tests a stricter cutoff on its sampled remainders. The analytic estimate for the remainder is the one in [Masks](lean/V88/Masks.lean).
+
+The next verification target is the arbitrary-output step, including the cost of pulling a form back to a full product and the exact binary decomposition after a merge. The signed proof by itself has a constant depending on $|X|$.

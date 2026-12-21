@@ -52,6 +52,17 @@ MODULES = (
     "Scalar",
     "Visible",
     "Labels",
+    "Signs",
+    "Masks",
+    "ComplexMasks",
+    "Axis",
+    "Ternary",
+    "Decode",
+    "Embedded",
+    "Pieces",
+    "Descent",
+    "Grid",
+    "FiniteImage",
 )
 
 

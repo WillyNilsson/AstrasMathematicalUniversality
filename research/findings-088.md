@@ -75,3 +75,9 @@ This round gives a concrete test of the idea behind the project. OpenAI's ellipt
 | Same proof in at least one orientation, common to all scales | 0.181924 |
 
 These differences across primes are a separate quantity from the price in B. The sharper result assumes a minimal starting witness. [The original-mass argument](v88/operator.md) needs only homogeneity and the original Liouville property. The new chain of deductions merits independent review. It is not a verified theorem in the registry.
+
+## I · How much of that comparison has been machine checked?
+
+[The finite theorem](v88/lean/V88/FiniteImage.lean) works on the AAC tensors themselves. Take any specified finite output with a common finite set of active sites for the input and output. If the local comparisons hold and the displayed size and loss conditions in [digits §5](v88/digits.md) hold, we get the global test at half the charge per log unit of the sum of squares. One list works for every linear form. The last step recovers **exactly zero**, so large digit multipliers cannot spoil the estimate.
+
+The proof covers repeated samples, arbitrary number fields, every embedding simultaneously, all combinations of digits and the final remainder. The result still pays for output size. The proposed full comparison in H also needs uniform output restoration, asymptotic composition and spreading. Those steps are outside this finite theorem.

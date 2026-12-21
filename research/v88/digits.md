@@ -106,3 +106,26 @@ When the source is $q^{\otimes k}$ one may use $D=D_q^k$ for the size $D_q$ of i
 [image]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Lib/AsymptoticSpectrum/Tensor/Image.lean#L140-L192
 [liouville]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/New/Model/Geodesic/ValuedPoints/AdelicLogBounds.lean#L138-L175
 [val]: https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/New/Model/Geodesic/ValuedPoints/BaseChange.lean#L84-L119
+
+## 5 · Precisely what the finite Lean calculation proves
+
+[Grid.finite](lean/V88/FiniteImage.lean) starts at an actual AAC image after an arbitrary specified merge. Choose a finite set $Q$ containing the nontrivial sites of both partitions, including a dummy site if the ambient set is nonempty and $Q$ would be empty. Let $I_v$ be nonempty finite alphabets inducing exactly the input partitions. Empty sample sets are allowed. Use any finite output set $X$ and any $L$ with $2^L\ge\sqrt{|I_v|}$ at all sites. Set
+$$
+m=\#\{\sigma:K\to\mathbb C\}\ |X|\prod_v |I_v|\ (L+1)^{|Q|},\qquad
+a=\sqrt{2\log(4m+2)}.
+$$
+This version pairs the bounds separately on the real and imaginary parts with their own Euclidean lengths. Hence it can use a slightly different constant from §1. It only needs the ternary alphabet on the final digit. The code controls **all** old digit choices during induction and contracts the array of sums on the complete tuples of addresses.
+
+Suppose $M(T)\le e^h$ and the AAC local hulls hold at log budgets $u_i$, loss $e$ and any common slope. Choose $b,e'$ satisfying
+$$
+(1+a)^{|Q|}\le \exp b,\qquad
+\log\big(|J|(L+1)^{|Q|}2^{|Q|}\big)+e\le e',\qquad
+e+\rho b<e'.
+$$
+Here $J$ indexes the valued points and $\rho$ is their mass coefficient. The conclusion [Cover](lean/V88/Descent.lean) has at most $\exp e'$ genuine images of alternatives, before choosing the form. Every form of log mass at most $c\ge0$ killing its terms up to
+$$
+\sum_i w_i u_i+(\rho/2)h+e'+\rho c
+$$
+kills the specified image. The last inequality for $e'$ above is strict. The proof uses the actual AAC product-formula hypothesis. [The module guide](lean/README.md) lists the dependencies.
+
+Keeping $Q$ fixed is enough here for the canonical output on an exponential-sized product. The output restoration of §4, its use between two asymptotic comparisons and the subsequent spreading argument are separate obligations.

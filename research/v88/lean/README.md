@@ -66,3 +66,15 @@ The next modules use the actual AAC relations and functionals. See [the finite-p
 | [Trace](V88/Trace.lean), [House](V88/House.lean), [Ground](V88/Ground.lean) | Preserve and reflect global tests along any number field extension and extend each functional. |
 | [Tower](V88/Tower.lean) | Retain minimality, the norm and every old value simultaneously. |
 | [Scalar](V88/Scalar.lean), [Visible](V88/Visible.lean), [Labels](V88/Labels.lean) | Exact scalar rule. Under local readability, propagate comparisons on the constants through arbitrary factors on either side. Apply to the original six cards. |
+
+## Finite signed descent
+
+Start at [Grid.finite](V88/FiniteImage.lean). It takes the AAC local hulls at every specified place and a particular image of a merged tensor with a common finite support for its input and output partitions. It gives the actual trivial-valuation test for this image at half the original logarithmic charge on the sum of squares. See [the precise losses and scope](../digits.md). In particular this is a finite assertion.
+
+| Modules | What to check |
+|---|---|
+| [Signs](V88/Signs.lean), [Masks](V88/Masks.lean), [ComplexMasks](V88/ComplexMasks.lean) | The average of the exponential over the Boolean cube, simultaneous signing, exact binary recursion including the last term, then real and imaginary parts. |
+| [Axis](V88/Axis.lean), [Ternary](V88/Ternary.lean) | Induct on the set of processed axes. Include every old digit choice in the new test family. Repeated local rows are assigned the same code. |
+| [Decode](V88/Decode.lean), [Embedded](V88/Embedded.lean) | Reconstruct over any commutative ring, split a signed image into zero-one images, and bound a single expansion under every embedding. |
+| [Pieces](V88/Pieces.lean), [Descent](V88/Descent.lean) | Apply AAC's descent and product formula to each signed term. The large integer multipliers are used after vanishing. |
+| [Grid](V88/Grid.lean), [FiniteImage](V88/FiniteImage.lean) | Sum coincident samples first. Factor an AAC box into rows, verify that each unsigned replacement is a legal box, and apply descent. |

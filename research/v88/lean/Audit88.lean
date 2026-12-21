@@ -34,6 +34,17 @@ import V88.Tower
 import V88.Scalar
 import V88.Visible
 import V88.Labels
+import V88.Signs
+import V88.Masks
+import V88.ComplexMasks
+import V88.Axis
+import V88.Ternary
+import V88.Decode
+import V88.Embedded
+import V88.Pieces
+import V88.Descent
+import V88.Grid
+import V88.FiniteImage
 import Lean
 
 open Lean Elab Command in
@@ -212,3 +223,43 @@ run_cmd do
 #print axioms V88.Value.reports
 #check V88.Value.six
 #print axioms V88.Value.six
+#check V88.Signs.moment
+#print axioms V88.Signs.moment
+#check V88.Signs.simultaneous
+#print axioms V88.Signs.simultaneous
+#check V88.Signs.masks
+#print axioms V88.Signs.masks
+#check V88.Signs.complex_masks
+#print axioms V88.Signs.complex_masks
+#check V88.Axis.one_more
+#print axioms V88.Axis.one_more
+#check V88.Axis.stage
+#print axioms V88.Axis.stage
+#check V88.Axis.simultaneous
+#print axioms V88.Axis.simultaneous
+#check V88.Axis.reconstruct
+#print axioms V88.Axis.reconstruct
+#check V88.Axis.pieces
+#print axioms V88.Axis.pieces
+#check V88.Axis.bounded
+#print axioms V88.Axis.bounded
+#check V88.Axis.assemble
+#print axioms V88.Axis.assemble
+#check V88.Pieces.norm_le
+#print axioms V88.Pieces.norm_le
+#check V88.Pieces.finite_le
+#print axioms V88.Pieces.finite_le
+#check V88.Pieces.vanish
+#print axioms V88.Pieces.vanish
+#check V88.cover_iff
+#print axioms V88.cover_iff
+#check V88.Pieces.descent
+#print axioms V88.Pieces.descent
+#check V88.Grid.evaluate
+#print axioms V88.Grid.evaluate
+#check V88.Grid.rows_of_box
+#print axioms V88.Grid.rows_of_box
+#check V88.Grid.split_image
+#print axioms V88.Grid.split_image
+#check V88.Grid.finite
+#print axioms V88.Grid.finite

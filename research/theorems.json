@@ -1102,6 +1102,20 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand implication of SQUARE-088. The claimed six-card bound measures total finite-place loss and leaves the original global price undetermined. See research/v88/combined.md."
+    },
+    {
+      "id": "MASKS-088",
+      "title": "Exact multilinear reconstruction with simultaneous control at every embedding",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Signs.simultaneous, masks, V88.Axis.simultaneous, bounded, reconstruct, pieces and assemble in Lean. The {−1,0,1} alphabet and final remainder are included. The formal statement only needs the ternary alphabet on the final digit. See research/v88/digits.md."
+    },
+    {
+      "id": "SIGNED-FINITE-088",
+      "title": "Finite signed descent through the AAC hull at a specified output",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Grid.finite and V88.Pieces.descent in Lean, including the list size and strict product formula test. Requires a common finite support of input and output partitions and the stated dimension bounds. The unlimited-output and asymptotic arguments are separate. See research/v88/digits.md."
     }
   ]
 }
