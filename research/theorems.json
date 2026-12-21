@@ -1200,6 +1200,41 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand proof over arbitrary fields in research/v88/spare.md uses ranks on subcubes and generic subspaces of the source. Full center size forces at least 2^n shared and pairwise channel combinations. A two-copy assignment with 36 slots and three channels witnesses a strict difference from the support condition. A subexponential-factor overhead remains possible."
+    },
+    {
+      "id": "OBSERVER-088",
+      "title": "Sending symbols separately is optimal in the link model with one tight observer at a right angle",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof by common annihilating subspaces and graph expansion. Covers algebraic limits, dense operations, extra center slots and a common label. See research/v88/observer.md. Does not optimize over arbitrary layouts."
+    },
+    {
+      "id": "PROFILE-088",
+      "title": "An exact envelope of the limiting observer dimension test",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand application of Brakensiek’s isoperimetry for powers of complete graphs to the two observers in research/v88/observer.md. The symmetric threshold 10/7 is for the test only."
+    },
+    {
+      "id": "SLABS-088",
+      "title": "Sum of row and column group ranks for matrices on unequal strings",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/slabs.md. Includes degenerate pairings in the induction. Arbitrary alphabet sizes and fields, with repeated labels allowed."
+    },
+    {
+      "id": "FAMILY-088",
+      "title": "Dimension of low-rank families of matrices on ternary unequal pairs",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand upper estimate by recording grouped pivots. To leading order s times the degree at rank s=o(3^n), matching the row construction. See research/v88/slabs.md."
+    },
+    {
+      "id": "LIMIT-088",
+      "title": "Necessary dimension ratios for the three links under degeneration",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand projective rank argument in research/v88/slabs.md gives product of observer ratios at least 4-o(1) if the center ratio tends to one. It gives a finite lower bound on the center ratio with slack at the observers. General price equality remains open."
     }
   ]
 }

@@ -118,3 +118,11 @@ These are hand proofs with [finite checks](v88/checks.md). The principal gap is 
 * To reach the lower cost $2.078466\ldots$, the product of the two list sizes must grow with base at least $1.109059$. The assignment test allows base $1.109060$. The lower bound survives arbitrary changes of the two output bases.
 
 [An explicit counterexample](v88/spare.md) separates that test from actual linear maps. For two copies we can assign all 36 edges to distinct slots with three channels. Even fully dense linear maps need at least four there. A rank calculation controls extra slots too. For some balanced parameters it forces at least $(1-o(1))4^n/4$ extra slots. That is still a vanishing fraction of $6^n$. Neither calculation moves the general price interval. The results are hand proofs with [finite checks](v88/checks.md).
+
+## N · Allowing dense maps and limits
+
+[The observer test](v88/observer.md) gives an exact answer in one setting. At a right angle, if **either** observer has exactly the input dimension it needs, sending the reports separately is optimal among the three links with an optional common label. The center and the other observer can have any size. The proof combines simultaneous vanishing of tests with Brakensiek's 2017 graph expansion result. His sharper formula gives $10/7$ as the exact symmetric threshold of the limiting neighborhood test.
+
+[The center test](v88/slabs.md) gives a different obstruction. When the ratio of center size to the minimum tends to one, the product of the two observer dimensions has to be at least $(4-o(1))$ times the product of their minima. Both tests apply to limits of dense linear maps in the given formats.
+
+The main mathematical step in the center test is useful beyond the price problem. For a matrix supported on pairs of ternary words differing at every letter, what is the number of free parameters if we cap the rank at $s$? For $s=o(3^n)$, keeping just $s$ rows gives the right answer to leading order, $s\,2^n$. The [rank inequality](v88/slabs.md) behind the upper bound works for every alphabet size. These are hand arguments with [finite checks](v88/checks.md). Constant factors in dimension vanish in the price per copy.

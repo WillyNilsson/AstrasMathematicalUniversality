@@ -58,6 +58,7 @@ from diagnostics.states88 import check_states88
 from diagnostics.boundary88 import check_boundary88
 from diagnostics.paths88 import check_paths88
 from diagnostics.links88 import check_links88
+from diagnostics.slabs88 import check_slabs88
 
 
 def run():
@@ -80,4 +81,4 @@ def run():
         check_transfer(), check_regions(), check_visibility(), check_seam(), check_curvature(),
         check88(), check_crossing88(), check_linear88(), check_group88(), check_limits88(),
         check_comparison88(), check_slopes88(), check_gauss88(), check_operator88(), check_digits88(),
-        check_relations88(), check_states88(), check_boundary88(), check_paths88(), check_links88()]
+        check_relations88(), check_states88(), check_boundary88(), check_paths88(), check_links88(), check_slabs88()]

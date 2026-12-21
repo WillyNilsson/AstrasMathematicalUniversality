@@ -140,3 +140,15 @@ python3 -B diagnostics/links88.py --all-pairs
 [links88.py](../../diagnostics/links88.py) reports 9,981 quick and 16,289 extended checks. The extended total includes 9,326 subtriangles in the two certificates, nine exact numerical comparisons, 38 tests of the two-copy example, 3,136 binary matrices on the six-pair supports and 3,780 projection counts over the binary field. Seeds 88036 and 88037 fix the random choices. Powers of rational numbers are rounded by integer tests. A floating-point guess only initializes the integer search. The price comparisons use the first 64 terms of the atanh series and a rational upper bound on the positive tail.
 
 **Review first.** In [links §2](links.md) the distinction between coverage and assignment matters for arbitrary changes of basis. Check the collision argument in §4 and the two exponents in §5. In [spare §3](spare.md) the set of discarded coordinates depends on a generic matrix. Only finitely many candidate subspaces are needed in (2). The projection checks test the rank count on coordinate projections. They do not model general specialization over a finite field. All claims in M are outside the Lean audit.
+
+## N · Dense maps and their limits
+
+```sh
+python3 -B diagnostics/slabs88.py --all-pairs
+```
+
+[slabs88.py](../../diagnostics/slabs88.py) reports 51,001 quick and 73,206 extended checks. These include all 49,216 admissible pairing and subspace configurations for one ternary position in two binary planes. The counts at ranks zero, one and two are 10,609, 29,169 and 9,438. Every alphabet size from two to six is tested for the subspace distance inequality in that plane in the extended run.
+
+The remaining extended tests are 1,816 checks of matrix strips and examples attaining the rank bound, 2,646 graph and envelope tests and three comparisons for the finite dimension gap. These include binary reconstruction through four ternary coordinates, all subsets through two coordinates and the endpoints of every profile interval through depth 13 for six ratios. Seeds 88038 and 88039 fix the samples. All decisions use integers or fractions.
+
+**Review first.** In [the observer argument](observer.md) check the pullback of both annihilating subspaces, then compare the definition of the graph boundary against Theorems 1 and 10 of [Brakensiek](https://arxiv.org/abs/1702.04432). The choice of address in §3 optimizes the profile test. In [the center argument](slabs.md) check (4) on degenerate pairings, then confirm that the selected pivot entries actually recover both strips and that (8) persists in the closure. The numerical tests establish none of the algebraic geometry independently.
