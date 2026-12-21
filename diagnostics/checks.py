@@ -33,6 +33,16 @@ from diagnostics.check83 import check83
 from diagnostics.check84 import check84
 from diagnostics.check85 import check85
 from diagnostics.check86 import check86
+from diagnostics.check87 import check87
+from diagnostics.derivative87 import check_derivative87
+from diagnostics.geometry87 import check_geometry
+from diagnostics.sampling87 import check_sampling
+from diagnostics.planar87 import check_planar
+from diagnostics.transfer87 import check_transfer
+from diagnostics.regions87 import check_regions
+from diagnostics.visibility87 import check_visibility
+from diagnostics.seam87 import check_seam
+from diagnostics.curvature87 import check_curvature
 
 
 def run():
@@ -50,4 +60,6 @@ def run():
         "description": "Exact telescoping sum for n=1 through 100",
         "cases_checked": checked,
         "status": "passed",
-    }, check_hamming(), check56(), check57(), check58(), check59(), check60(), check61(), check62(), check63(), check64(), check65(), check66(), check67(), check68(), check69(), check70(), check71(), check72(), check73(), check74(), check75(), check76(), check77(), check78(), check79(), check80(), check81(), check82(), check83(), check84(), check85(), check86()]
+    }, check_hamming(), check56(), check57(), check58(), check59(), check60(), check61(), check62(), check63(), check64(), check65(), check66(), check67(), check68(), check69(), check70(), check71(), check72(), check73(), check74(), check75(), check76(), check77(), check78(), check79(), check80(), check81(), check82(), check83(), check84(), check85(), check86(),
+        check87(), check_derivative87(), check_geometry(), check_sampling(), check_planar(),
+        check_transfer(), check_regions(), check_visibility(), check_seam(), check_curvature()]

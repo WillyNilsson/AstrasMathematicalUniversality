@@ -598,6 +598,300 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-086.md."
+    },
+    {
+      "id": "SOURCES-087",
+      "title": "Dependencies of the abc and Riemann proofs in the Sernau edition",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Proof-body paths for two named roots in lean/Roots.lean. Historical or semantic equivalence is outside the check. Separate pinned build, outside the Astra audit. See research/v87/sources.md."
+    },
+    {
+      "id": "CALIBRATE-087",
+      "title": "Calibration by one independent rectangle and the variation of information lower bound",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean Readings.calibration_iff under the listed axioms. A folded Hilbert model tests necessity. Separate pinned build, outside the Astra audit. See research/v87/bridge.md."
+    },
+    {
+      "id": "PINCH-087",
+      "title": "Mutual information and distance from a common report",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean pinch and weighted. The allowance for additional shared information is explicit. Separate pinned build, outside the Astra audit. See research/v87/bridge.md."
+    },
+    {
+      "id": "COMPARE-087",
+      "title": "Comparison between OpenAI readings and fixed-prime information pairings",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean compare, exact_agreement and order. The arbitrary Arena and prime may be chosen separately. Separate pinned build, outside the Astra audit. See research/v87/bridge.md."
+    },
+    {
+      "id": "CHARGE-087",
+      "title": "Compatible pseudometrics and Busemann representations of charge tables",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean representation and Compatible.squeeze. An arbitrary table need not have a CAT(0) realization. Separate pinned build, outside the Astra audit. See research/v87/charges.md."
+    },
+    {
+      "id": "HEIGHT-087",
+      "title": "Height bounds and recovery of distance from three increasing-depth charges",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean joint_scale, recover_scalar and cap_iff. The closure condition is retained. Separate pinned build, outside the Astra audit. See research/v87/charges.md."
+    },
+    {
+      "id": "REES-087",
+      "title": "An OpenAI pointed limit realizing the arithmetic Rees pairing",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean Rees.bus, exists_calibration and signed_comparison. Ordinary reduction is a different map. Separate pinned build, outside the Astra audit. See research/v87/charges.md."
+    },
+    {
+      "id": "PROFILE-087",
+      "title": "Bounds and uniqueness questions for symmetric distance profiles",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean Profiles.upper, width and later. Two-support uniqueness and the extremal constructions are hand proofs. Separate pinned build, outside the Astra audit. See research/v87/profiles.md."
+    },
+    {
+      "id": "PROBE-087",
+      "title": "Arithmetic flags with identical pair measurements and different distances",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/matrices.md."
+    },
+    {
+      "id": "WIRE-087",
+      "title": "Centered families, register swaps and detection by controlled shifts",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean implementations of wire operations and tests including Families.order_iff and blind. Full extension is separate. Separate pinned build, outside the Astra audit. See research/v87/arena.md."
+    },
+    {
+      "id": "DISK-087",
+      "title": "Extending the centered families to an Arena using harmonic disks",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/arena.md."
+    },
+    {
+      "id": "SAMPLE-087",
+      "title": "Simultaneous uniform sampling of entropy objectives with arbitrary rewards",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean Sampling.estimate, round and experiment. The application to general matrix products requires LINE-087. Separate pinned build, outside the Astra audit. See research/v87/sampling.md."
+    },
+    {
+      "id": "VALUE-087",
+      "title": "Reading weighted label prices with arithmetic information at a fixed prime",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean Fibres.nested and Diagonal.transfer for actual copies in the Dedekind zeta price interface. Separate pinned build, outside the Astra audit. See research/v87/sampling.md."
+    },
+    {
+      "id": "MENU-087",
+      "title": "Sharp error threshold via minimum mutual information about the choice of law",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean Menu.threshold, sampling_iff, read_leakage and price_leakage. The latter two require a uniform presentation. Separate pinned build, outside the Astra audit. See research/v87/sampling.md."
+    },
+    {
+      "id": "GRID-087",
+      "title": "Sharp finite sample loss for a single distribution and paths with additive rewards",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/rounding.md."
+    },
+    {
+      "id": "CYCLE-087",
+      "title": "Determinant test for simultaneous rounding and a sharp odd-cycle obstruction hierarchy",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/rounding.md."
+    },
+    {
+      "id": "LABELS-087",
+      "title": "Weighted centered records on a line and conflicts between primes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/labels.md."
+    },
+    {
+      "id": "LINE-087",
+      "title": "A local formula for arbitrary collinear tensor values by split norms",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/line.md."
+    },
+    {
+      "id": "VOLUME-087",
+      "title": "Balanced site matrices and an arithmetic comparison by maximal minors",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/determinants.md."
+    },
+    {
+      "id": "FLAGS-087",
+      "title": "Simultaneous comparison over primes by weighted flags for arbitrary cut ranks",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/global.md."
+    },
+    {
+      "id": "DERIVATIVE-087",
+      "title": "Integer attainment, first-order losses and finite prime support for collinear placements",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/firstorder.md."
+    },
+    {
+      "id": "WITNESS-087",
+      "title": "Cleared Gram comparison, indistinguishable flattenings and matrix polynomials",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/witnesses.md."
+    },
+    {
+      "id": "PAIR-087",
+      "title": "Two retained labels in an actual tensor view, the local reading and the parity test",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Pair.weighted, Pair.arithmetic, Pair.free_max and Pair.parity_max in the separate Lean build. The geometry is supplied through the width. Outside the Astra audit. See research/v87/polygon.md."
+    },
+    {
+      "id": "POLYGON-087",
+      "title": "Equal full tensor prices and a first difference at any specified deletion budget",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof using comparison functionals and the published cut formula for abelian groups. See research/v87/polygon.md."
+    },
+    {
+      "id": "MIXTURE-087",
+      "title": "A variational price on conditional types and an exact dual for deleting labels",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof with a complete tag at one site, including the covering argument. See research/v87/mixture.md."
+    },
+    {
+      "id": "LOCAL-087",
+      "title": "Two-sided bounds on the price loss from telling a hidden choice",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof using common decoding and nested random binning. Requires the ordinary tap bound. See research/v87/mixture.md."
+    },
+    {
+      "id": "CUTS-087",
+      "title": "A single full-support test for sufficiency of individual site information",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof for centered labels, including the two-report interval. See research/v87/cuts.md."
+    },
+    {
+      "id": "TRIANGLE-087",
+      "title": "Triangle width from calibrated edge distances in two tensor constructions",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Triangle.rate and match_three in the separate joint build use a homogeneous geodesic functional. See research/v87/translation.md."
+    },
+    {
+      "id": "ROTATE-087",
+      "title": "Simultaneous calibration of finite planar wire distances, cuts and reversible records",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Finite positive weights with a common units conversion. The tensor step uses LATIN-087. See research/v87/translation.md."
+    },
+    {
+      "id": "SYNC-087",
+      "title": "One choice of distribution across the rotated comparisons",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "A common optimum is required for equality after separate maximization in the cut formula. Strict gap conditional on anisotropy. See research/v87/translation.md."
+    },
+    {
+      "id": "LATIN-087",
+      "title": "Centered observations preserving a reversible binary operation",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Latin.Table.turn and rectangle cover local finite operations. The exact geometric price argument requires independent review. See research/v87/latin.md."
+    },
+    {
+      "id": "SPREAD-087",
+      "title": "Finite simultaneous prefix encoders and a cover of any set of words",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Spread.half and cover check the finite coding step. Application to type classes and the directional bounds are hand proofs. See research/v87/spread.md."
+    },
+    {
+      "id": "LIMIT-087",
+      "title": "A common limiting value for arbitrary translated centered records",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Unit tensor with one complete label and finite deterministic reports. The proof uses calibrated rotations, fixed type limits before separation and the comparison inequalities. See research/v87/spread.md."
+    },
+    {
+      "id": "OVERLAP-087",
+      "title": "Exact joint information formula after a finite set of translations",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Region.size and V87.FiniteRegion.size check the two-region argument. General support intersections, arbitrary fixed types and optimized laws are hand proofs. See research/v87/finite.md."
+    },
+    {
+      "id": "COUPLED-087",
+      "title": "A calibrated comparison for two balanced reports and one extra translated copy",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Coupled.transfer, six and no_bit use definitions from both projects in the joint build. The OpenAI theorem uses the trivial absolute value. The comparison at positive scale and existence of calibrations are hand arguments. See research/v87/finite.md."
+    },
+    {
+      "id": "OPTIMAL-087",
+      "title": "Least half-perimeter under simultaneous convexity of support minima",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Planar hand proof by directed edge lengths and a closing edge for every wire norm. Minimality is restricted to that geometric condition. See research/v87/finite.md."
+    },
+    {
+      "id": "VISIBLE-087",
+      "title": "Which joint entropies can be recovered by disabling reports",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Interactions.diagonal and agree check the finite transform and its kernel. The fixed-type interpretation, geometry and stability are hand proofs. See research/v87/visibility.md."
+    },
+    {
+      "id": "IDENTIFY-087",
+      "title": "When coefficient responses identify all local partitions",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Identification.criterion and pairs in the joint build. The nonzero coefficient estimate and explicit separating geometry are hand proofs. See research/v87/visibility.md."
+    },
+    {
+      "id": "PLACE-087",
+      "title": "Minimum total width for equal additive report costs",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Geometric proof for the Euclidean plane and one reporting point per report, with known copies at the vertices of a common base. Unequal weights and scalar precision bounds included. See research/v87/placement.md."
+    },
+    {
+      "id": "SEAM-087",
+      "title": "Reversible local joining for reports with a prescribed group difference",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof for the local table model. Exact finite optimum, entropy rate and coset criterion, with integer certificates on the six pairs. The price without the extra copy is open. See research/v87/seam.md."
+    },
+    {
+      "id": "REFIT-087",
+      "title": "Local change of the copied price and a shared nuisance adjustment",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof for fixed report geometry and interior laws. Includes the contrast with separate V86 evaluations and an inverse formula under arbitrary real rewards. See research/v87/curvature.md."
+    },
+    {
+      "id": "DESIGN-087",
+      "title": "Binary measurements preserving every score and their required planar width",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof under additive planar placement. Equality, Hadamard and weighted incidence tests, with an enumeration through eight states. See research/v87/curvature.md."
     }
   ]
 }
