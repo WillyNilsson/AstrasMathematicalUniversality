@@ -130,6 +130,19 @@ import V88.Upgrade
 import V88.PlaceBalance
 import V88.CommonMask
 import V88.LiftCaps
+import V88.FourSquares
+import V88.Pairing
+import V88.Shear
+import V88.Converter
+import V88.Polar
+import V88.Quadratic
+import V88.NaturalCopies
+import V88.ExtendPhase
+import V88.LocalPhase
+import V88.Nine
+import V88.FourierCode
+import V88.CharRank
+import V88.LossScale
 import Lean
 
 open Lean Elab Command in
@@ -644,3 +657,43 @@ run_cmd do
 #print axioms V88.Ports.one_mask
 #check V88.Ports.improve
 #print axioms V88.Ports.improve
+#check V88.Hyperbolic.gram
+#print axioms V88.Hyperbolic.gram
+#check V88.Hyperbolic.four
+#print axioms V88.Hyperbolic.four
+#check V88.Hyperbolic.binary
+#print axioms V88.Hyperbolic.binary
+#check V88.Hyperbolic.anti
+#print axioms V88.Hyperbolic.anti
+#check V88.Hyperbolic.correction
+#print axioms V88.Hyperbolic.correction
+#check V88.Hyperbolic.reversible
+#print axioms V88.Hyperbolic.reversible
+#check V88.Hyperbolic.polar
+#print axioms V88.Hyperbolic.polar
+#check V88.Hyperbolic.difference
+#print axioms V88.Hyperbolic.difference
+#check V88.Hyperbolic.natural
+#print axioms V88.Hyperbolic.natural
+#check V88.Hyperbolic.separate
+#print axioms V88.Hyperbolic.separate
+#check V88.Hyperbolic.realize
+#print axioms V88.Hyperbolic.realize
+#check V88.Hyperbolic.nine
+#print axioms V88.Hyperbolic.nine
+#check V88.Hyperbolic.three
+#print axioms V88.Hyperbolic.three
+#check V88.Hyperbolic.fourier
+#print axioms V88.Hyperbolic.fourier
+#check V88.Hyperbolic.size_code
+#print axioms V88.Hyperbolic.size_code
+#check V88.Hyperbolic.block_rank
+#print axioms V88.Hyperbolic.block_rank
+#check V88.Hyperbolic.block_rank_one
+#print axioms V88.Hyperbolic.block_rank_one
+#check V88.Hyperbolic.loss_mono
+#print axioms V88.Hyperbolic.loss_mono
+#check V88.Hyperbolic.upper_slope
+#print axioms V88.Hyperbolic.upper_slope
+#check V88.Hyperbolic.loss_iff
+#print axioms V88.Hyperbolic.loss_iff

@@ -1634,6 +1634,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand argument in research/v88/codechoice.md relies on the earlier field-extension and equality-of-laws results. At a complex place arbitrary unit phases then give the same expected lower bound by density."
+    },
+    {
+      "id": "QUADRATIC-COPIES-088",
+      "title": "One stabilizer copy returned in a reversible conversion of nine copies to code tensors",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/catalyst.md. Lean Hyperbolic.nine and three give the sitewise permutations and character correction, FourierCode gives the separate Fourier coefficient and size. Identifying all operations on full tensors, normalization and the price consequences remain hand arguments."
+    },
+    {
+      "id": "STABILIZER-GEOMETRY-088",
+      "title": "Common ordinary Gaussian cut value and a single-price correlation theorem for stabilizers",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/stabilizer.md. Every ordinary flat for the geometric value. The overlap bound is for modular flats on number fields or the constructed complex extensions. Infinite-place equality requires individual agreement on unsigned codes."
+    },
+    {
+      "id": "PHASE-PRIME-088",
+      "title": "A strictly separated interaction decides loss at every positive dilation",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/primegap.md for a finite price, normalized scalar rate and the given unnormalized group-basis representative. Lean checks the bicharacter block rank and the strictness implication from nonnegative concave loss and a slope. The slope identification remains by hand."
+    },
+    {
+      "id": "PHASE-FLOOR-088",
+      "title": "Exact minimum geometric value among lifts of a reduced stabilizer state",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/primegap.md and research/v88/stabilizer.md. On the fixed congruence class at one finite place, erase its primary phases to realize the floor. Lower bound requires a compatible dominated minorant."
     }
   ]
 }

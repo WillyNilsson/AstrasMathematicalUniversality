@@ -148,6 +148,19 @@ MODULES = (
     "PlaceBalance",
     "CommonMask",
     "LiftCaps",
+    "FourSquares",
+    "Pairing",
+    "Shear",
+    "Converter",
+    "Polar",
+    "Quadratic",
+    "NaturalCopies",
+    "ExtendPhase",
+    "LocalPhase",
+    "Nine",
+    "FourierCode",
+    "CharRank",
+    "LossScale",
 )
 
 

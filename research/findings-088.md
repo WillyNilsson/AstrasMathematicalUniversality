@@ -278,3 +278,11 @@ Review handoff. [The proof boundary](v88/portchecks.md) gives the Lean component
 [The proof](v88/codeproduct.md) leaves an arbitrary tensor attached to each tile, and uses the product inequality on a small signed boundary to isolate even one infinite place. [The choice of law](v88/codechoice.md) uses compact selection. Arbitrary root phases on a code give a lower bound in expectation, with pointwise equality when the geometric upper bound matches. The complex phase extension for maximal choices also uses the earlier equivariant field-extension theorem.
 
 Review handoff. [The conditional Lean implication and 20,443 checks](v88/capchecks.md) separate the abstract steps from the geometric input. The first limit enlarges the tensor power at a fixed box. The construction might change one infinite-place law. It leaves open whether every original infinite law already attains the upper bounds.
+
+## AJ · A phase interaction and a prime
+
+[The conversion](v88/catalyst.md) gives a reversible identity on stabilizer states. For binary alphabets three copies can become one returned copy and one unsigned code state. Nine copies suffice in general, returning one and producing four code states. The previously known entropy relation is credited there. [Cancellation](v88/stabilizer.md) gives the common geometric value, exact infinite prices when the code is saturated, and a single-geometry correlation estimate.
+
+[The finite-place test](v88/primegap.md) detects strict loss at every positive dilation exactly when a line separates two words in the primary code whose phases interact. At a place where a dominated geometry is available this yields the minimum over integral lifts, attained by erasing the corresponding primary phases. The same interaction on two crossing wires and on two separated wires gives [different outcomes](v88/phasechecks.md).
+
+Review handoff. The reversible coordinate and character arguments in Lean are complemented by separate Fourier, block rank and concavity theorems and 17,379 exact checks. The price consequences remain hand arguments. At a bad prime use only forward integral Fourier maps. Whether individual local prices can differ at intermediate scales despite the common strictness criterion is open here.

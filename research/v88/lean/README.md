@@ -195,3 +195,13 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 |---|---|
 | [CommonMask](V88/CommonMask.lean), [PlaceBalance](V88/PlaceBalance.lean) | Simultaneous energy selection and the isolated infinite-place estimate with the order of the two limits. |
 | [Upgrade](V88/Upgrade.lean), [LiftCaps](V88/LiftCaps.lean) | From assumptions on the finite inequalities and compact family to a common improvement with prescribed caps. |
+
+## AJ · Reversible conversion and the finite prime test
+
+[Reproduction and the boundary of the proof](../phasechecks.md) · [Statement](../catalyst.md)
+
+| Modules | What to check |
+|---|---|
+| [FourSquares](V88/FourSquares.lean), [Pairing](V88/Pairing.lean), [Shear](V88/Shear.lean), [Converter](V88/Converter.lean), [Polar](V88/Polar.lean) | Matrix and module calculations including even moduli. |
+| [Quadratic](V88/Quadratic.lean), [NaturalCopies](V88/NaturalCopies.lean), [ExtendPhase](V88/ExtendPhase.lean), [LocalPhase](V88/LocalPhase.lean), [Nine](V88/Nine.lean) | Reversible site maps and character corrections on one code, including fourth-root phases on a binary alphabet. |
+| [FourierCode](V88/FourierCode.lean), [CharRank](V88/CharRank.lean), [LossScale](V88/LossScale.lean) | Separate Fourier sum, rank and strictness arguments. |
