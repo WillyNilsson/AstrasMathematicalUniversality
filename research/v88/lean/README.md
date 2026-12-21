@@ -226,3 +226,14 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 | [SteepLine](V88/SteepLine.lean), [Greedy](V88/Greedy.lean) | The interpolation point and one greedy set preserving all upper ranks. |
 | [TailCount](V88/TailCount.lean), [Clip](V88/Clip.lean), [Optimal](V88/Optimal.lean) | From arbitrary finite threshold counts to actual maximum weights. |
 | [RequireColumn](V88/RequireColumn.lean), [DeleteContract](V88/DeleteContract.lean) | Pinning a nonzero column and the exact correction on deleting and contracting it. |
+
+## AM · A complete record at one site
+
+[Reproduction and scope](../recordchecks.md) · [Statement](../record.md)
+
+| Modules | What to check |
+|---|---|
+| [RecordTest](V88/RecordTest.lean), [RecordInf](V88/RecordInf.lean) | Finite thresholds, eventual failure, normalized infimum and intercept. |
+| [StackBound](V88/StackBound.lean), [StackTest](V88/StackTest.lean) | Fold arithmetic and the compound implication from finite weighted inequalities. |
+| [RecordFamily](V88/RecordFamily.lean) | Selection on the maximizing geometric fiber. |
+| [RowIdeal](V88/RowIdeal.lean), [BalancedRows](V88/BalancedRows.lean) | Local-global matrix maps and integer blocks preserving the Euclidean cost. |

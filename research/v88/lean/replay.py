@@ -173,6 +173,13 @@ MODULES = (
     "DeleteContract",
     "ReducePowers",
     "ColumnMaps",
+    "RecordTest",
+    "RecordInf",
+    "StackBound",
+    "StackTest",
+    "RecordFamily",
+    "RowIdeal",
+    "BalancedRows",
 )
 
 

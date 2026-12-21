@@ -155,6 +155,13 @@ import V88.RequireColumn
 import V88.DeleteContract
 import V88.ReducePowers
 import V88.ColumnMaps
+import V88.RecordTest
+import V88.RecordInf
+import V88.StackBound
+import V88.StackTest
+import V88.RecordFamily
+import V88.RowIdeal
+import V88.BalancedRows
 import Lean
 
 open Lean Elab Command in
@@ -807,3 +814,39 @@ run_cmd do
 #print axioms V88.Readings.power_shear
 #check V88.Readings.addition
 #print axioms V88.Readings.addition
+#check V88.Records.lower_test
+#print axioms V88.Records.lower_test
+#check V88.Records.breakdown
+#print axioms V88.Records.breakdown
+#check V88.Records.recover
+#print axioms V88.Records.recover
+#check V88.Records.intercept
+#print axioms V88.Records.intercept
+#check V88.Records.error_limit
+#print axioms V88.Records.error_limit
+#check V88.Records.slope
+#print axioms V88.Records.slope
+#check V88.Records.formula
+#print axioms V88.Records.formula
+#check V88.Records.balanced
+#print axioms V88.Records.balanced
+#check V88.Records.small_tail
+#print axioms V88.Records.small_tail
+#check V88.Records.budget
+#print axioms V88.Records.budget
+#check V88.Records.stack_test
+#print axioms V88.Records.stack_test
+#check V88.Records.on_fiber
+#print axioms V88.Records.on_fiber
+#check V88.Records.local_global
+#print axioms V88.Records.local_global
+#check V88.Records.integral_map
+#print axioms V88.Records.integral_map
+#check V88.Records.coefficients
+#print axioms V88.Records.coefficients
+#check V88.Records.euclidean
+#print axioms V88.Records.euclidean
+#check V88.Records.primitive_rows
+#print axioms V88.Records.primitive_rows
+#check V88.Records.smaller_rows
+#print axioms V88.Records.smaller_rows

@@ -1711,6 +1711,41 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand in research/v88/alphabetchecks.md. Three dependent reports on two bits give a lower Smith cost above the allowed ceiling. This refutes the unrestricted independent-set formula, without exhibiting distinct local witnesses."
+    },
+    {
+      "id": "FULL-RECORD-088",
+      "title": "Validity, geometry and margin from a fixed sequence of tensors with known global value",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/record.md and recordproof.md. Lean checks the scalar folding, finite weighted bounds to growth equivalence, limits and failure detection. The realization on tensor comparisons needs review. No validity inferred from the uncorrected margins."
+    },
+    {
+      "id": "RECORD-LAWS-088",
+      "title": "Full-record margins identify local probability laws",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/readall.md. The one sequence on all inputs uses reconstruction.md. A broader family with a coefficient isolated at one place does not need validity. No claim about coupling across distinct places."
+    },
+    {
+      "id": "RECORD-FINITE-088",
+      "title": "Compatible full-record formulation of finite estimates for a prescribed geometry",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/recordfinite.md. Absolute sum, Euclidean and unpinned versions use finite truncations. The comparison with AAC is conditional on the earlier regularization and bidirectional hand proofs."
+    },
+    {
+      "id": "RECORD-FAMILY-088",
+      "title": "The second term of an optimized record response is a constrained margin",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/recordfamily.md. Compact family at one rate. Lean checks the compact threshold on the maximizing geometric fiber. The full fixed-geometry competitor consequence also uses the selection argument in order.md."
+    },
+    {
+      "id": "ROW-MARGIN-088",
+      "title": "A balanced pair detects global integral supply and the local elementary divisors",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/rowtest.md. Require field row containment and positive separation. Lean proves the denominator-ideal argument, four-square coefficients, Euclidean square identity and row-span identities. The spectral and local-length identifications are by hand."
     }
   ]
 }

@@ -302,3 +302,11 @@ Review handoff. Check that the independent copies used to split directions are r
 [Integral maps](v88/readings.md), [a one-report formula](v88/oneletter.md) and [two greedy bounds](v88/levels.md) give the proof. [Deleting and contracting](v88/scorefields.md) removes the extra record in at most twice the rank many anchored calculations. The basis identity and local ring matrices are among [the Lean pieces](v88/alphabetchecks.md). The full price identification is by hand.
 
 Review handoff. The score ceiling is sharp at every prime. At two, measuring two bits and their parity beyond it gives $26/16$ in place of $25/16$ for one normalized test. The next comparison needs to capture the integral relations between reports, since dependence over the residue field loses this effect.
+
+## AM · Recovering a full arithmetic comparison on tensors of known geometry
+
+[The test](v88/record.md) keeps a complete copy of the input at one site. Every global geometry agrees on these arrays and their product inequalities are automatic. A **stronger growth inequality** on the same arrays is nevertheless equivalent to the product inequality on all tensors. In a valid comparison the linear term recovers the global price and a difference of two measurements recovers the full margin.
+
+See [the uniform estimate](v88/recordproof.md), [the same arrays for finite-only AAC and ERH tests](v88/recordfinite.md) and [recovery of all local laws](v88/readall.md). With [a changing optimizer](v88/recordfamily.md), the second term instead gives the best margin among the witnesses maximizing geometry on this input. [The balanced matrix test](v88/rowtest.md) cancels infinite prices and detects integral row supply, even on nonprincipal rings of integers.
+
+Review handoff. [The checks](v88/recordchecks.md) cover the numerical implications of the inequalities in Lean, the local-global row ideal and direct two-site calculations. Check the real and complex folds, the distinction between the two normalizations, and the use of fixed families. Recovering a law from its measurements does not give an existence proof.
