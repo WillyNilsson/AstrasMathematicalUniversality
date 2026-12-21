@@ -1466,6 +1466,20 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand argument in research/v88/lawtower.md. Rational expected absolute-sum input, or labelled criterion on a specified number field. Uses Galois lift, labelled trace, finite diagrams and R2 restriction of operations. No uniqueness of archimedean completion claimed."
+    },
+    {
+      "id": "BINARY-FIELD-088",
+      "title": "Binary extraction over a number field using field-independent geometric extension",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand adaptation of Rodgers R1 Lemmas 5.21–5.26 in research/v88/extractionfield.md. Uses OpenAI ETG Corollary 3.4 and Theorem 4.3. The copying interpolation here uses characteristic zero."
+    },
+    {
+      "id": "NUMBER-LAWS-088",
+      "title": "Preserve prescribed local finite distributions over the starting number field without symmetrizing the input",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/numberlaws.md relying on the binary extraction adaptation, signed recovery, and R2 local selection and restriction. One contraction is chosen for every embedding. One given rate, one global geometry and distributions on coefficient-field prices."
     }
   ]
 }

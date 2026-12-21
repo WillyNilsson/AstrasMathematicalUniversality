@@ -2,6 +2,8 @@
 
 Continuation of [V87](findings-087.md) from [its exact tip](https://github.com/WillyNilsson/AstrasMathematicalUniversality/commit/eb9aaa492c6357fb6b92090fd48bb9f7064f1e00). This is one research round with incremental checkpoints. The question is whether agreement between two arithmetic constructions extends beyond a convenient example. [Checks and handoff](v88/checks.md) · [Lean replay](v88/lean/README.md). No priority claim.
 
+For the foundational comparison, start with [what can actually be shared](v88/synthesis.md). Sections P–AB develop the common geometry, arithmetic estimates and probability laws.
+
 ## A · What one triangle can hide
 
 Imagine six cards, one for each ordered pair of different colors out of three. Keep a complete card at the origin. One observer sees the first color and the other sees the second. V87 priced this experiment with an **extra translated copy** arranged so that two reports meet and identify the whole card.
@@ -212,3 +214,9 @@ Keeping the two wires in the test gives [an exact formula for the arithmetic los
 [For rational coefficients](v88/keptlaws.md), the expected absolute-sum estimate already suffices. The laws satisfying it can be fixed **before** the Frobenius estimate and the archimedean prices are constructed. The signed extraction must be used on one true product, with losses truncated separately for each sample. This is a hand theorem conditional on the cited geometric extraction and selection inputs.
 
 [Through the whole tower of fields](v88/lawtower.md), the original finite laws and a chosen global geometric extension can be kept simultaneously. This is a statement about compatible choices. It supplies no equality between independently chosen global functionals, and does not prove that all homogeneous geometries satisfy the arithmetic estimates.
+
+## AB · Begin with laws chosen on any number field
+
+[The extraction proof over a number field](v88/extractionfield.md) checks which steps of the rational argument use coefficients. OpenAI's any-field geometric extension supplies the needed distance estimate. Interpolation works at rational nodes inside the number field.
+
+[The same finite distributions can be retained](v88/numberlaws.md) even when specified on the original number field before any Galois averaging. The argument chooses one signed contraction for all substitutions and all embeddings simultaneously. Under the cited hand dependencies, the families satisfying the expected absolute-sum estimate, those satisfying the expected Frobenius estimate and the finite marginals of simultaneous comparisons form the same class. This concerns a fixed geometry and a prescribed rate. Individual pointwise suprema need separate treatment.
