@@ -1151,6 +1151,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand rank argument and matching, for arbitrary deletions. The sharp multiplier for the abstract lemma is two over fields with more than two elements and three halves over the binary field. See research/v88/deficit.md."
+    },
+    {
+      "id": "CHAIN-088",
+      "title": "A full-rank endpoint after a chain forces a complete rectangle",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof by two nested image spaces, allowing joint observers and algebraic degeneration in the exact format. See research/v88/chain.md. The full-format proof needs only one complete suffix slice."
+    },
+    {
+      "id": "ROBUST-088",
+      "title": "Relative operator error bounded below by the rectangle deficit",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand real or complex argument using two traces of orthogonal projections. The value in research/v88/chain.md is relative to the particular injective target slice."
+    },
+    {
+      "id": "PATHS-088",
+      "title": "Sharp asymptotic state ceiling for paths with sparse observer lists",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand information argument over all paths selected by the final matrix rank, including word deletions. Separate outputs at adjacent steps are required. See research/v88/paths.md."
+    },
+    {
+      "id": "LIST-RATE-088",
+      "title": "Support sizes necessary for high-rate chains of the six-card tests",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand finite inequality with rational tangent certificate. The geometric mean of the joint lists has base at least 1.23677 in the high-rate limit. The entropy relaxation alone cannot give 1.236771. See research/v88/paths.md."
     }
   ]
 }

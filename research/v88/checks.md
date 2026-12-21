@@ -112,3 +112,15 @@ python3 -B diagnostics/boundary88.py --all-pairs
 * The [boundary checks](../../diagnostics/boundary88.py) use 66,903 cases normally and 2,611,140 with `--all-pairs`. The latter consist of 2,368,440 transitions, 3,629 rectangle choices up to translation and 239,071 binary product dictionaries. There are 1,254 nontrivial equality cases for the binary bound. An initial test expecting equality for the factor two over the binary field failed. The reason and the better factor $3/2$ are in [deficit §3](deficit.md). All three scripts use exact integer arithmetic.
 
 **Review first.** In [the upper bound](puncture.md) take a single common quotient after choosing pivot sets, and check independence across rows before combining lists. In [the sharp example](boundary.md) compare the table at a column and its predecessor. In [the loss-of-rank argument](deficit.md) check the block rank drop, then the matching for each target separately. In [the relation construction](relations.md) check the order of coefficient extraction and the independence of the permutations across labels. The natural next question on the six pairs is whether a chain with only a final invertibility condition has the same obstruction.
+
+## K · Handoff on the final-state problem
+
+```sh
+python3 -B diagnostics/paths88.py --all-pairs
+```
+
+[paths88.py](../../diagnostics/paths88.py) gives 386,481 quick and 688,137 extended checks. It tests necessary subspace conditions over the binary field. For the six pairs with a test endpoint space of dimension three, 21 of 304,045 choices passed the support condition and none passed the line condition as well. A control on two disjoint complete squares has 18 choices passing both tests out of 377,825. This exercises the dimension obstruction with small test spaces, without enumerating all local maps.
+
+The remaining extended checks comprise 2,000 weighted rectangles, 384 path ensembles with up to five steps, 3,881 tangent triangles and two entropy comparisons. The script uses seeds $88000+n$ and $88190$. It evaluates integer powers or exact fractions for all decisions. The entropy tests use $\exp(mH)$ on populations of size $m$. In particular the probe law in [paths §4](paths.md) has the claimed entropy and mutual information separately.
+
+**Review first.** Check [chain §2](chain.md) against the actual overlapping site positions, including the absence of the first column label from the later observers. Then compare the two dimensions in §3, the closed incidence condition in §4 and the projections on two different subspaces in §5. In [paths §§1–3](paths.md), the path distribution is uniform conditional on each required word. There is no assumption of independent inputs. Check the cancellation of the path-conditioned entropies in (2). The absolute error normalization in one argument and the support-size hypothesis in the other cannot be interchanged.

@@ -95,3 +95,11 @@ We now know a sharp limitation of one approach to the extra copy. Imagine a row 
 The full label has dimension $6^n$. [The boundary example](v88/boundary.md) gives explicit permutations where the maximum jumps. [The proof](v88/puncture.md) also controls entire missing columns. [A different bound](v88/deficit.md) allows arbitrary target deletions and counts how often cancellation can replace an ordinary local output.
 
 On the construction side, [the strict improvement over a complete helper](v88/relations.md) extends to regular relations beyond the six cards. It applies when a minimizing helper is away from the origin, the two positions are independent, and both degrees are at least two in an incomplete relation. These are hand proofs with [finite checks](v88/checks.md). The obstruction concerns a single step with a prescribed state space. A longer transformation that needs cancellation only at its **end** might do better.
+
+## K · Does a whole chain get around the one-step obstruction?
+
+[For the exact full label, no](v88/chain.md). Only the **final** state has to be recoverable. Observers at the same site can combine their inputs however they like. A single cut would have to contain two nested spaces. One forces any two active row and column labels to be compatible, while the other forces at least $2^n$ of each. The six pairs have no such rectangle. The argument also covers algebraic limits in this fixed format. For unitary updates the operator error is at least $0.3535$ for one copy, with a lower bound tending to $1/\sqrt2$.
+
+[With a smaller final record](v88/paths.md) the information argument handles ordinary symbols and sparse superpositions, provided reports for different steps are produced separately. If the fraction of target words falls only subexponentially, long chains with small lists still pass at most $3^n$ states up to subexponential factors. Passing nearly $6^n$ states at full rate would require the product of the two observer list sizes to have geometric mean at least $(1.23677-o(1))^n$.
+
+These are hand proofs with [finite checks](v88/checks.md). The principal gap is a method that sacrifices a small fraction of the **rate**, uses dense linear operations and can jointly process neighboring reports. Ruling out an exact transformation alone is insufficient to separate asymptotic prices.
