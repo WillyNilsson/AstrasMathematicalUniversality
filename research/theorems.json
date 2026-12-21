@@ -1382,6 +1382,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "V88 hand implication in research/v88/bidirectional.md. The subsequent spread and simultaneous law use the hand replacement in research/v88/square.md sections 6 and 7. The change of norm from absolute sum to Frobenius has separate external inputs."
+    },
+    {
+      "id": "FREETOMOD-088",
+      "title": "Unbounded height-free divisibility rates imply the dyadic two-error preorder",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/free.md. Fixed rational arrays on a nonempty finite site set. One good subsequence is enough. Thus Eto's (Mod) implies his (Modfree2). The converse for raw preorders is open here."
+    },
+    {
+      "id": "ONERATE-088",
+      "title": "A single accuracy depending on the target detects the full congruence estimate at a placement",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/precision.md. For either absolute sum or Frobenius use c(S)=floor(log2 N(S))+1. One zero-one restriction of a fixed supply at every power suffices for the test. This does not identify this relation with an all-rate preorder."
+    },
+    {
+      "id": "RATEBOUND-088",
+      "title": "Any fixed fractional reduction of the one-rate threshold allows a strict rank reversal",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand example in research/v88/precisionlimit.md. Primitive diagonal matrices and partial permutations work at every power. Includes an explicit 49 versus 48 rank example at one bit per copy."
     }
   ]
 }

@@ -182,3 +182,9 @@ Keeping the two wires in the test gives [an exact formula for the arithmetic los
 [Two equivalences in Lean](v88/groundtests.md) reduce `ObeysLiouville` in the pinned Sernau–Claude source to the ring of integers itself, using **one valuation per distinct prime**. The rates can be different. The reduction needs neither minimality nor homogeneity, and handles valuations with a kernel on the auxiliary algebra. The second version tests ordinary local functionals with no equality constraints on wires.
 
 [The comparison in both directions](v88/bidirectional.md) is a hand theorem. Fix a homogeneous geometry over one number field. The absolute-sum product estimates before and after requiring the exact wire prices are equivalent as systems of inequalities on every input. Both are equivalent to the full weighted AAC condition. The OpenAI Frobenius comparison implies the latter even with the smaller archimedean norm in every weighted test. The individual local supremum and the unlabelled decomposition may still differ.
+
+## X · Which precision is required?
+
+[Height-free divisibility implies the two-error comparison](v88/free.md). One good subsequence of rates tending to infinity is enough. Fix a single block after choosing the desired rates, pay for the exceptional copies and round only at the end. Consequently (Mod) implies Eto's height-free modularity condition.
+
+[For one prescribed spectral point](v88/precision.md), the full absolute-sum or Frobenius congruence estimate at a placement is equivalent to a comparison at **one** precision, the first integer rate above the log-base-two size of the target. Testing a single zero-one image at every power suffices, with a supply fixed before the power varies. No general upgrade from that one precision to all precisions is established. [Primitive diagonal matrices](v88/precisionlimit.md) prove that lowering the threshold by any fixed fraction would lose even matrix rank.
