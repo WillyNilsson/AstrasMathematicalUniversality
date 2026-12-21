@@ -174,3 +174,9 @@ Review [Format.price](lean/V88/FieldPrice.lean), [Format.on_ring](lean/V88/Field
 ## R · The plane construction
 
 Inspect [cold_field](lean/V88/Cold.lean) for the value on the original coefficients. Check how [the reduction](lean/V88/Radon.lean) treats a singleton on the small side of a Radon partition and how [Polygon](lean/V88/Polygon.lean) compares the pullback rate with the AAC compact-set supremum. The set may contain arbitrary interior points. There is no assertion about equality to an externally specified price. The next comparison should specify the arithmetic properties of the input functional.
+
+## S · Prescribed witnesses and arithmetic estimates
+
+Run `python3 -B diagnostics/carries88.py --all-pairs`. The full check has 24,193 cases and the routine check has 1,021. All arithmetic is exact. The ordered expansion independently enumerates signed words through length ten, checks a negative control for dropping the all-$B$ coefficient, and tests both the recovered entries and the precision. The other checks exercise denominators, both integral parts, simultaneous approximation in $\mathbb Q(\sqrt2)$ and a family of matrices with rank lost along different directions at two primes. They do not sample general tensor functionals.
+
+Review [the dependency table](comparison.md) first. Check that the input to binary extraction really has a nonempty exterior, that every retained scalar is charged just once per ordered subset, that both rows in [carries](carries.md) use the same fixed height exponent, and that [reverse](reverse.md) takes a small price **after** the finite set of denominators has been fixed. The same global value must work for all arrays. The supremacy argument estimates every admissible local value before taking the supremum. The next local question is whether stabilization on the original positions suffices for the supremum over prices on the full plane.

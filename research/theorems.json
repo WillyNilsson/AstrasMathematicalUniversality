@@ -1284,6 +1284,41 @@
       "kind": "research",
       "status": "partial",
       "notes": "Joint Lean build from V88.Radon through V88.Cold checks all nonempty finite widths after one fixed calibration, the full ColdPrice and its evaluation rule. No minimality or Liouville assumption, no equality to an arbitrary other choice."
+    },
+    {
+      "id": "RETENTION-088",
+      "title": "Finite simultaneous prime losses from the small-value power estimate",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/retention.md. Regroup by ordered subset before charging sums. The coefficient-2 exponential test uses the same norm as the input estimate."
+    },
+    {
+      "id": "CARRIES-088",
+      "title": "The single-prime absolute-sum power test implies bounded-height modular monotonicity",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/carries.md. At all positive-width placements this gives (A1) implies (Mod). The square refinement also uses Eto Proposition 8.4(b). No converse asserted."
+    },
+    {
+      "id": "EXTRACTION-088",
+      "title": "A fixed homogeneous flat transfers its absolute-sum congruence estimate to Frobenius",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand deduction in research/v88/extraction.md using the binary extraction theorem in Rodgers R1 Lemma 5.26 and the signed construction in R2. Conditional on external inputs."
+    },
+    {
+      "id": "RESIDUAL-088",
+      "title": "The finite-place supremum comparison implies nonnegative total residual on the same number field",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/reverse.md under (1)-(3), including a fixed geometry and arbitrarily small prices. Uses simultaneous archimedean approximation."
+    },
+    {
+      "id": "COMMONINPUT-088",
+      "title": "Comparison of arithmetic estimates for a prescribed rational homogeneous flat",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand synthesis in research/v88/comparison.md. See external dependencies there. Neither uniqueness of witnesses nor equality of local decompositions with whole-plane suprema is asserted."
     }
   ]
 }
