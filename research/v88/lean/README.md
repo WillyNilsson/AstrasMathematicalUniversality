@@ -215,3 +215,14 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 | [ProbeLoss](V88/ProbeLoss.lean) | Diminishing returns and the signed error of computing joint gains separately. |
 | [Multipliers](V88/Multipliers.lean) | The discrete extrusion and cosine recurrence implications. |
 | [Intersections](V88/Intersections.lean) | Projection, alternating sums and the one-sided error bound. |
+
+## AL · Linear reports and scored exterior powers
+
+[Checks and limits of the formal result](../alphabetchecks.md) · [Statement](../alphabet.md)
+
+| Modules | What to check |
+|---|---|
+| [ReducePowers](V88/ReducePowers.lean), [ColumnMaps](V88/ColumnMaps.lean) | Copy and shear as matrices over a ring. |
+| [SteepLine](V88/SteepLine.lean), [Greedy](V88/Greedy.lean) | The interpolation point and one greedy set preserving all upper ranks. |
+| [TailCount](V88/TailCount.lean), [Clip](V88/Clip.lean), [Optimal](V88/Optimal.lean) | From arbitrary finite threshold counts to actual maximum weights. |
+| [RequireColumn](V88/RequireColumn.lean), [DeleteContract](V88/DeleteContract.lean) | Pinning a nonzero column and the exact correction on deleting and contracting it. |

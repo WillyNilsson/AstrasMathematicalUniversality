@@ -146,6 +146,15 @@ import V88.LossScale
 import V88.ProbeLoss
 import V88.Multipliers
 import V88.Intersections
+import V88.SteepLine
+import V88.Greedy
+import V88.TailCount
+import V88.Clip
+import V88.Optimal
+import V88.RequireColumn
+import V88.DeleteContract
+import V88.ReducePowers
+import V88.ColumnMaps
 import Lean
 
 open Lean Elab Command in
@@ -730,3 +739,71 @@ run_cmd do
 #print axioms V88.Profiles.alt_error
 #check V88.Profiles.outward
 #print axioms V88.Profiles.outward
+#check V88.Readings.floor_point
+#print axioms V88.Readings.floor_point
+#check V88.Readings.floor_interp
+#print axioms V88.Readings.floor_interp
+#check V88.Readings.stage
+#print axioms V88.Readings.stage
+#check V88.Readings.inside
+#print axioms V88.Readings.inside
+#check V88.Readings.larger
+#print axioms V88.Readings.larger
+#check V88.Readings.greedy
+#print axioms V88.Readings.greedy
+#check V88.Readings.thresholds
+#print axioms V88.Readings.thresholds
+#check V88.Readings.col_count
+#print axioms V88.Readings.col_count
+#check V88.Readings.rank_at
+#print axioms V88.Readings.rank_at
+#check V88.Readings.peel
+#print axioms V88.Readings.peel
+#check V88.Readings.high_shift
+#print axioms V88.Readings.high_shift
+#check V88.Readings.up_le_aux
+#print axioms V88.Readings.up_le_aux
+#check V88.Readings.up_le
+#print axioms V88.Readings.up_le
+#check V88.Readings.up_eq
+#print axioms V88.Readings.up_eq
+#check V88.Readings.weighted_le
+#print axioms V88.Readings.weighted_le
+#check V88.Readings.clip_eq
+#print axioms V88.Readings.clip_eq
+#check V88.Readings.cutoff
+#print axioms V88.Readings.cutoff
+#check V88.Readings.pivot_sum
+#print axioms V88.Readings.pivot_sum
+#check V88.Readings.best_card
+#print axioms V88.Readings.best_card
+#check V88.Readings.dominates
+#print axioms V88.Readings.dominates
+#check V88.Readings.best_weight
+#print axioms V88.Readings.best_weight
+#check V88.Readings.best_anchored
+#print axioms V88.Readings.best_anchored
+#check V88.Readings.below
+#print axioms V88.Readings.below
+#check V88.Readings.above
+#print axioms V88.Readings.above
+#check V88.Readings.contains
+#print axioms V88.Readings.contains
+#check V88.Readings.pinned
+#print axioms V88.Readings.pinned
+#check V88.Readings.delete_contract
+#print axioms V88.Readings.delete_contract
+#check V88.Readings.reduce
+#print axioms V88.Readings.reduce
+#check V88.Readings.reduce_all
+#print axioms V88.Readings.reduce_all
+#check V88.Readings.in_pairs
+#print axioms V88.Readings.in_pairs
+#check V88.Readings.power_copy
+#print axioms V88.Readings.power_copy
+#check V88.Readings.in_shear
+#print axioms V88.Readings.in_shear
+#check V88.Readings.power_shear
+#print axioms V88.Readings.power_shear
+#check V88.Readings.addition
+#print axioms V88.Readings.addition

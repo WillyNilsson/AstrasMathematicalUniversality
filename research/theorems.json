@@ -1683,6 +1683,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand in research/v88/bothsides.md. For a character table on two groups of positions the loss tends to the oriented separating angle divided by pi times the mean nonzero Smith cost. Equal integrated separation is insufficient at finite scale as in profilechecks.md."
+    },
+    {
+      "id": "ALPHABET-088",
+      "title": "Exact finite-place valuation of a list of linear reports on a common record",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand theorem in research/v88/alphabet.md, readings.md, oneletter.md and levels.md. One calibrated finite price at fixed rate and a score interval bounded by the cyclotomic valuation. Lean checks the integral column maps under the addition identity, steep interpolation arithmetic, greedy ranks and finite optimization. The angular and analytic price arguments remain by hand. Compare SAC 8.5 and 11.11."
+    },
+    {
+      "id": "SCORED-BASES-088",
+      "title": "From finite-place prices to ordinary scored exterior limits in arbitrary rank",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/scorefields.md. Binary measurements use the logistic measure. A deletion and contraction identity needs at most twice the rank many anchored evaluations over the relevant finite field. Lean checks the greedy and pivot identity on linear lists. Real scores may need limits, and rank-one expansion may cost exponentially many entries."
+    },
+    {
+      "id": "CHANGE-PRIME-088",
+      "title": "Recovering one finite alphabet measurement from another projection law",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/scorefields.md. Fix the same matroid and compare integral formulas. The zero-cost part is separated explicitly. A tensor implementation requires a representation of that matroid over the relevant field."
+    },
+    {
+      "id": "READING-CEILING-088",
+      "title": "Sharpness of the binary score ceiling even at two positions",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/alphabetchecks.md. Three dependent reports on two bits give a lower Smith cost above the allowed ceiling. This refutes the unrestricted independent-set formula, without exhibiting distinct local witnesses."
     }
   ]
 }

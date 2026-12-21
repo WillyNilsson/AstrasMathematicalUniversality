@@ -164,6 +164,15 @@ MODULES = (
     "ProbeLoss",
     "Multipliers",
     "Intersections",
+    "SteepLine",
+    "Greedy",
+    "TailCount",
+    "Clip",
+    "Optimal",
+    "RequireColumn",
+    "DeleteContract",
+    "ReducePowers",
+    "ColumnMaps",
 )
 
 

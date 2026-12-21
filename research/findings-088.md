@@ -294,3 +294,11 @@ For two groups of positions, each with its own shared symbol, let a character ta
 [The proof](v88/attachments.md) combines probe comparisons, [angular decomposition](v88/anglesplit.md), [inversion](v88/recoverprofile.md) adapted from OpenAI's SAC Lemma 7.13 and [a reduction of the entire second label](v88/bothsides.md). [Counterexamples and checks](v88/profilechecks.md) separate equality of total separation from equality of price, and equality of group order from equality of the curve. The Lean results concern the finite arguments and the consequences of the recurrence. The identification with actual prices is a hand theorem.
 
 Review handoff. Check that the independent copies used to split directions are removed before treating a single repeated symbol. Check the normalization of the angular integral and the conditions at zero. The next issue is whether an arbitrary list of scores can be measured by one actual finite-place tensor.
+
+## AL · A common formula for weighted linear measurements
+
+[The finite-place formula](v88/alphabet.md) works at a fixed prime and rate with one full record and arbitrary dependent linear reports in a specified score range. The price is the integral of a maximum-weight independent set. At two the measure is exactly the logistic law in OpenAI's ordinary scored exterior powers. At every other prime there is a [two-way series with tail control](v88/scorefields.md). We adapt OpenAI's SAC comparison between successive heights and its use of linear forms, here with an actual finite report alphabet.
+
+[Integral maps](v88/readings.md), [a one-report formula](v88/oneletter.md) and [two greedy bounds](v88/levels.md) give the proof. [Deleting and contracting](v88/scorefields.md) removes the extra record in at most twice the rank many anchored calculations. The basis identity and local ring matrices are among [the Lean pieces](v88/alphabetchecks.md). The full price identification is by hand.
+
+Review handoff. The score ceiling is sharp at every prime. At two, measuring two bits and their parity beyond it gives $26/16$ in place of $25/16$ for one normalized test. The next comparison needs to capture the integral relations between reports, since dependence over the residue field loses this effect.
