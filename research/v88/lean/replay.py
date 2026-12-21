@@ -34,6 +34,11 @@ MODULES = (
     "Integer",
     "Congruence",
     "Threshold",
+    "Slope",
+    "Pairs",
+    "Minimum",
+    "Degree",
+    "Swap",
 )
 
 

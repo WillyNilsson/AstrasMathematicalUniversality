@@ -55,3 +55,14 @@ python3 -B diagnostics/comparison88.py --all-pairs
 [comparison88.py](../../diagnostics/comparison88.py) has 23,503 quick checks and 643,530 extended checks. In the extended run there are 8,608 checks of trace and integral coordinates, 7,401 of projected lifts and obstructing forms, 131,054 of seed coarsening, 2,259 of the two error terms and 363,825 of balanced word counts. The same suite includes controls for subsequent arithmetic tests with 12,004 weighted minors, 3,248 finite normalizations, 2,701 Gauss limits, 46,872 matrix estimates and 65,558 directional checks. Seeds are 8807 and 8808. Arithmetic is exact except for directional integrals, whose tolerances are explicit in the code.
 
 **Review first.** In [the modular proof](modular.md), keep the finite list independent of the test exponent. Check the order of the height and mass choices, the domain of the fallback, the treatment of output indices outside the image of a merge and the distinction between ordinary zero-one images and compositions. Then check §§1–4 of [the block argument](blocks.md) against [the Lean certificate](certificate.md). The latter uses an absolute coefficient sum, adequate with exponential dimension. A reviewer can evaluate this part independently of §5, which uses an external height proof for an additional conditional implication.
+
+## F · Minimum integral test height
+
+```sh
+python3 -B diagnostics/slopes88.py
+python3 -B diagnostics/slopes88.py --all-pairs
+```
+
+The 11,491 quick and 140,285 extended checks are exact. In the extended run there are 829 box-feasibility and negative-control cases, 139,302 checks of factored forms and 154 of the all-reversed example. The coefficient search visits only the boxes selected by the explicit size cutoff. The construction tests reach seven blocks at $M=1,3,10^{12}+39$. The all-reversed control reaches twelve blocks. No search is used as a proof of optimality.
+
+**Review first.** Distinguish fewer than $p$ free blocks from at most $p$. In [the two minima](slopes.md) the second formula has a range restriction. Check the lowest-coefficient argument in §5 independently of the formally proved range. In applications to E, the size of the cheap vectors must be bounded before the required test exponent is chosen.

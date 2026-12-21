@@ -42,3 +42,11 @@ This is the strongest connection so far to the original question. Take two tenso
 [The bounded-block version](v88/blocks.md) also agrees. A related blocking argument appears on pp. 151–153 of the elliptic-curve paper. Here the proof uses two transference theorems from the AAC library. [A Lean certificate](v88/certificate.md) covers the finite step from individual integer tests through products to simultaneous approximation, including the final rounding. It allows blocks of unequal difficulty. The number-field and asymptotic reductions are hand proofs.
 
 This goes beyond comparing numerical predictions on a handful of tensors. Agreement on which prices are allowed still leaves room for more than one price. In particular it does not yet settle the original six-card price or establish that the full arithmetic arguments in the two projects coincide.
+
+## F · A sharp way for hidden information to reappear
+
+[In a small integer model](v88/slopes.md), give twenty blocks the same target $(0,1)$ and the same cheap vector $(10,1)$. Require a test to vanish even when any nine blocks are replaced by arbitrary inputs. The smallest integer test that still detects the target needs a coefficient of size **10 billion**.
+
+Swap the two coordinates of the cheap vector in just half the blocks, leaving the target fixed. Every individual block has the same minimum test size as before. The joint test now needs only **ones, minus ones and zeros**.
+
+Lean proves the two exact formulas for the indicated ranges. [An independent search](../diagnostics/slopes88.py) also catches a false extension of one of them. The example explains why E has to control the way blocks are combined. It concerns a finite family of generators and does not change the asymptotic comparison in E.

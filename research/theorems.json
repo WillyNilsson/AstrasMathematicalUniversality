@@ -1004,6 +1004,20 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "The fixed-site spectral test and block equivalence imply a correspondence of plane functionals with prescribed wire geometry. The suggested consequence for local laws depends on the ACH proof. See research/v88/blocks.md §5."
+    },
+    {
+      "id": "SLOPES-088",
+      "title": "Sharp test coefficient thresholds for products with two consecutive slopes",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean V88.Slope.least proves the exact minimum for any finite layout and 0 ≤ p ≤ number of slots. Different placements of generators have very different thresholds. See research/v88/slopes.md."
+    },
+    {
+      "id": "SWAP-088",
+      "title": "Identical single-block thresholds and exponentially different joint thresholds",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean V88.Slope.swap_least treats reversed count b ≤ max(a,p). An explicit counterexample violates the formula outside this range. The fixed-dimension large-M statement is by hand."
     }
   ]
 }

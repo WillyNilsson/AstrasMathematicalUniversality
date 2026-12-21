@@ -16,6 +16,11 @@ import V88.Lift
 import V88.Integer
 import V88.Congruence
 import V88.Threshold
+import V88.Slope
+import V88.Pairs
+import V88.Minimum
+import V88.Degree
+import V88.Swap
 import Lean
 
 open Lean Elab Command in
@@ -122,3 +127,21 @@ run_cmd do
 #print axioms V88.Block.threshold
 #check V88.Block.reduce
 #print axioms V88.Block.reduce
+#check V88.Slope.divisible
+#print axioms V88.Slope.divisible
+#check V88.Slope.lower
+#print axioms V88.Slope.lower
+#check V88.Slope.mixed
+#print axioms V88.Slope.mixed
+#check V88.Slope.build
+#print axioms V88.Slope.build
+#check V88.Slope.least
+#print axioms V88.Slope.least
+#check V88.Slope.degree
+#print axioms V88.Slope.degree
+#check V88.Slope.coefficient
+#print axioms V88.Slope.coefficient
+#check V88.Slope.swap_lower
+#print axioms V88.Slope.swap_lower
+#check V88.Slope.swap_least
+#print axioms V88.Slope.swap_least

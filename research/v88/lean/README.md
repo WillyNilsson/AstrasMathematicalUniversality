@@ -46,3 +46,11 @@ The following modules use the existing AAC package, in particular both transfere
 | [Integer](V88/Integer.lean) | Ordinary integer lattices and arbitrary exceptional spanning lists. |
 | [Congruence](V88/Congruence.lean) | Integral multilinear assembly, operator bound, obstruction and simultaneous congruence with bounded error. |
 | [Threshold](V88/Threshold.lean) | Variable costs per block and coefficient reduction without changing the error. |
+
+## F · Exact test heights
+
+The [integer examples](../slopes.md) have a separate finite proof.
+
+* [Slope](V88/Slope.lean) and [Pairs](V88/Pairs.lean) give divisibility and construct witnesses on disjoint groups of slots.
+* [Minimum](V88/Minimum.lean) transports the witnesses to arbitrary orderings and proves the least height for consecutive slopes.
+* [Degree](V88/Degree.lean) detects the lowest nonzero coefficient from its complement. [Swap](V88/Swap.lean) gives the other exact minimum when the number of reversed slots is at most the larger of the ordinary slot count and $p$.
