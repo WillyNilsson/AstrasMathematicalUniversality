@@ -1026,6 +1026,87 @@
       "notes": "At all sufficiently large lengths, the minimum normalized excess is O(n^(-1/10)).",
       "module": "Astra.SplitRate",
       "declaration": "Astra.Hamming.ballTwoPowerRate"
+    },
+    {
+      "id": "HAM-SUPP-PARTITION-LIFT",
+      "title": "Lift every color class at once",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The supplied handoff for a partition lift. Two positions selected by the base coloring suffice to prescribe the pair check.",
+      "module": "Astra.Partition",
+      "declaration": "Astra.Hamming.TwoColors.couponLift"
+    },
+    {
+      "id": "HAM-SUPP-PARTITION-COST",
+      "title": "A partition has a class no larger than average",
+      "kind": "research",
+      "status": "verified",
+      "notes": "No equal-size assumption is needed.",
+      "module": "Astra.Partition",
+      "declaration": "Astra.Hamming.TwoColors.small"
+    },
+    {
+      "id": "HAM-SUPP-PARTITION-LOG",
+      "title": "An explicit threshold for the original partition tuning",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The denominator B gives exactly B²/2 labels, each encountered in every exact two-sphere.",
+      "module": "Astra.TunedPartition",
+      "declaration": "Astra.Hamming.tunedPartition"
+    },
+    {
+      "id": "HAM-SUPP-PARTITION-SPLIT",
+      "title": "Partial projections lift to disjoint covers",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For sufficiently large dyadic x and n ≥ 128 x²⁰, every exact two-sphere meets all B²/2 classes with x²(n+1) ≤ (x²+50)B.",
+      "module": "Astra.SplitRate",
+      "declaration": "Astra.Hamming.Split.partition"
+    },
+    {
+      "id": "HAM-SUPP-PARTITION-POWER",
+      "title": "A quantitative exact-distance-two partition theorem",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For all sufficiently large n there are at least V₂(n)/(1+880 n^(-1/10)) colors in every exact two-sphere. Here V₂(n) is the ball volume.",
+      "module": "Astra.PartitionRate",
+      "declaration": "Astra.Hamming.twoPartitionRate"
+    },
+    {
+      "id": "HAM-SUPP-NEST-4169",
+      "title": "A 4096-bit core with 73 additional bits",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Uses an eleven-column, five-bit check and a 74-bit intermediate coloring.",
+      "module": "Astra.SeedRepair",
+      "declaration": "Astra.Hamming.nested4169"
+    },
+    {
+      "id": "HAM-SUPP-NEST-16551",
+      "title": "A 16384-bit core with 167 additional bits",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Uses 21 columns with nine directions over the field of order eight.",
+      "module": "Astra.SeedRepair",
+      "declaration": "Astra.Hamming.nested16551"
+    },
+    {
+      "id": "HAM-SUPP-TEN-PARTITION",
+      "title": "Disjoint exact-two covers within ten percent in the ball normalization",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For every n ≥ 12,914,563,239, all colors appear in every exact two-sphere and 10 V₂(n) ≤ 11 times the number of colors.",
+      "module": "Astra.CarryTable",
+      "declaration": "Astra.Hamming.partitionTenPercent"
+    },
+    {
+      "id": "HAM-SUPP-TEN-CARRY",
+      "title": "An all-length ten-percent guarantee by partially expanding the alphabet",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For every n ≥ 12,914,563,239 both minimum densities are at most 11/10. The partition certificate has 125 bounded intervals followed by 37 with arbitrary dyadic dilation.",
+      "module": "Astra.CarryTable",
+      "declaration": "Astra.Hamming.tenPercentCarry"
     }
   ]
 }

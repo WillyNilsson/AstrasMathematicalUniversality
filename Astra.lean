@@ -39,3 +39,6 @@ public import Astra.RelabelTable
 public import Astra.RecipeLift
 public import Astra.RecipeLimit
 public import Astra.SplitRate
+public import Astra.PartitionRate
+public import Astra.TunedPartition
+public import Astra.CarryTable

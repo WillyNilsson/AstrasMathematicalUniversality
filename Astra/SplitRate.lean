@@ -1,6 +1,7 @@
 module
 
 public import Astra.SplitWidth
+public import Astra.Partition
 
 /-!
 # A power saving at every length for radius two
@@ -19,10 +20,10 @@ variable {n j x z B : ℕ}
 
 namespace Split
 
-theorem witness (big : 128 ≤ x) (sz : x=2^j) (first : Dense x) (last : Dense (4*x^2))
+theorem partition (big : 128 ≤ x) (sz : x=2^j) (first : Dense x) (last : Dense (4*x^2))
     (large : 128*x^20 ≤ n) :
     ∃ B, 0 < B ∧ x^2*(n+1) ≤ (x^2+50)*B ∧
-      ∃ D : Finset (Word n), Exact 2 D ∧ D.card*B^2 ≤ 2*2^n := by
+      PartitionSize n B := by
   let m := prepLength (2*j)-1
   let M := prepBase (2*j)
   have xp : 0 < x := by omega
@@ -43,11 +44,18 @@ theorem witness (big : 128 ≤ x) (sz : x=2^j) (first : Dense x) (last : Dense (
   obtain ⟨w,t,src,fit,en,loss⟩ := colorWidth big first mp small seed large
   obtain ⟨r,h,line,rp,le,side⟩ := finalAlphabet big last mt en
   have pos : 0 < M := by unfold M prepBase;positivity
-  refine ⟨M*r,by positivity,?_,src.lift (recursiveColors (2*j)).1 line le fit⟩
+  refine ⟨M*r,by positivity,?_,(seedSize (recursiveColors (2*j)).2).byLines src line le fit⟩
   have gain : (x^2+45)*(x^2+1) ≤ x^2*(x^2+50) := by nlinarith
   apply Nat.le_of_mul_le_mul_left _ (show 0 < x^2 by positivity)
   linarith only [Nat.mul_le_mul_left (x^2) loss,Nat.mul_le_mul_left ((x^2+45)*M) side,
     Nat.mul_le_mul_right (M*r) gain]
+
+theorem witness (big : 128 ≤ x) (sz : x=2^j) (first : Dense x) (last : Dense (4*x^2))
+    (large : 128*x^20 ≤ n) :
+    ∃ B, 0 < B ∧ x^2*(n+1) ≤ (x^2+50)*B ∧
+      ∃ D : Finset (Word n), Exact 2 D ∧ D.card*B^2 ≤ 2*2^n := by
+  obtain ⟨B,pos,h,proof⟩ := partition big sz first last large
+  exact ⟨B,pos,h,proof.small⟩
 
 theorem prices (big : 128 ≤ x) (np : 0 < n) (pos : 0 < B) (hi : x^2*(n+1) ≤ (x^2+50)*B)
     (code : ∃ D : Finset (Word n), Exact 2 D ∧ D.card*B^2 ≤ 2*2^n) :
