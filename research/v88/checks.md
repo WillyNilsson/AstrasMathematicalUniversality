@@ -77,3 +77,16 @@ python3 -B diagnostics/gauss88.py --all-pairs
 [gauss88.py](../../diagnostics/gauss88.py) has 3,903 quick checks and 122,209 extended checks. In the extended run there are 8,000 checks of weighted elimination using exact rational arithmetic and seed 8811. The procedure must return either valid coefficients or a strict separating row, also for singular inputs and bounds equal to zero. The 2,228 interpolation checks include the collapse of distinct monomials on the units of small residue fields and recovery using a transcendental residue. The 111,981 remaining cases include six-card counts through length six, paired weights, the sign counterexample and the trace multiplier. No numerical tolerances are used.
 
 **Review first.** Distinguish the zero seminorm in [finite](finite.md) from the house in [ground](ground.md). For [the greatest lift](characters.md) check the order of quantifiers. The same extension has to approximate two suprema, so optimization separately for each tensor would not suffice. For [the original reports](visible.md) the two prices must agree on constant classes before adding any readable weights. [The Lean statement](lean/V88/Labels.lean) imposes this explicitly. A high-priority remaining question is whether a common set of prices determines the same simultaneous arithmetic bounds or even a preferred law.
+
+## H · Direct arithmetic comparison and signed reconstruction
+
+```sh
+python3 -B diagnostics/digits88.py --all-pairs
+python3 -B diagnostics/operator88.py --all-pairs
+```
+
+[digits88.py](../../diagnostics/digits88.py) has 4,156 quick and 39,509 extended checks, with seeds 8812 and 8813. Extended counts are 4,776 on signed masks, 3,924 on two-stage matrix reconstruction including residuals, 29,404 on aggregation and visible splits, and 1,405 on output maps and power costs. The tests use exact integers and fractions. For $m$ test vectors the squared signing cutoff uses $4(69/100)\lfloor\log_2(8m)\rfloor\le4\log(8m)$. Each search fails after 128 unsuccessful trials. Its outcome is independent evidence only.
+
+[operator88.py](../../diagnostics/operator88.py) has 19,029 quick and 326,278 extended checks with seed 8809. Extended counts are 7,141 product-norm, 89,760 marginal-type and 229,377 ordering checks. Rational exponents are cleared by powers. In the last group the increasing order is a negative control for the required decreasing order.
+
+**Review first.** Trace the strict inequality in [digits §3](digits.md), then the dimension loss in [square §§3–4](square.md). Check the modified norm on the full array including repeated samples. In [the spreading proof](square.md), test every use of a mass split and the two different constants. Finally check that [the simultaneous selection](combined.md) uses a common spread and the same local price within a product. For an independent route to the ordinary Frobenius bound see [blocks §5](blocks.md). That route alone gives no proof of the strengthened estimate here.

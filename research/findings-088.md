@@ -58,3 +58,20 @@ Lean proves the two exact formulas for the indicated ranges. [An independent sea
 [For the original six cards](v88/visible.md), all lifts of a **fixed** price agree, even with arbitrary coefficients of prescribed sizes. The origin knows the whole card. It can select repeated trials by how often each card appeared. The result extends to products of factors readable at different sites. Lean checks both the general argument and its application to the actual six-card layout. Changing one sign in an array without a full label can change the price.
 
 [Globally](v88/ground.md), Lean checks that enlarging the number field preserves and reflects AAC comparisons. It also proves that a prescribed minimal witness extends to a minimal witness with the same norm and every old value unchanged. These results rule out two possible sources of disagreement. They do not prove a unique starting price on constants or identify the probability laws selected by the two constructions.
+
+## H · Combining a step from each proof
+
+This round gives a concrete test of the idea behind the project. OpenAI's elliptic-curve manuscript uses [random signed binary digits on pp. 153–154](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf#page=153). AAC proves a geometric copying theorem with a charge for the sum of coefficient sizes. Can the two steps be used together?
+
+[The proposed hand proof](v88/square.md) uses [signed maps](v88/digits.md) to control the sum of **squares**. At a critical point the cost of restoring all the allowed tests is proportional to the logarithm of the input dimension. The word construction in the AAC proof makes that cost disappear. A visible label then pays half the old copying charge.
+
+[The consequence](v88/combined.md) is a single choice of probability laws at the primes satisfying the usual Frobenius estimate and a sharper bound on the same measurements. The table shows upper bounds for the sum of losses on the six cards at a right angle, divided by the common scale. Each uses the **original** placement as its test.
+
+| Calculation | Bound, rounded up |
+|---|---:|
+| Unrestricted Frobenius estimate | 0.895880 |
+| [Original AAC coefficient sum and directional copying](v88/arithmetic.md) | 0.591639 |
+| [Squared coefficients and directional copying](v88/combined.md) | 0.295820 |
+| Same proof in at least one orientation, common to all scales | 0.181924 |
+
+These differences across primes are a separate quantity from the price in B. The sharper result assumes a minimal starting witness. [The original-mass argument](v88/operator.md) needs only homogeneity and the original Liouville property. The new chain of deductions merits independent review. It is not a verified theorem in the registry.

@@ -1067,6 +1067,41 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88.Value.visible_le, reports and six in Lean. Two lifts must agree on constant classes. The admissibility inequalities alone do not imply this hypothesis. See research/v88/visible.md."
+    },
+    {
+      "id": "SPREAD-088",
+      "title": "Direct AAC comparison with the original coefficient sum and simultaneous laws",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument for a fixed homogeneous AAC witness obeying Liouville. See research/v88/arithmetic.md for field extensions, directional and matrix cases."
+    },
+    {
+      "id": "OPERATOR-088",
+      "title": "A weighted multilinear estimate for every placed array",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof using products of marginal type blocks and a common spread. See research/v88/operator.md. With the original mass this charge can exceed Frobenius."
+    },
+    {
+      "id": "DIGITS-088",
+      "title": "Signed image decomposition with simultaneous control including the residual",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand adaptation of random signed binary digits, with comparison to the OpenAI manuscript. The archimedean norm bound applies to each signed image. See research/v88/digits.md."
+    },
+    {
+      "id": "SQUARE-088",
+      "title": "Squared coefficient mass through the word and spreading arguments",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof proposed for minimal AAC witnesses. The product-formula coefficient and label coefficient differ by a factor two. See research/v88/square.md, particularly the output restoration and word limits."
+    },
+    {
+      "id": "COMBINED-088",
+      "title": "A single family of local laws with the squared-entry estimates",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand implication of SQUARE-088. The claimed six-card bound measures total finite-place loss and leaves the original global price undetermined. See research/v88/combined.md."
     }
   ]
 }

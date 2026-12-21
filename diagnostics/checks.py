@@ -51,6 +51,8 @@ from diagnostics.limits88 import check_limits88
 from diagnostics.comparison88 import check_comparison88
 from diagnostics.slopes88 import check_slopes88
 from diagnostics.gauss88 import check_gauss88
+from diagnostics.operator88 import check_operator88
+from diagnostics.digits88 import check_digits88
 
 
 def run():
@@ -72,4 +74,4 @@ def run():
         check87(), check_derivative87(), check_geometry(), check_sampling(), check_planar(),
         check_transfer(), check_regions(), check_visibility(), check_seam(), check_curvature(),
         check88(), check_crossing88(), check_linear88(), check_group88(), check_limits88(),
-        check_comparison88(), check_slopes88(), check_gauss88()]
+        check_comparison88(), check_slopes88(), check_gauss88(), check_operator88(), check_digits88()]
