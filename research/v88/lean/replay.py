@@ -1,0 +1,140 @@
+#!/usr/bin/env python3
+"""Replay V88 on top of the complete V87 build, in a fresh directory."""
+
+import argparse
+from contextlib import contextmanager
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parents[1] / "v87" / "lean"))
+from check import ABC, LOCAL, OPENAI, get_sources, run, HERE as PREVIOUS
+
+MODULES = ("One", "Relay", "Six")
+
+
+@contextmanager
+def workdir(output):
+    if output is None:
+        with tempfile.TemporaryDirectory(prefix="v88-") as tmp:
+            yield Path(tmp)
+    else:
+        folder = output.resolve()
+        folder.mkdir(parents=True, exist_ok=False)
+        yield folder
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("abc", type=Path, help="Checkout of lsernau/abc-lean at " + ABC)
+    parser.add_argument(
+        "--openai",
+        type=Path,
+        help="Read the pinned files from this local "
+        "openai/math checkout instead of downloading them from the pinned commit",
+    )
+    parser.add_argument(
+        "--roots",
+        action="store_true",
+        help="Also build and trace the upstream abc and RH proofs. This may take hours.",
+    )
+    parser.add_argument("--output", type=Path, help="Keep outputs at this NEW directory")
+    args = parser.parse_args()
+    abc = args.abc.resolve()
+    git = ["git", "-C", abc]
+    if subprocess.check_output(git + ["rev-parse", "HEAD"], text=True).strip() != ABC:
+        raise RuntimeError("Unexpected abc-lean commit")
+    if subprocess.check_output(git + ["status", "--porcelain", "--untracked-files=normal"]):
+        raise RuntimeError("Use a clean abc-lean checkout")
+    env = os.environ.copy()
+    env.pop("LEAN_PATH", None)
+    env.setdefault("LEAN_NUM_THREADS", "2")
+    if os.name == "posix":
+        import resource
+
+        soft, hard = resource.getrlimit(resource.RLIMIT_STACK)
+        target = 64 * 1024**2
+        if hard != resource.RLIM_INFINITY:
+            target = min(target, hard)
+        if soft != resource.RLIM_INFINITY and soft < target:
+            resource.setrlimit(resource.RLIMIT_STACK, (target, hard))
+    run(
+        abc,
+        env,
+        "lake",
+        "build",
+        "New.ModP.Family.Entropy",
+        "New.Lift.FiltrationCone.LocalPairing",
+        "New.Lift.Height.Lipschitz",
+        "New.Model.Adelic.Main",
+        "New.Model.Gaussian.Layout.Sums",
+    )
+    if args.roots:
+        run(abc, env, "lake", "build", "Theorems.Abc", "Theorems.Riemann")
+    # Use the compiler resolved for abc-lean, not the enclosing workspace.
+    prefix = Path(
+        subprocess.check_output(
+            ["lake", "env", "lean", "--print-prefix"], text=True, cwd=abc, env=env
+        ).strip()
+    )
+    lean = prefix / "bin" / "lean"
+    checker = prefix / "bin" / "leanchecker"
+    env["PATH"] = str(lean.parent) + os.pathsep + env["PATH"]
+    version = subprocess.check_output([lean, "--version"], env=env, text=True)
+    if "version 4.36.0," not in version:
+        raise RuntimeError(version)
+    print(version.strip(), flush=True)
+    base_path = subprocess.check_output(
+        ["lake", "env", "printenv", "LEAN_PATH"], cwd=abc, env=env, text=True
+    ).strip()
+    if set(p.stem for p in (PREVIOUS / "V87").glob("*.lean")) != set(LOCAL):
+        raise RuntimeError("Module list is out of sync")
+    if set(p.stem for p in (HERE / "V88").glob("*.lean")) != set(MODULES):
+        raise RuntimeError("V88 module list is out of sync")
+    with workdir(args.output) as folder:
+        get_sources(folder, args.openai)
+        (folder / "V87").mkdir()
+        for mod in LOCAL:
+            shutil.copyfile(PREVIOUS / f"V87/{mod}.lean", folder / f"V87/{mod}.lean")
+        shutil.copy2(PREVIOUS / "Audit.lean", folder)
+        env["LEAN_PATH"] = str(folder) + os.pathsep + base_path
+        # leanchecker treats a target as a namespace prefix. Replay each
+        # parent (notably Tensor.Layout) before any children are compiled,
+        # so the invocation always sees exactly one target.
+        for _, name in OPENAI:
+            run(folder, env, lean, "-o", Path(name).with_suffix(".olean"), name)
+            run(folder, env, checker, "-v", name[:-5].replace("/", "."))
+        for mod in LOCAL:
+            run(
+                folder,
+                env,
+                lean,
+                "-DwarningAsError=true",
+                "-o",
+                f"V87/{mod}.olean",
+                f"V87/{mod}.lean",
+            )
+        run(folder, env, lean, "-DwarningAsError=true", "Audit.lean")
+        # No local module name is a prefix of another.
+        for mod in LOCAL:
+            run(folder, env, checker, "-v", "V87." + mod)
+        if args.roots:
+            run(folder, env, lean, "-DwarningAsError=true", PREVIOUS / "Roots.lean")
+        (folder / "V88").mkdir()
+        for mod in MODULES:
+            name = Path("V88") / (mod + ".lean")
+            shutil.copyfile(HERE / name, folder / name)
+            run(folder, env, lean, "-DwarningAsError=true", "-o", name.with_suffix(".olean"), name)
+        shutil.copy2(HERE / "Audit88.lean", folder)
+        run(folder, env, lean, "-DwarningAsError=true", "Audit88.lean")
+        for mod in MODULES:
+            run(folder, env, checker, "-v", "V88." + mod)
+    print("V87 and V88 proof replay completed")
+
+
+if __name__ == "__main__":
+    main()

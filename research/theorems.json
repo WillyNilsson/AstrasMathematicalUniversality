@@ -892,6 +892,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand proof under additive planar placement. Equality, Hadamard and weighted incidence tests, with an enumeration through eight states. See research/v87/curvature.md."
+    },
+    {
+      "id": "PLACEMENT-088",
+      "title": "One choice of sites matches all balanced coupled reports with one translated copy",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.One.one_placement in the external V87/V88 Lean build. Unrestricted repositioning on one triangle. See research/v88/directions.md."
+    },
+    {
+      "id": "FOUR-088",
+      "title": "Four prescribed Euclidean directions in every normed plane and a five-direction obstruction",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof by area, quartic counterexample, two-card test and error bounds in research/v88/directions.md. General norms only."
+    },
+    {
+      "id": "RELAY-088",
+      "title": "Temporary full copy upper bound for the original two reports",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Relay.upper, upperAAC and right_angle in the joint build. Strict upper bound for the original six pairs on the Euclidean unit right triangle. See research/v88/relay.md."
+    },
+    {
+      "id": "MINRELAY-088",
+      "title": "Optimizing the full-copy and separate-report construction in a normed plane",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof by replacing a polygon with a single segment. Restricted optimum only. See research/v88/relay.md."
     }
   ]
 }
