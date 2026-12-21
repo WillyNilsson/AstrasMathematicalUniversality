@@ -591,6 +591,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-085.md."
+    },
+    {
+      "id": "HIERARCHY-086",
+      "title": "Sharp observation alphabet and time reversal hierarchies",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Draft for review. Assumptions and limitations in research/findings-086.md."
     }
   ]
 }
