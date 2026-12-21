@@ -2,7 +2,7 @@
 
 Continuation of [V87](findings-087.md) from [its exact tip](https://github.com/WillyNilsson/AstrasMathematicalUniversality/commit/eb9aaa492c6357fb6b92090fd48bb9f7064f1e00). This is one research round with incremental checkpoints. The question is whether agreement between two arithmetic constructions extends beyond a convenient example. [Checks and handoff](v88/checks.md) · [Lean replay](v88/lean/README.md). No priority claim.
 
-For the foundational comparison, start with [what can actually be shared](v88/synthesis.md). Sections P–AB develop the common geometry, arithmetic estimates and probability laws.
+For the foundational comparison, start with [what can actually be shared](v88/synthesis.md). Sections P–AC develop the common geometry, arithmetic estimates and probability laws.
 
 ## A · What one triangle can hide
 
@@ -220,3 +220,11 @@ Keeping the two wires in the test gives [an exact formula for the arithmetic los
 [The extraction proof over a number field](v88/extractionfield.md) checks which steps of the rational argument use coefficients. OpenAI's any-field geometric extension supplies the needed distance estimate. Interpolation works at rational nodes inside the number field.
 
 [The same finite distributions can be retained](v88/numberlaws.md) even when specified on the original number field before any Galois averaging. The argument chooses one signed contraction for all substitutions and all embeddings simultaneously. Under the cited hand dependencies, the families satisfying the expected absolute-sum estimate, those satisfying the expected Frobenius estimate and the finite marginals of simultaneous comparisons form the same class. This concerns a fixed geometry and a prescribed rate. Individual pointwise suprema need separate treatment.
+
+## AC · Start with a complete law, including real and complex places
+
+[Each individual real price has a complex extension, unique up to conjugation](v88/complexlift.md). Two real evaluations recover the pair of possible complex values. There is only one possible exchange of the pair on all inputs together.
+
+[Uniform operation bounds survive the field extension](v88/archoperation.md) for a calibrated price with a matching geometric extension. A matrix and its list of entries have different norms at infinity. Putting the trace indices on the output keeps the operator norm in the calculation.
+
+[Given a complete comparison on one field](v88/allplaces.md) and a specified geometric extension, the comparison has exactly one extension with the required symmetry and restriction by local-degree mixtures. This time even the original archimedean distributions are fixed. These hand results do not assert that the missing archimedean laws in AA are uniquely determined by finite ones.

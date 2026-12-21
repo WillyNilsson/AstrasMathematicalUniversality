@@ -232,3 +232,9 @@ Review [completion §4](completion.md) for what is held fixed in the minimax ste
 Run `python3 -B diagnostics/conjugates88.py --all-pairs` for 460 cases (nine routinely). These use $\mathbb Q(i,\sqrt2)$ with two complex places. The 360 stacks enumerate all signed survival outcomes with exact probabilities and compare the normalized second moment at both embeddings against an independent trace formula. In the 100 controls, $1+b\sqrt2$ and $1$ prefer opposite relative signs at the two places. Separate optimal signs could not be used for a single field array.
 
 Review the use of the any-field geometric theorem in [extractionfield §3](extractionfield.md) and check that all masks sent to the signed stage are binary. In [numberlaws §3](numberlaws.md) normalization is performed on the vectors for the second-moment proof alone. A next issue is whether even the new archimedean distributions are determined once all finite marginals are fixed, or only constrained by inequalities.
+
+## AC · Keep the archimedean laws too
+
+Run `python3 -B diagnostics/arch88.py --all-pairs` for 1,824 cases (30 routinely). They cover 500 exact complex operator tests with real trace tags, 1,024 two-value recoveries, 200 choices of scalars at split real embeddings and 100 examples distinguishing Euclidean coefficient norm from operator norm. These checks do not evaluate an unknown archimedean price.
+
+Review the selection on each finite site set in [complexlift §2](complexlift.md), then the two-evaluation formula. In [archoperation §4](archoperation.md) the tags at input sites also belong to the output, and a real operation on a complex input needs the extension property proved in complexlift. In [allplaces §2](allplaces.md), the almost sure conclusion uses a countable dense list and the movement bound. For the next comparison one can ask how much of a law is visible if only expectations on all tensors are given.

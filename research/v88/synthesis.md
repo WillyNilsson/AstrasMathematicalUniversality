@@ -1,6 +1,6 @@
 # V88 · What can actually be shared?
 
-**Reader's guide through AB.** The foundational question is whether two different arithmetic arguments merely use similar language or can run on the same underlying data. The strongest comparison here fixes an entire family of distributions, including how one local price evaluates many tensors together. The proofs of that comparison are by hand, under explicit external dependencies. A separate [Lean track](lean/README.md) checks parts of the interface using the original definitions.
+**Reader's guide through AC.** The foundational question is whether two different arithmetic arguments merely use similar language or can run on the same underlying data. The strongest comparison here fixes an entire family of distributions, including how one local price evaluates many tensors together. The proofs of that comparison are by hand, under explicit external dependencies. A separate [Lean track](lean/README.md) checks parts of the interface using the original definitions.
 
 ## 1 · Three levels of agreement
 
@@ -11,6 +11,8 @@ Think of an array with its indices held at different points in the plane. The gl
 | A homogeneous, curved AAC geodesic functional | After one calibration, [an actual OpenAI geometric price in Lean](cold.md) on the fraction field, with prescribed direct sums on all finite supports. | A geometric price alone does not assert an arithmetic estimate. |
 | A homogeneous global geometry $H$ over one number field | [Two-way comparison](bidirectional.md) of the pinned AAC Liouville condition and the absolute-sum system of finite-place inequalities. [Arithmetic comparison](comparison.md) identifies when one prescribed geometry supplies both inputs. | No uniqueness of global geometries. No equality asserted between individual optimizers and their pointwise supremum. |
 | $H$, a rate $\lambda$ and a family of finite-place probabilities on whole-plane prices | [A completion criterion](completion.md), [rational proof](keptlaws.md), [field transfer](lawtower.md) and [number-field variant](numberlaws.md). Under their hypotheses, the entire chosen family meeting the expected absolute-sum estimate can be retained in a simultaneous adelic comparison. | This is a hand theorem. It does not prescribe unrelated choices made at other rates, nor a joint coupling of samples at different primes. |
+
+With **all** the ground laws already prescribed, the [comparison over larger fields](allplaces.md) has a unique extension subject to the given geometric extension, equivariance and the local-degree mixture. The archimedean step uses [a real-to-complex extension](complexlift.md) and [the operation estimate](archoperation.md). This is separate from the existence of an archimedean completion starting with only the finite laws.
 
 Here “pinned AAC” refers to the [source revision](lean/README.md), not to a revision of any external statement. The finite-place probabilities are on coefficient-field functions. An AAC local function on an auxiliary algebra supplies such a function by restriction. The estimate must hold **in expectation for the prescribed probabilities**. An arbitrary single local price has no such guarantee.
 
