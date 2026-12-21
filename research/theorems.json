@@ -1445,6 +1445,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand corollary in research/v88/orbitmass.md. At split primes the finite observable is uniform on the possible conjugate geometries. No symmetry breaking example or converse is asserted."
+    },
+    {
+      "id": "COMPLETE-LAWS-088",
+      "title": "A labelled infinite residual criterion for completing a prescribed family of finite-place laws",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/completion.md using Rodgers R2 regularization, selection and completion. One number field, one rate and specified finite laws. Includes the finite-place operation bound."
+    },
+    {
+      "id": "KEEP-LAWS-088",
+      "title": "The expected rational absolute-sum comparison upgrades to the adelic comparison retaining every finite marginal",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/keptlaws.md using Rodgers R1 binary extraction, R2 conditional shifts and signed recovery. Keep the same homogeneous geometry and given finite probabilities on coefficient-field prices. Does not equate independent optimizer choices."
+    },
+    {
+      "id": "LAW-TOWER-088",
+      "title": "The prescribed finite laws can be kept simultaneously throughout a system of number fields",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/lawtower.md. Rational expected absolute-sum input, or labelled criterion on a specified number field. Uses Galois lift, labelled trace, finite diagrams and R2 restriction of operations. No uniqueness of archimedean completion claimed."
     }
   ]
 }

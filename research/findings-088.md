@@ -204,3 +204,11 @@ Keeping the two wires in the test gives [an exact formula for the arithmetic los
 [An entire given family of finite-place laws](v88/fieldlaws.md) satisfying the expected product comparison lifts to a unique family invariant under the stabilizer of the chosen geometry. Restricting with the relative local weights returns the original laws. The arithmetic inequality itself forces the weights. This does not identify independent choices of laws.
 
 [At completely split primes](v88/orbitmass.md) a sample detects a uniformly distributed choice among the conjugate geometries. Thus determinism away from finitely many places would force uniqueness of extension of the global geometry. This is a conditional obstruction. We have no example with several conjugate geometries. These are hand proofs using the local change of coefficients and the trace mechanism.
+
+## AA · Keep the finite laws while adding the infinite places
+
+[The exact completion criterion](v88/completion.md) tests the residual at infinity with the shared labels retained and the original finite laws evaluated at large spatial dilations. It uses the uniform operation comparison and the direct-sum gain on labels.
+
+[For rational coefficients](v88/keptlaws.md), the expected absolute-sum estimate already suffices. The laws satisfying it can be fixed **before** the Frobenius estimate and the archimedean prices are constructed. The signed extraction must be used on one true product, with losses truncated separately for each sample. This is a hand theorem conditional on the cited geometric extraction and selection inputs.
+
+[Through the whole tower of fields](v88/lawtower.md), the original finite laws and a chosen global geometric extension can be kept simultaneously. This is a statement about compatible choices. It supplies no equality between independently chosen global functionals, and does not prove that all homogeneous geometries satisfy the arithmetic estimates.
