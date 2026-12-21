@@ -205,3 +205,13 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 | [FourSquares](V88/FourSquares.lean), [Pairing](V88/Pairing.lean), [Shear](V88/Shear.lean), [Converter](V88/Converter.lean), [Polar](V88/Polar.lean) | Matrix and module calculations including even moduli. |
 | [Quadratic](V88/Quadratic.lean), [NaturalCopies](V88/NaturalCopies.lean), [ExtendPhase](V88/ExtendPhase.lean), [LocalPhase](V88/LocalPhase.lean), [Nine](V88/Nine.lean) | Reversible site maps and character corrections on one code, including fourth-root phases on a binary alphabet. |
 | [FourierCode](V88/FourierCode.lean), [CharRank](V88/CharRank.lean), [LossScale](V88/LossScale.lean) | Separate Fourier sum, rank and strictness arguments. |
+
+## AK · Character tables on two sets of sites
+
+[Checks and limits of the formal result](../profilechecks.md) · [Statement](../twoletters.md)
+
+| Modules | What to check |
+|---|---|
+| [ProbeLoss](V88/ProbeLoss.lean) | Diminishing returns and the signed error of computing joint gains separately. |
+| [Multipliers](V88/Multipliers.lean) | The discrete extrusion and cosine recurrence implications. |
+| [Intersections](V88/Intersections.lean) | Projection, alternating sums and the one-sided error bound. |

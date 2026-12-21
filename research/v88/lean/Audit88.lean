@@ -143,6 +143,9 @@ import V88.Nine
 import V88.FourierCode
 import V88.CharRank
 import V88.LossScale
+import V88.ProbeLoss
+import V88.Multipliers
+import V88.Intersections
 import Lean
 
 open Lean Elab Command in
@@ -697,3 +700,33 @@ run_cmd do
 #print axioms V88.Hyperbolic.upper_slope
 #check V88.Hyperbolic.loss_iff
 #print axioms V88.Hyperbolic.loss_iff
+#check V88.Profiles.swap
+#print axioms V88.Profiles.swap
+#check V88.Profiles.overlap_nonneg
+#print axioms V88.Profiles.overlap_nonneg
+#check V88.Profiles.stronger_right
+#print axioms V88.Profiles.stronger_right
+#check V88.Profiles.stronger
+#print axioms V88.Profiles.stronger
+#check V88.Profiles.nearer
+#print axioms V88.Profiles.nearer
+#check V88.Profiles.combine
+#print axioms V88.Profiles.combine
+#check V88.Profiles.step
+#print axioms V88.Profiles.step
+#check V88.Profiles.error_nonneg
+#print axioms V88.Profiles.error_nonneg
+#check V88.Profiles.compare
+#print axioms V88.Profiles.compare
+#check V88.Profiles.multipliers
+#print axioms V88.Profiles.multipliers
+#check V88.Profiles.extrusion
+#print axioms V88.Profiles.extrusion
+#check V88.Profiles.split
+#print axioms V88.Profiles.split
+#check V88.Profiles.inclusion
+#print axioms V88.Profiles.inclusion
+#check V88.Profiles.alt_error
+#print axioms V88.Profiles.alt_error
+#check V88.Profiles.outward
+#print axioms V88.Profiles.outward

@@ -1662,6 +1662,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand in research/v88/primegap.md and research/v88/stabilizer.md. On the fixed congruence class at one finite place, erase its primary phases to realize the floor. Lower bound requires a compatible dominated minorant."
+    },
+    {
+      "id": "TWO-LETTERS-088",
+      "title": "Local finite prices of a bicharacter on two finite lists at every scale",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/twoletters.md, attachments.md, anglesplit.md, recoverprofile.md and bothsides.md. One whole-plane price before domination. Lean checks the comparison of list errors under diminishing returns, an extrusion implication, the multiplier recurrence implication and an outward projection identity. SAC 7.13 supplies the inversion method. The identification with actual tensor prices is by hand."
+    },
+    {
+      "id": "TWO-EXTERIOR-088",
+      "title": "Two-way comparison with the two-score rank-one ordinary exterior limit",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/exteriorbridge.md. One finite price over 2, any ordinary spectral plane. Lean checks the finite alternating identity and its error bound. Uses the two-letter hand theorem and ATG Appendix B."
+    },
+    {
+      "id": "TWO-LOSS-088",
+      "title": "Angular formula for the limiting large-scale defect",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/bothsides.md. For a character table on two groups of positions the loss tends to the oriented separating angle divided by pi times the mean nonzero Smith cost. Equal integrated separation is insufficient at finite scale as in profilechecks.md."
     }
   ]
 }

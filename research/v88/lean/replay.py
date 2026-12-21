@@ -161,6 +161,9 @@ MODULES = (
     "FourierCode",
     "CharRank",
     "LossScale",
+    "ProbeLoss",
+    "Multipliers",
+    "Intersections",
 )
 
 

@@ -286,3 +286,11 @@ Review handoff. [The conditional Lean implication and 20,443 checks](v88/capchec
 [The finite-place test](v88/primegap.md) detects strict loss at every positive dilation exactly when a line separates two words in the primary code whose phases interact. At a place where a dominated geometry is available this yields the minimum over integral lifts, attained by erasing the corresponding primary phases. The same interaction on two crossing wires and on two separated wires gives [different outcomes](v88/phasechecks.md).
 
 Review handoff. The reversible coordinate and character arguments in Lean are complemented by separate Fourier, block rank and concavity theorems and 17,379 exact checks. The price consequences remain hand arguments. At a bad prime use only forward integral Fourier maps. Whether individual local prices can differ at intermediate scales despite the common strictness criterion is open here.
+
+## AK · An exact finite-place value at every scale
+
+For two groups of positions, each with its own shared symbol, let a character table supply the phases. [The price formula](v88/twoletters.md) fixes the whole finite-place value from the matrix and the amount of separation in each direction. It works before domination. In the binary case over two, [ordinary scored exterior powers](v88/exteriorbridge.md) recover that interaction, with a finite-length bound, even on an unrelated spectral plane. Conversely the interaction determines the two-score rank-one exterior limits.
+
+[The proof](v88/attachments.md) combines probe comparisons, [angular decomposition](v88/anglesplit.md), [inversion](v88/recoverprofile.md) adapted from OpenAI's SAC Lemma 7.13 and [a reduction of the entire second label](v88/bothsides.md). [Counterexamples and checks](v88/profilechecks.md) separate equality of total separation from equality of price, and equality of group order from equality of the curve. The Lean results concern the finite arguments and the consequences of the recurrence. The identification with actual prices is a hand theorem.
+
+Review handoff. Check that the independent copies used to split directions are removed before treating a single repeated symbol. Check the normalization of the angular integral and the conditions at zero. The next issue is whether an arbitrary list of scores can be measured by one actual finite-place tensor.
