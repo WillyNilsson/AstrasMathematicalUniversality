@@ -254,3 +254,11 @@ Review handoff. The [Lean proof](v88/lean/V88/Saturation.lean) checks the genera
 [The geometric idea](v88/transverse.md) is to move two terminals very far away, subtract the vertical wire cost and keep track of the other direction. The entries of a sequence of auxiliary operators have common invariant subspaces. Their dimensions force a concavity inequality. [An explicit second proof](v88/fusion.md) works with binary forms for the special example.
 
 Review handoff. [The exact boundary of the Lean proof](v88/fusionchecks.md) lists the five price estimates still derived by hand and the [65,658 finite controls](../diagnostics/fusion88.py). Check the horizontal contraction order, the shared vertical label before reordering, and taking the distance limit at fixed degree. The key next question is which extra constraint on these operators could force more than the nonnegative concave recurrence.
+
+## AG · A stronger square test by changing the direction
+
+[The oblique estimate](v88/oblique.md) gives **at least $1+\sqrt5$ bits** on every binary lift. For every fixed larger alphabet it gives a strict improvement over the single-cut guarantee. The improvement shrinks with the alphabet. The proof picks up the part of the horizontal cost still visible in the distant cut by changing the direction of that cut.
+
+[One operator construction](v88/tower.md) uses words avoiding one adjacent pair. [Another](v88/obliquechecks.md) builds consecutive spaces directly, with injective maps for appending any letter. The [conditional Lean conclusion](v88/lean/V88/TowerBound.lean) now starts at the integer array and uses the resulting dimensions. Turning preflat operations into the five price estimates remains a hand argument. The separate [15,487 exact controls](../diagnostics/oblique88.py) include checks of the common relation on ternary vertical spaces.
+
+Review handoff. Check the signs in the two movements and the cost of copying a vertical label to both horizontal terminals. The scalar recurrence has a sharp equality example, with no known realizing preflat. To reach the full four bits we need another constraint beyond that recurrence.

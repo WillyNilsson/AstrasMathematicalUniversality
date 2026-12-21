@@ -109,6 +109,17 @@ import V88.WordQuotient
 import V88.FarTerminals
 import V88.BlockSum
 import V88.SquareTest
+import V88.Escape
+import V88.Rays
+import V88.TiltedLimit
+import V88.Angles
+import V88.AppendLetter
+import V88.RelationBlock
+import V88.NextBlock
+import V88.FullAction
+import V88.Frames
+import V88.Normalize
+import V88.TowerBound
 import Lean
 
 open Lean Elab Command in
@@ -547,3 +558,49 @@ run_cmd do
 #print axioms V88.Fusion.weighted
 #check V88.Fusion.crossing_bound
 #print axioms V88.Fusion.crossing_bound
+#check V88.Fusion.escape
+#print axioms V88.Fusion.escape
+#check V88.Fusion.projection_gain
+#print axioms V88.Fusion.projection_gain
+#check V88.Fusion.ray
+#print axioms V88.Fusion.ray
+#check V88.Fusion.transit_limit
+#print axioms V88.Fusion.transit_limit
+#check V88.Fusion.one_block
+#print axioms V88.Fusion.one_block
+#check V88.Fusion.limiting
+#print axioms V88.Fusion.limiting
+#check V88.Fusion.oblique
+#print axioms V88.Fusion.oblique
+#check V88.Fusion.binary_square
+#print axioms V88.Fusion.binary_square
+#check V88.Dual.letter_injective
+#print axioms V88.Dual.letter_injective
+#check V88.Dual.dims
+#print axioms V88.Dual.dims
+#check V88.Dual.cancels_of_right_inverse
+#print axioms V88.Dual.cancels_of_right_inverse
+#check V88.Dual.lower_block
+#print axioms V88.Dual.lower_block
+#check V88.Dual.project_gate
+#print axioms V88.Dual.project_gate
+#check V88.Dual.next_links
+#print axioms V88.Dual.next_links
+#check V88.Dual.append_onto
+#print axioms V88.Dual.append_onto
+#check V88.Dual.quotient_onto
+#print axioms V88.Dual.quotient_onto
+#check V88.Dual.advance_dims
+#print axioms V88.Dual.advance_dims
+#check V88.Dual.recurrence
+#print axioms V88.Dual.recurrence
+#check V88.Dual.normalized
+#print axioms V88.Dual.normalized
+#check V88.Dual.integral_iteration
+#print axioms V88.Dual.integral_iteration
+#check V88.Dual.grows
+#print axioms V88.Dual.grows
+#check V88.Dual.tower_bound
+#print axioms V88.Dual.tower_bound
+#check V88.Dual.square_lower
+#print axioms V88.Dual.square_lower

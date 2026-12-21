@@ -164,3 +164,14 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 | [DualBlocks](V88/DualBlocks.lean), [WordQuotient](V88/WordQuotient.lean) | Common relation from adjugates over a ring, nonsingularity at every depth and the finite-dimensional kernel and quotient in the binary case. |
 | [Concave](V88/Concave.lean), [FarTerminals](V88/FarTerminals.lean) | Nonnegative concave sequence, equality case and separate limits at each degree. |
 | [BlockSum](V88/BlockSum.lean), [SquareTest](V88/SquareTest.lean) | Infer the weighted average from the binomial inequalities and give a conditional bound from the five finite estimates. |
+
+## AG · Arbitrary alphabets and tilted directions
+
+[Proof boundary and index conventions](../obliquechecks.md) · [Main statement](../oblique.md)
+
+| Modules | What to check |
+|---|---|
+| [AppendLetter](V88/AppendLetter.lean), [RelationBlock](V88/RelationBlock.lean), [NextBlock](V88/NextBlock.lean) | Injections, common relation subspace and induced action. |
+| [FullAction](V88/FullAction.lean), [Frames](V88/Frames.lean), [Normalize](V88/Normalize.lean) | Full ranks, the entire sequence and normalization from an integral lift. |
+| [Escape](V88/Escape.lean), [Rays](V88/Rays.lean), [TiltedLimit](V88/TiltedLimit.lean), [Angles](V88/Angles.lean) | Nonnegative recurrence, movement along a ray, real price tests, optimized lower bound. |
+| [TowerBound](V88/TowerBound.lean) | From identity reduction **and the five price tests** to $1+\sqrt5$ bits. |

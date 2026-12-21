@@ -1564,6 +1564,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "See research/v88/binarydual.md and fusionchecks.md. Dual.contract and Dual.nonsingular cover consecutive matrices and the integral adjugate iteration. Fusion.exact_at proves the polynomial exact sequence. Fusion.crossing_bound is conditional on five finite estimates. Tensor realization by hand. Improves the two-point estimate in Eto v2 for this case. No solution of the full square question."
+    },
+    {
+      "id": "ADJACENT-TOWER-088",
+      "title": "Common triangular blocks for all consecutive inverse and vertical transpose steps",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 AG, tower.md and obliquechecks.md. Lean proves integral_iteration, arbitrary dimensional spaces with injective letters, lower block and quotient formulas, full ranks and recurrence. Identification with the explicit word model is a hand proof."
+    },
+    {
+      "id": "OBLIQUE-SQUARE-088",
+      "title": "Improved preflat lower bound for all integral lifts of crossing wires",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 AG, oblique.md. For vertical alphabet d the share is (d−sqrt(d²−4))/(2d). Equal binary alphabets give at least 1+sqrt(5) bits at the unit square. V88.Dual.square_lower proves the conditional estimate from five ray tests. Realizing those tests by preflat geometry remains a hand argument. Maximality is open."
     }
   ]
 }

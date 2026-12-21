@@ -127,6 +127,17 @@ MODULES = (
     "FarTerminals",
     "BlockSum",
     "SquareTest",
+    "Escape",
+    "Rays",
+    "TiltedLimit",
+    "Angles",
+    "AppendLetter",
+    "RelationBlock",
+    "NextBlock",
+    "FullAction",
+    "Frames",
+    "Normalize",
+    "TowerBound",
 )
 
 
