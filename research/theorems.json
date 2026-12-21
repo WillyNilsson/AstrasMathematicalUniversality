@@ -1543,6 +1543,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Conditional hand argument in research/v88/saturation.md using numberlaws.md. Refers to the pinned finite laws of a prescribed homogeneous geometry with feasibility. The unpinned space is a different optimization. Finite controls in diagnostics/envelope88.py are abstract examples only."
+    },
+    {
+      "id": "TRANSVERSE-088",
+      "title": "Two remote vertical terminals allow a weighted lower bound from simultaneous triangular blocks",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand proof in research/v88/transverse.md for rational preflats. Horizontal reordering is paid for by copying the vertical word label. The upper cost of the auxiliary operation and the word tests are hypotheses in Fusion.crossing_bound."
+    },
+    {
+      "id": "W2-FUSION-088",
+      "title": "A sequence of binary forms gives at least three bits on the exceptional square W2",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand application in research/v88/fusion.md. Fusion.upper and Fusion.lower verify the intertwining identities in the V88 audit. Fusion.extremal identifies what equality at three would force. No claim of four bits."
+    },
+    {
+      "id": "BINARY-CROSSING-088",
+      "title": "Every binary lift of the two crossing wires has at least three bits for any rational preflat",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/binarydual.md and fusionchecks.md. Dual.contract and Dual.nonsingular cover consecutive matrices and the integral adjugate iteration. Fusion.exact_at proves the polynomial exact sequence. Fusion.crossing_bound is conditional on five finite estimates. Tensor realization by hand. Improves the two-point estimate in Eto v2 for this case. No solution of the full square question."
     }
   ]
 }

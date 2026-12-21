@@ -118,6 +118,15 @@ MODULES = (
     "Orthant",
     "Thresholds",
     "Saturation",
+    "BinaryForms",
+    "Degrees",
+    "Intertwine",
+    "Concave",
+    "DualBlocks",
+    "WordQuotient",
+    "FarTerminals",
+    "BlockSum",
+    "SquareTest",
 )
 
 

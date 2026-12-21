@@ -100,6 +100,15 @@ import V88.Fiber
 import V88.Orthant
 import V88.Thresholds
 import V88.Saturation
+import V88.BinaryForms
+import V88.Degrees
+import V88.Intertwine
+import V88.Concave
+import V88.DualBlocks
+import V88.WordQuotient
+import V88.FarTerminals
+import V88.BlockSum
+import V88.SquareTest
 import Lean
 
 open Lean Elab Command in
@@ -508,3 +517,33 @@ run_cmd do
 #print axioms V88.Selection.simultaneous
 #check V88.Selection.threshold_iff
 #print axioms V88.Selection.threshold_iff
+#check V88.Fusion.split
+#print axioms V88.Fusion.split
+#check V88.Fusion.entry_small
+#print axioms V88.Fusion.entry_small
+#check V88.Fusion.slice_coeff
+#print axioms V88.Fusion.slice_coeff
+#check V88.Fusion.upper
+#print axioms V88.Fusion.upper
+#check V88.Fusion.lower
+#print axioms V88.Fusion.lower
+#check V88.Fusion.half
+#print axioms V88.Fusion.half
+#check V88.Fusion.three_bits
+#print axioms V88.Fusion.three_bits
+#check V88.Fusion.extremal
+#print axioms V88.Fusion.extremal
+#check V88.Dual.reductions
+#print axioms V88.Dual.reductions
+#check V88.Dual.nonsingular
+#print axioms V88.Dual.nonsingular
+#check V88.Dual.contract
+#print axioms V88.Dual.contract
+#check V88.Fusion.exact_at
+#print axioms V88.Fusion.exact_at
+#check V88.Fusion.gain
+#print axioms V88.Fusion.gain
+#check V88.Fusion.weighted
+#print axioms V88.Fusion.weighted
+#check V88.Fusion.crossing_bound
+#print axioms V88.Fusion.crossing_bound

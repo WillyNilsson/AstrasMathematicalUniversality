@@ -153,3 +153,14 @@ The statement and proof guide are in [price.md](../price.md). This part uses no 
 | [Orthant](V88/Orthant.lean) | Use density of normalized integer multiplicities, compact projection and separation from the positive orthant. |
 | [Thresholds](V88/Thresholds.lean) | Allow arbitrary index sets and finite truncations that charge a growing set of places. |
 | [Saturation](V88/Saturation.lean) | Prove the exact threshold criterion of [saturation](../saturation.md) for a compact space with continuous truncated scores, common mixing, additivity and monotonicity of the truncation. The instantiation with probabilities on arithmetic prices is by hand. |
+
+## The binary square
+
+See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. This is a separate theorem about the weaker geometric axioms underlying the two arithmetic methods.
+
+| Modules | What to check |
+|---|---|
+| [BinaryForms](V88/BinaryForms.lean), [Degrees](V88/Degrees.lean), [Intertwine](V88/Intertwine.lean) | Matrix action on binary forms, invariant subspace and quotient in the explicit example. |
+| [DualBlocks](V88/DualBlocks.lean), [WordQuotient](V88/WordQuotient.lean) | Common relation from adjugates over a ring, nonsingularity at every depth and the finite-dimensional kernel and quotient in the binary case. |
+| [Concave](V88/Concave.lean), [FarTerminals](V88/FarTerminals.lean) | Nonnegative concave sequence, equality case and separate limits at each degree. |
+| [BlockSum](V88/BlockSum.lean), [SquareTest](V88/SquareTest.lean) | Infer the weighted average from the binomial inequalities and give a conditional bound from the five finite estimates. |
