@@ -1340,6 +1340,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "V88 hand theorem in research/v88/separation.md with the same extraction hypothesis. One-sided comparison with a pointwise supremum has a uniform linear witness when it fails. No computability or uniqueness is asserted."
+    },
+    {
+      "id": "MINORANTS-088",
+      "title": "Additive maximizers for the regularized and fixed-position local costs",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/minorants.md, tracking the own widths of labels in the regularization and selection argument of Rodgers. Whole-plane maximality with prescribed widths is a separate condition."
+    },
+    {
+      "id": "AXES-088",
+      "title": "Two crossing wires determine existence and stabilization of local prices on the plane",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/anchors.md, using integral crossing, AAC convexity and ETG Theorem 5.3 on the residue field. For a prescribed geometric functional and nontrivial finite place. Neither a simultaneous product inequality nor equality with the original finite-position cost is asserted."
+    },
+    {
+      "id": "PINLOSS-088",
+      "title": "A finite family of congruence tests at each size measures the exact whole-plane price loss in the limit",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/pinderivative.md, including the small-parameter slope, a two-wire congruence formula and a test equivalent to ERH (4.3)-(4.4) for a prescribed geometry on the original field. Requires evaluations of the geometry. No effective convergence rate or simultaneous maximizer is claimed."
     }
   ]
 }
