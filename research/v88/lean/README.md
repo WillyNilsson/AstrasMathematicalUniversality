@@ -34,3 +34,15 @@ Optionally supply `--openai ../math` with the V87 pinned OpenAI files available 
 ## Partial checks for the six-pair improvement
 
 [Detector](V88/Detector.lean) proves the signed indicator identity over the integers and its uniqueness rule for arbitrary finite words and a subgroup. [Gain](V88/Gain.lean) proves the bounds on the relay and the saving. `conditional_bound` takes the explicit sparse price inequality as a hypothesis. Neither module claims a formal derivation of the asymptotic price inequality.
+
+## E · A finite comparison certificate
+
+The following modules use the existing AAC package, in particular both transference theorems from `Lib.GeometryOfNumbers.Transference`. See [the certificate](../certificate.md) for all assumptions, including the integer-span cover of exceptional products. These modules concern finite integer vectors. The conversion of general number-field comparisons into these inputs remains a hand argument.
+
+| Module | What to check |
+|---|---|
+| [Amplify](V88/Amplify.lean) | Minimal nonzero tuples admit perturbations by cheap spans. A nonzero integer forces a product lower bound. |
+| [Lift](V88/Lift.lean) | Project the group modulo the cheap subspace and transfer short dual tests to short lifts. |
+| [Integer](V88/Integer.lean) | Ordinary integer lattices and arbitrary exceptional spanning lists. |
+| [Congruence](V88/Congruence.lean) | Integral multilinear assembly, operator bound, obstruction and simultaneous congruence with bounded error. |
+| [Threshold](V88/Threshold.lean) | Variable costs per block and coefficient reduction without changing the error. |

@@ -44,3 +44,14 @@ python3 -B diagnostics/limits88.py
 The 34,275 quick and 738,080 extended [linear checks](../../diagnostics/linear88.py) use integer matrices, deterministic sampling with seed 8802 and rational log enclosures. The extended run covers 551,880 determinant and sign cases, 119,743 unique-cell, covering and relabeling cases, 66,449 expansion and omission cases, and eight cost comparisons. The [group checks](../../diagnostics/group88.py) count 3,022 quick and 201,174 extended cases including full unique-cell comparisons through length 12 in the extended run and exact weight bounds through length 24. At length 12 all 27 shifts shared the same 3,686 surviving differences out of 4,096. The [4,688 list checks](../../diagnostics/limits88.py) cover 328 spanning two-coordinate dictionaries over the binary field, four support and square tests, and 4,356 ordered pairs of binary polynomial subspaces. No Monte Carlo estimate of the tensor price is used.
 
 **Review first.** Follow the shift label at every site and check that it is available when a permutation depends on it. Track the first covering index at the center to avoid cancellation in finite characteristic. Then check the charge for sharing the expansion index across the cut corner. The two small Lean modules check the determinant and the last numerical implication. Filling in the conversion between them remains a separate formalization task.
+
+## E · Comparison tests and integer amplification
+
+```sh
+python3 -B diagnostics/comparison88.py
+python3 -B diagnostics/comparison88.py --all-pairs
+```
+
+[comparison88.py](../../diagnostics/comparison88.py) has 23,503 quick checks and 643,530 extended checks. In the extended run there are 8,608 checks of trace and integral coordinates, 7,401 of projected lifts and obstructing forms, 131,054 of seed coarsening, 2,259 of the two error terms and 363,825 of balanced word counts. The same suite includes controls for subsequent arithmetic tests with 12,004 weighted minors, 3,248 finite normalizations, 2,701 Gauss limits, 46,872 matrix estimates and 65,558 directional checks. Seeds are 8807 and 8808. Arithmetic is exact except for directional integrals, whose tolerances are explicit in the code.
+
+**Review first.** In [the modular proof](modular.md), keep the finite list independent of the test exponent. Check the order of the height and mass choices, the domain of the fallback, the treatment of output indices outside the image of a merge and the distinction between ordinary zero-one images and compositions. Then check §§1–4 of [the block argument](blocks.md) against [the Lean certificate](certificate.md). The latter uses an absolute coefficient sum, adequate with exponential dimension. A reviewer can evaluate this part independently of §5, which uses an external height proof for an additional conditional implication.

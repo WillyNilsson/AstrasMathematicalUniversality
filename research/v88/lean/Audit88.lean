@@ -11,6 +11,11 @@ import V88.Metric
 import V88.Fixed
 import V88.Detector
 import V88.Gain
+import V88.Amplify
+import V88.Lift
+import V88.Integer
+import V88.Congruence
+import V88.Threshold
 import Lean
 
 open Lean Elab Command in
@@ -91,3 +96,29 @@ run_cmd do
 #print axioms V88.Gain.saving_lower
 #check V88.Gain.conditional_bound
 #print axioms V88.Gain.conditional_bound
+#check V88.Block.witness
+#print axioms V88.Block.witness
+#check V88.Block.perturb
+#print axioms V88.Block.perturb
+#check V88.Block.amplify
+#print axioms V88.Block.amplify
+#check V88.Block.lift_span
+#print axioms V88.Block.lift_span
+#check V88.Block.obstruction
+#print axioms V88.Block.obstruction
+#check V88.Block.self_dual
+#print axioms V88.Block.self_dual
+#check V88.Block.dual_test
+#print axioms V88.Block.dual_test
+#check V88.Block.integer
+#print axioms V88.Block.integer
+#check V88.Block.pull_cast
+#print axioms V88.Block.pull_cast
+#check V88.Block.cost_bound
+#print axioms V88.Block.cost_bound
+#check V88.Block.approximate
+#print axioms V88.Block.approximate
+#check V88.Block.threshold
+#print axioms V88.Block.threshold
+#check V88.Block.reduce
+#print axioms V88.Block.reduce

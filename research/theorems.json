@@ -976,6 +976,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand proofs for three restricted models in research/v88/limits.md, with binary examples. These do not bind general tensor prices."
+    },
+    {
+      "id": "MODULAR-088",
+      "title": "Small forms, modular comparison and weighted spectral tests",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand equivalence for integral representatives over a number field in research/v88/modular.md. The raw AAC comparison includes a fixed positive-cost copy. The statement covers every fixed integer radix and finite field extensions of number fields."
+    },
+    {
+      "id": "BLOCKS-088",
+      "title": "A single seed coarsening and zero-one maps for the bounded-block comparison",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand argument in research/v88/blocks.md. The elliptic RH manuscript already contains a different bounded-block argument. V88.Block.approximate verifies the finite integer amplification and congruence step, with the asymptotic realization still by hand."
+    },
+    {
+      "id": "INTEGER-088",
+      "title": "An integer certificate for arbitrary families of exceptional blocks",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Block.obstruction, approximate, threshold and reduce in the separate Lean comparison audit. Explicit hypotheses and a two-block counterexample in research/v88/certificate.md."
+    },
+    {
+      "id": "MINIMAL-088",
+      "title": "Order correspondence for calibrated modular planes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "The fixed-site spectral test and block equivalence imply a correspondence of plane functionals with prescribed wire geometry. The suggested consequence for local laws depends on the ACH proof. See research/v88/blocks.md §5."
     }
   ]
 }

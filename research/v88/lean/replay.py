@@ -29,6 +29,11 @@ MODULES = (
     "Fixed",
     "Detector",
     "Gain",
+    "Amplify",
+    "Lift",
+    "Integer",
+    "Congruence",
+    "Threshold",
 )
 
 
