@@ -1746,6 +1746,34 @@
       "kind": "research",
       "status": "partial",
       "notes": "Hand in research/v88/rowtest.md. Require field row containment and positive separation. Lean proves the denominator-ideal argument, four-square coefficients, Euclidean square identity and row-span identities. The spectral and local-length identifications are by hand."
+    },
+    {
+      "id": "REPORTLAW-088",
+      "title": "Co-located cyclotomic reports have an exact minimum cost for supplying any further linear report",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/charged.md and chargedproof.md. Hand classification for nonnegative scores at a finite place. V88.Charges checks the threshold algebra, the quotient and the row criterion in character coordinates. The cyclotomic change of basis is by hand."
+    },
+    {
+      "id": "WORDINDEX-088",
+      "title": "Global measurement of the rank integral and the mean minimum excess over a threshold",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "research/v88/chargedglobal.md. Co-located measurements at nontrivial valuations. Full span in the displayed index formula. Balanced tests use a field with one place over the prime. The comparison for separate sites quantifies over placements."
+    },
+    {
+      "id": "CARRYDEPTH-088",
+      "title": "A divided quadratic on selected digit inputs cannot be represented below degree twice the modulus",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/chargedcarry.md. V88.Carry.degree_barrier proves the strict lower bound and V88.Carry.saving the comparison with the mixed cost for every prime and positive depth. Replayed in the separate V88 workspace. Upper degree and the application to minors are hand arguments."
+    },
+    {
+      "id": "MIXEDMINORS-088",
+      "title": "Charged character tables disagree strictly at every positive distance with the matrix obtained by reducing the binomial coefficients",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/chargedminors.md and chargedgap.md. Hand construction for each prime and depth, using the Lean degree separator, actual integer determinants and strict convexity. A statement about a change of valued input, not disagreement among calibrated prices on the same input."
     }
   ]
 }

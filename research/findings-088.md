@@ -310,3 +310,11 @@ Review handoff. The score ceiling is sharp at every prime. At two, measuring two
 See [the uniform estimate](v88/recordproof.md), [the same arrays for finite-only AAC and ERH tests](v88/recordfinite.md) and [recovery of all local laws](v88/readall.md). With [a changing optimizer](v88/recordfamily.md), the second term instead gives the best margin among the witnesses maximizing geometry on this input. [The balanced matrix test](v88/rowtest.md) cancels infinite prices and detects integral row supply, even on nonprincipal rings of integers.
 
 Review handoff. [The checks](v88/recordchecks.md) cover the numerical implications of the inequalities in Lean, the local-global row ideal and direct two-site calculations. Check the real and complex folds, the distinction between the two normalizations, and the use of fixed families. Recovering a law from its measurements does not give an existence proof.
+
+## AN · What integral reports remember beyond rank
+
+At one receiver [the exact rule](v88/charged.md) uses the maximum below the threshold and adds excesses above it. The least cost of a word in the given forms classifies all integral linear output operations. The rule has a [balanced global test](v88/chargedglobal.md) and a [complete price calculation](v88/chargedminors.md) at every distance.
+
+[A carry in a quadratic expression](v88/chargedcarry.md) separates the integer calculation from the one with binomial coefficients reduced modulo the prime. At every prime and depth $s$ the degree required on the selected inputs is $2p^s$, while the divided quadratic has mixed cost $2+s(p-1)$ in the indicated units. [A six-bit calculation](v88/chargedgap.md) has identical total determinant orders 374 and different sums of the first 36 orders, 149 versus 150. It gives a strict price gap at every positive distance between the two arithmetic inputs.
+
+Review handoff. [The checks](v88/chargedchecks.md) include a Lean proof of the degree lower bound for all primes and depths, conditional row and order calculations and direct integral tests. The complete comparison of prices remains a hand argument. The number of variables grows with depth, and the two matrices use different coefficient rings.

@@ -162,6 +162,16 @@ import V88.StackTest
 import V88.RecordFamily
 import V88.RowIdeal
 import V88.BalancedRows
+import V88.JoinScore
+import V88.BestScore
+import V88.WordRows
+import V88.ScoreQuotient
+import V88.DigitCost
+import V88.CarryDigit
+import V88.CarryMoments
+import V88.CarryProduct
+import V88.CarrySeparate
+import V88.CarryDepth
 import Lean
 
 open Lean Elab Command in
@@ -850,3 +860,51 @@ run_cmd do
 #print axioms V88.Records.primitive_rows
 #check V88.Records.smaller_rows
 #print axioms V88.Records.smaller_rows
+#check V88.Charges.affordable
+#print axioms V88.Charges.affordable
+#check V88.Charges.excess
+#print axioms V88.Charges.excess
+#check V88.Charges.law
+#print axioms V88.Charges.law
+#check V88.Charges.greatest
+#print axioms V88.Charges.greatest
+#check V88.Charges.realizes
+#print axioms V88.Charges.realizes
+#check V88.Charges.normal
+#print axioms V88.Charges.normal
+#check V88.Charges.accepted
+#print axioms V88.Charges.accepted
+#check V88.Charges.comparison
+#print axioms V88.Charges.comparison
+#check V88.Charges.low_iff
+#print axioms V88.Charges.low_iff
+#check V88.Charges.quotient
+#print axioms V88.Charges.quotient
+#check V88.Charges.digits_law
+#print axioms V88.Charges.digits_law
+#check V88.Charges.no_shortcut
+#print axioms V88.Charges.no_shortcut
+#check V88.Charges.index_zero
+#print axioms V88.Charges.index_zero
+#check V88.Carry.selected
+#print axioms V88.Carry.selected
+#check V88.Carry.vanishes
+#print axioms V88.Carry.vanishes
+#check V88.Carry.leading
+#print axioms V88.Carry.leading
+#check V88.Carry.measure
+#print axioms V88.Carry.measure
+#check V88.Carry.below
+#print axioms V88.Carry.below
+#check V88.Carry.diagonal
+#print axioms V88.Carry.diagonal
+#check V88.Carry.kills
+#print axioms V88.Carry.kills
+#check V88.Carry.detects
+#print axioms V88.Carry.detects
+#check V88.Carry.no_short_polynomial
+#print axioms V88.Carry.no_short_polynomial
+#check V88.Carry.degree_barrier
+#print axioms V88.Carry.degree_barrier
+#check V88.Carry.saving
+#print axioms V88.Carry.saving

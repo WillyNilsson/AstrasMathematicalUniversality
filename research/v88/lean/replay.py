@@ -180,6 +180,16 @@ MODULES = (
     "RecordFamily",
     "RowIdeal",
     "BalancedRows",
+    "JoinScore",
+    "BestScore",
+    "WordRows",
+    "ScoreQuotient",
+    "DigitCost",
+    "CarryDigit",
+    "CarryMoments",
+    "CarryProduct",
+    "CarrySeparate",
+    "CarryDepth",
 )
 
 
