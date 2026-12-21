@@ -1578,6 +1578,34 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 AG, oblique.md. For vertical alphabet d the share is (d−sqrt(d²−4))/(2d). Equal binary alphabets give at least 1+sqrt(5) bits at the unit square. V88.Dual.square_lower proves the conditional estimate from five ray tests. Realizing those tests by preflat geometry remains a hand argument. Maximality is open."
+    },
+    {
+      "id": "MODULAR-MINORANT-088",
+      "title": "One calibrated arithmetic minorant on all field inputs",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 AH. V88.Radial.minorant packages AAC compactness, minimality and Liouville with the Lean field-price comparison. Translation to the array residual inequality in boundaryprice.md remains a hand argument."
+    },
+    {
+      "id": "DUAL-PORTS-088",
+      "title": "Simultaneous directional decoders for abelian group tiles with dual checks",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 AH, dualgrid.md. Cyclic prime-power digits, with one reversal for all directions, give a boundary forced by its incoming digits in every chamber. Lean checks the split, abstract scheduling and flux cancellation, not the full network."
+    },
+    {
+      "id": "INDIVIDUAL-ERRORS-088",
+      "title": "Two-error stability of signed abelian codes at one prescribed modular price on the plane",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 AH, individual.md, tilebound.md and boundaryprice.md. Hand proof under the field and minimum comparisons and the cited geometric inputs. Frequency cutoffs from coefficient-circle estimates, with ideal and number-field variants. No assertion for an arbitrary geometric functional."
+    },
+    {
+      "id": "CODE-COSINE-088",
+      "title": "Sharp correlation inequality for abelian codes at every modular price and one complex extension",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 AH, cosine.md. One embedding at a time using weak approximation and a code average. An ordinary complex extension works simultaneously via specializations. Not claimed for all ordinary complex extensions."
     }
   ]
 }

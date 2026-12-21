@@ -120,6 +120,12 @@ import V88.FullAction
 import V88.Frames
 import V88.Normalize
 import V88.TowerBound
+import V88.Minorant
+import V88.SplitDigits
+import V88.Schedule
+import V88.PortFlux
+import V88.PortSigns
+import V88.PortRMS
 import Lean
 
 open Lean Elab Command in
@@ -604,3 +610,21 @@ run_cmd do
 #print axioms V88.Dual.tower_bound
 #check V88.Dual.square_lower
 #print axioms V88.Dual.square_lower
+#check V88.Radial.minorant
+#print axioms V88.Radial.minorant
+#check V88.Ports.rev_input
+#print axioms V88.Ports.rev_input
+#check V88.Ports.join_unique
+#print axioms V88.Ports.join_unique
+#check V88.Ports.earlier
+#print axioms V88.Ports.earlier
+#check V88.Ports.unique
+#print axioms V88.Ports.unique
+#check V88.Ports.cancel
+#print axioms V88.Ports.cancel
+#check V88.Ports.balance
+#print axioms V88.Ports.balance
+#check V88.Ports.orthogonal
+#print axioms V88.Ports.orthogonal
+#check V88.Ports.mass
+#print axioms V88.Ports.mass

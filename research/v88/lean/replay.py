@@ -138,6 +138,12 @@ MODULES = (
     "Frames",
     "Normalize",
     "TowerBound",
+    "Minorant",
+    "SplitDigits",
+    "Schedule",
+    "PortFlux",
+    "PortSigns",
+    "PortRMS",
 )
 
 

@@ -175,3 +175,14 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 | [FullAction](V88/FullAction.lean), [Frames](V88/Frames.lean), [Normalize](V88/Normalize.lean) | Full ranks, the entire sequence and normalization from an integral lift. |
 | [Escape](V88/Escape.lean), [Rays](V88/Rays.lean), [TiltedLimit](V88/TiltedLimit.lean), [Angles](V88/Angles.lean) | Nonnegative recurrence, movement along a ray, real price tests, optimized lower bound. |
 | [TowerBound](V88/TowerBound.lean) | From identity reduction **and the five price tests** to $1+\sqrt5$ bits. |
+
+## AH · A fixed price for all the code tests
+
+[Review guide and exact controls](../portchecks.md) · [Statement](../individual.md)
+
+| Modules | What to check |
+|---|---|
+| [Minorant](V88/Minorant.lean) | One arithmetic AAC minimum with the same normalized plane and an OpenAI cold price below every original field evaluation. |
+| [SplitDigits](V88/SplitDigits.lean), [Schedule](V88/Schedule.lean) | One digit reversal for all splits, strict direction of dependencies, unique evaluation. |
+| [PortFlux](V88/PortFlux.lean) | Cancellation of the check contributions in opposite directions. |
+| [PortSigns](V88/PortSigns.lean), [PortRMS](V88/PortRMS.lean) | Sign orthogonality and the second moment conditional on the permutation choices. |
