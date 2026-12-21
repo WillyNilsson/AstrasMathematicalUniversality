@@ -228,3 +228,11 @@ Keeping the two wires in the test gives [an exact formula for the arithmetic los
 [Uniform operation bounds survive the field extension](v88/archoperation.md) for a calibrated price with a matching geometric extension. A matrix and its list of entries have different norms at infinity. Putting the trace indices on the output keeps the operator norm in the calculation.
 
 [Given a complete comparison on one field](v88/allplaces.md) and a specified geometric extension, the comparison has exactly one extension with the required symmetry and restriction by local-degree mixtures. This time even the original archimedean distributions are fixed. These hand results do not assert that the missing archimedean laws in AA are uniquely determined by finite ones.
+
+## AD · Can one global number per tensor identify the whole choice?
+
+[The arithmetic margin](v88/reconstruction.md) on all integral tensors determines the rate, geometry and every local law of a complete comparison on a given number field. Even yes-or-no comparisons against the shared bit suffice. Multiplying one block by a prime cancels all contributions except infinity and the places over that prime. This uses the direct-sum rules and the product inequality. It does not follow from matching the underlying restriction preorders.
+
+[The finite estimates](v88/response.md) recover a first moment or test a whole joint event. The latter handles exact ties and has bounded amplification of errors in two margin values at fixed place and rate. The cost is unbounded test size. These hand results are separate from the [exact diagonal checks](../diagnostics/response88.py). No identity of independently chosen witnesses follows without the matching data.
+
+Review handoff. Check the treatment of dummy sites, whether the same sample is used across a product, the two signs at the infinite places and the order in which the approximating scalar and the multiplicities are chosen. The full separate V87–V88 runner with the 19 selected upstream checkpoints completed through the 97 V88 modules at the earlier Lean checkpoint. It does not formalize AD.

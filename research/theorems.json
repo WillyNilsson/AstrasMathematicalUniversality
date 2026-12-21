@@ -1501,6 +1501,20 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand proof in research/v88/allplaces.md. Retains every given ground local distribution, including real and complex places. Uniqueness concerns restriction by local-degree mixture and symmetry under the stabilizer, with other rates transported by dilation. Does not determine archimedean laws from only finite laws."
+    },
+    {
+      "id": "MARGIN-088",
+      "title": "Global margin comparisons recover a full adelic witness",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/reconstruction.md for comparisons satisfying the given rules of ADL Theorem A.1 or R2 Definition 3.2 at a fixed field and positive rate. All comparisons against the shared bit recover the rate, globally homogeneous geometry and joint price law at each place. The answers are about margins, not unrestricted arithmetic preorders."
+    },
+    {
+      "id": "RESPONSE-088",
+      "title": "A pair of tensor tests estimates a joint probability with bounded measurement loss",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/response.md. After taking the local difference, large powers and direct sums test a union of strict exceedances including at atoms. No uniform format size or access to the margins is asserted. diagnostics/response88.py tests exact finite controls."
     }
   ]
 }
