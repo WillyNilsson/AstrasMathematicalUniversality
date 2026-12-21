@@ -74,9 +74,9 @@ theorem firstAlphabet (big : 128 ≤ x) (dense : Dense x) (lower : x^7 ≤ X) (u
   · have e : X+1 ≤ q+18*x^5 := by omega
     linarith only [Nat.mul_le_mul_left (x^2) e,half]
 
-theorem finalAlphabet (big : 128 ≤ x) (dense : Dense (4*x^2))
-    (mt : m ≤ (4*x^2)^2) (enough : 2*x^2*(4*x^2)^5 ≤ t) :
-    ∃ r h, Lines m r 1 h ∧ 0 < r ∧ r ≤ t ∧ x^2*t ≤ (x^2+1)*r := by
+theorem finalFactors (big : 128 ≤ x) (dense : Dense (4*x^2))
+    (enough : 2*x^2*(4*x^2)^5 ≤ t) :
+    ∃ r, (∀ p ∈ r.primeFactorsList, (4*x^2)^2 < p) ∧ 0 < r ∧ r ≤ t ∧ x^2*t ≤ (x^2+1)*r := by
   let y := 4*x^2
   have xp : 0 < x := by omega
   have xp' : 0 < x^2 := by positivity
@@ -84,16 +84,21 @@ theorem finalAlphabet (big : 128 ≤ x) (dense : Dense (4*x^2))
     (Nat.le_mul_of_pos_left _ (by positivity : 0 < 2*x^2)).trans enough
   obtain ⟨r,lo,up,fac⟩ := dense (t-y^5)
   have rp : 0 < r := by omega
-  have mt' : m ≤ (y^2)^1 := by rw [pow_one];exact mt
-  obtain ⟨h,line,_⟩ := listLines (by decide : 0 < 1) mt' r.primeFactorsList
-    (fun p hp => ⟨Nat.prime_of_mem_primeFactorsList hp,fac p hp⟩)
-  rw [Nat.prod_primeFactorsList rp.ne'] at line
   change r ≤ t-y^5+y^5 at up
   change 2*x^2*y^5 ≤ t at enough
-  refine ⟨r,h,line,rp,by omega,?_⟩
+  refine ⟨r,fac,rp,by omega,?_⟩
   have e : t ≤ r+y^5 := by omega
   linarith only [Nat.mul_le_mul_left (x^2) e,enough,up,size,Nat.sub_add_cancel size,
     Nat.mul_le_mul_right (y^5) xp',e]
+
+theorem finalAlphabet (big : 128 ≤ x) (dense : Dense (4*x^2))
+    (mt : m ≤ (4*x^2)^2) (enough : 2*x^2*(4*x^2)^5 ≤ t) :
+    ∃ r h, Lines m r 1 h ∧ 0 < r ∧ r ≤ t ∧ x^2*t ≤ (x^2+1)*r := by
+  obtain ⟨r,fac,rp,le,side⟩ := finalFactors big dense enough
+  obtain ⟨h,line,_⟩ := listLines (by decide : 0 < 1) (show m ≤ ((4*x^2)^2)^1 by rw [pow_one];exact mt)
+    r.primeFactorsList (fun p hp => ⟨Nat.prime_of_mem_primeFactorsList hp,fac p hp⟩)
+  rw [Nat.prod_primeFactorsList rp.ne'] at line
+  exact ⟨r,h,line,rp,le,side⟩
 
 end
 end Astra.Hamming.Split

@@ -44,3 +44,5 @@ public import Astra.TunedPartition
 public import Astra.CarryTable
 public import Astra.PartitionFloor
 public import Astra.AllRepairs
+public import Astra.ManyRate
+public import Astra.OneRate

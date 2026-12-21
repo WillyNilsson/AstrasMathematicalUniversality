@@ -1179,6 +1179,123 @@
       "notes": "minTail(4^(j+1)) / 2^(j+1) tends to one under the single-class assumption.",
       "module": "Astra.AllRepairs",
       "declaration": "Astra.Hamming.minTailAll"
+    },
+    {
+      "id": "HAM-SUPP-ROW-MOMENT",
+      "title": "Exponential moment for untagged columns",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The average is over all assignments, stopped at excess collisions.",
+      "module": "Astra.RowTotal",
+      "declaration": "Astra.Hamming.Sequential.totalAverage"
+    },
+    {
+      "id": "HAM-SUPP-ROW-MATCH",
+      "title": "Simultaneous disjoint representations in head rows",
+      "kind": "research",
+      "status": "verified",
+      "notes": "An ordered-collision budget and a row potential share the same average.",
+      "module": "Astra.RowBounds",
+      "declaration": "Astra.Hamming.Sequential.matched"
+    },
+    {
+      "id": "HAM-SUPP-ROW-SHELL",
+      "title": "A finite almost-spanning exact shell with a cardinality bound",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For r ≥ 3 the logarithm of the length is O_r(u^(r²) log u).",
+      "module": "Astra.RowShell",
+      "declaration": "Astra.Hamming.Sequential.almost"
+    },
+    {
+      "id": "HAM-SUPP-ROW-TEMPLATE",
+      "title": "A finite exact linear template with controlled size",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Every target, including zero, is reached by r distinct positions. The repair uses Vandermonde interpolation and r−1 blocks.",
+      "module": "Astra.RowTemplate",
+      "declaration": "Astra.Hamming.Sequential.template"
+    },
+    {
+      "id": "HAM-SUPP-MANY-LIFT",
+      "title": "Lifting nonlinear partitions at arbitrary radius",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The linear checks prescribe an arbitrary extra color in the blocks selected by the base.",
+      "module": "Astra.ManyColors",
+      "declaration": "Astra.Hamming.SphereColors.lift"
+    },
+    {
+      "id": "HAM-SUPP-MANY-SCALE",
+      "title": "From a small seed to all sufficiently large lengths",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The preconditions include two explicit short-interval hypotheses, subsequently discharged by the elementary sieve.",
+      "module": "Astra.ManyPrice",
+      "declaration": "Astra.Hamming.Split.grow"
+    },
+    {
+      "id": "HAM-SUPP-MANY-BOUND",
+      "title": "An all-length partition bound at every fixed radius above two",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For r ≥ 3 and u ≥ 1 the threshold has logarithm at most C_r u^(r²) times the binary length of u.",
+      "module": "Astra.ManyRate",
+      "declaration": "Astra.Hamming.manyBound"
+    },
+    {
+      "id": "HAM-SUPP-MANY-PART",
+      "title": "Quantitative exact-sphere partitions at fixed radius above two",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Every sphere sees every label and the ball-volume excess is O_r((log log n / log n)^(1/r²)).",
+      "module": "Astra.ManyRate",
+      "declaration": "Astra.Hamming.manyPartitionRate"
+    },
+    {
+      "id": "HAM-SUPP-MANY-EXACT",
+      "title": "Improved all-length exact covering rate",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Fixed r ≥ 3, excess O_r((log log n / log n)^(1/r²)).",
+      "module": "Astra.ManyRate",
+      "declaration": "Astra.Hamming.exactManyRate"
+    },
+    {
+      "id": "HAM-SUPP-MANY-BALL",
+      "title": "Improved all-length ball covering rate",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Fixed r ≥ 3, excess O_r((log log n / log n)^(1/r²)).",
+      "module": "Astra.ManyRate",
+      "declaration": "Astra.Hamming.ballManyRate"
+    },
+    {
+      "id": "HAM-SUPP-ONE-PART",
+      "title": "Quantitative open-neighborhood partitions",
+      "kind": "research",
+      "status": "verified",
+      "notes": "All sufficiently large binary lengths have at least (n+1)/(1+360 n^(−1/8)) colors.",
+      "module": "Astra.OneRate",
+      "declaration": "Astra.Hamming.onePartitionRate"
+    },
+    {
+      "id": "HAM-SUPP-ONE-EXACT",
+      "title": "A power saving for exact distance one",
+      "kind": "research",
+      "status": "verified",
+      "notes": "All-length excess O(n^(−1/8)).",
+      "module": "Astra.OneRate",
+      "declaration": "Astra.Hamming.exactOnePowerRate"
+    },
+    {
+      "id": "HAM-SUPP-ONE-BALL",
+      "title": "A power saving for ordinary radius one",
+      "kind": "research",
+      "status": "verified",
+      "notes": "All-length excess O(n^(−1/8)).",
+      "module": "Astra.OneRate",
+      "declaration": "Astra.Hamming.ballOnePowerRate"
     }
   ]
 }

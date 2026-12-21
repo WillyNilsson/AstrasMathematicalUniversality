@@ -18,14 +18,10 @@ noncomputable section
 
 variable {b n m u q s z p h t v w j x X B g M : ℕ}
 
-theorem shape (big : 128 ≤ x) (mp : 0 < m) (ms : m ≤ 7*x^4) (large : 128*x^20 ≤ n) :
+theorem shape (big : 128 ≤ x) (mp : 0 < m) (low : 16*x^9*(m*x^7) ≤ n) :
     ∃ b X, 8*x^9 ≤ 2^b ∧ x^7 ≤ X ∧ X < 2*x^7 ∧
       m*(2^b*X) ≤ n ∧ n+1 ≤ m*2^b*(X+1) := by
   have xp : 0 < x := by omega
-  have low : 16*x^9*(m*x^7) ≤ n := by
-    have e : 16*x^9*(7*x^4*x^7) ≤ 128*x^20 := by
-      linarith only [Nat.zero_le (x^20)]
-    exact (Nat.mul_le_mul_left _ (Nat.mul_le_mul_right _ ms)).trans (e.trans large)
   have vp : 0 < m*x^7 := by positivity
   have bound := (Nat.le_div_iff_mul_le vp).mpr low
   let b := Nat.log 2 (n/(m*x^7))
@@ -76,11 +72,11 @@ theorem joinCost (big : 128 ≤ x) (lo : n+1 ≤ m*B*(X+1))
   linarith only [Nat.mul_le_mul_left ((x^2)^3) lo,Nat.mul_le_mul (Nat.mul_le_mul seed side) block,
     Nat.mul_le_mul_right (M*(q^2*g)) gain]
 
-theorem colorWidth (big : 128 ≤ x) (dense : Dense x) (mp : 0 < m) (ms : m ≤ 7*x^4)
-    (seed : x^2*m ≤ (x^2+1)*M) (large : 128*x^20 ≤ n) :
+theorem flexWidth (big : 128 ≤ x) (dense : Dense x) (mp : 0 < m)
+    (seed : x^2*m ≤ (x^2+1)*M) (low : 16*x^9*(m*x^7) ≤ n) :
     ∃ w t, Supply w t ∧ m*w ≤ n ∧ 2*x^2*(4*x^2)^5 ≤ t ∧
       x^2*(n+1) ≤ (x^2+45)*(M*t) := by
-  obtain ⟨b,X,wide,lower,upper,fit,lo⟩ := shape big mp ms large
+  obtain ⟨b,X,wide,lower,upper,fit,lo⟩ := shape big mp low
   obtain ⟨q,h,line,le,up,half,block⟩ := firstAlphabet big dense lower upper
   obtain ⟨g,gp,small,side,en⟩ := residue big wide half (up.trans upper.le)
   have bp : 0 < 2^b := by positivity
@@ -90,6 +86,16 @@ theorem colorWidth (big : 128 ≤ x) (dense : Dense x) (mp : 0 < m) (ms : m ≤ 
     have eq := Nat.sub_add_cancel bp
     linarith only [Nat.mul_le_mul_right h eq.le,line.pos]
   exact (Nat.mul_le_mul_left _ (e.trans (Nat.mul_le_mul_left _ le))).trans fit
+
+theorem colorWidth (big : 128 ≤ x) (dense : Dense x) (mp : 0 < m) (ms : m ≤ 7*x^4)
+    (seed : x^2*m ≤ (x^2+1)*M) (large : 128*x^20 ≤ n) :
+    ∃ w t, Supply w t ∧ m*w ≤ n ∧ 2*x^2*(4*x^2)^5 ≤ t ∧
+      x^2*(n+1) ≤ (x^2+45)*(M*t) := by
+  have low : 16*x^9*(m*x^7) ≤ n := by
+    have e : 16*x^9*(7*x^4*x^7) ≤ 128*x^20 := by
+      linarith only [Nat.zero_le (x^20)]
+    exact (Nat.mul_le_mul_left _ (Nat.mul_le_mul_right _ ms)).trans (e.trans large)
+  exact flexWidth big dense mp seed low
 
 end
 end Astra.Hamming.Split

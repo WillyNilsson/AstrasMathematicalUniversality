@@ -21,7 +21,27 @@ from preparata import COMPACT, GRAY, TwoFlip, supplement_pairs
 
 class Extension(Field):
     # The constructor verifies a complete cycle in the polynomial basis.
-    POLY = {**Field.POLY, 15: 0x8003, 19: 0x80027}
+    POLY = {**Field.POLY, 13: 0x201B, 15: 0x8003, 19: 0x80027}
+
+
+# The explicit lists in Astra/SeedRepair.lean. A direction equal to 8
+# denotes the vertical axis over the field of order 8.
+SMALL = (0, 1, 2, 4, 8, 16, 3, 5, 6, 31, 0)
+SEVEN = (97, 36, 39, 67, 107, 49, 25, 127, 82, 25, 96, 17,
+         10, 102, 61, 63, 56, 33, 14, 22, 11)
+DIRECTIONS = (0, 2, 4, 7, 7, 7, 7, 5, 8, 6, 6, 4, 6, 8, 8, 5, 8, 1, 4, 2, 3)
+
+
+def wide_columns():
+    """Return all 168 binary columns with 13-bit syndromes."""
+    field = Field(8)
+    if {a ^ b for a, i in zip(SEVEN, DIRECTIONS, strict=True)
+            for b, j in zip(SEVEN, DIRECTIONS, strict=True) if i != j} != set(range(128)):
+        raise ArithmeticError("Two distinct directions are required in each row.")
+    for column, slope in zip(SEVEN, DIRECTIONS, strict=True):
+        for u in range(8):
+            x, y = (0, u) if slope == 8 else (u, field.mul(slope, u))
+            yield (column << 6) | (x << 3) | y
 
 
 def positions(mask):
@@ -203,15 +223,19 @@ class Nested:
 def construct(n):
     if n == 21:
         return Nested(Table(3, (0, 1, 0, 2, 4, 6)))
+    if n == 74:
+        return Nested(Table(5, SMALL))
     if n == 1064:
         return Nested(Table(9, COMPACT))
-    return Nested(construct({276: 21, 65811: 276, 1049639: 1064}[n]))
+    if n == 16551:
+        return Nested(Table(13, tuple(wide_columns())))
+    return Nested(construct({276: 21, 4169: 74, 65811: 276, 1049639: 1064}[n]))
 
 
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--length", type=int, default=1064,
-                        choices=[21, 276, 1064, 65811, 1049639])
+                        choices=[21, 74, 276, 1064, 4169, 16551, 65811, 1049639])
     parser.add_argument("--hex", type=lambda x: int(x, 16))
     parser.add_argument("--color", type=lambda x: int(x, 16), default=0)
     parser.add_argument("--output", type=Path)

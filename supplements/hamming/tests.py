@@ -6,10 +6,36 @@ import unittest
 from design import Cover, DATA
 from emit import witness_table
 from expand import Field, Expanded
+from nested import construct, wide_columns
 from threshold import accuracy_parameter, cutoffs, floor_log2
 
 
 class Checks(unittest.TestCase):
+    def test_repairs(self):
+        rng = Random(2601)
+        codes = {21: 16, 74: 64, 276: 256, 1064: 1024, 4169: 4096,
+                 16551: 16384, 65811: 65536, 1049639: 1048576}
+        for n, core in codes.items():
+            with self.subTest(length=n):
+                code = construct(n)
+                self.assertEqual((code.n, code.m), (n, core))
+                self.assertEqual(2 << code.h, core**2)
+                for target in (0, (1 << code.h)-1, rng.getrandbits(code.h)):
+                    x = sum(1 << i for i in rng.sample(range(n), 17))
+                    for _ in range(2):
+                        y = code.witness(x, target)
+                        self.assertEqual((x ^ y).bit_count(), 2)
+                        self.assertEqual(code.label(y), target)
+                        x = y
+                with self.assertRaises(ValueError):
+                    code.witness(0, 1 << code.h)
+                with self.assertRaises(ValueError):
+                    code.witness(1 << n, 0)
+        columns = list(wide_columns())
+        self.assertEqual(len(columns), 168)
+        self.assertEqual({a ^ b for i, a in enumerate(columns) for b in columns[:i]},
+                         set(range(8192)))
+
     def test_examples(self):
         words = 0
         for n in DATA:
