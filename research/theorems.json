@@ -1107,6 +1107,78 @@
       "notes": "For every n ≥ 12,914,563,239 both minimum densities are at most 11/10. The partition certificate has 125 bounded intervals followed by 37 with arbitrary dyadic dilation.",
       "module": "Astra.CarryTable",
       "declaration": "Astra.Hamming.tenPercentCarry"
+    },
+    {
+      "id": "HAM-SUPP-PART-CAP",
+      "title": "Sharp upper bound on the number of exact-two colors",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The bound V(n−2,2) is attained exactly at lengths 2, 3, 4 and 7.",
+      "module": "Astra.PartitionFloor",
+      "declaration": "Astra.Hamming.partitionCapEquality"
+    },
+    {
+      "id": "HAM-SUPP-PART-FLOOR",
+      "title": "A uniform lower bound for ball volume divided by the number of colors",
+      "kind": "research",
+      "status": "verified",
+      "notes": "All lengths from two have ratio at least 1 + 4/n.",
+      "module": "Astra.PartitionFloor",
+      "declaration": "Astra.Hamming.TwoColors.ballFloor"
+    },
+    {
+      "id": "HAM-SUPP-PART-REPEAT",
+      "title": "An improved obstruction for two modulo three",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The ratio is at least 1 + 9/(2n) at these lengths from six.",
+      "module": "Astra.PartitionFloor",
+      "declaration": "Astra.Hamming.TwoColors.nineHalves"
+    },
+    {
+      "id": "HAM-SUPP-PART-47",
+      "title": "An exact-two partition at length 47 has at most 1025 classes",
+      "kind": "research",
+      "status": "verified",
+      "notes": "A finite consequence of repeated-hit counting.",
+      "module": "Astra.PartitionFloor",
+      "declaration": "Astra.Hamming.partition47"
+    },
+    {
+      "id": "HAM-SUPP-PART-CUTOFF",
+      "title": "A ten-percent partition cutoff is at least 48",
+      "kind": "research",
+      "status": "verified",
+      "notes": "Ball normalization, counting every class. No conclusion that length 48 suffices.",
+      "module": "Astra.PartitionFloor",
+      "declaration": "Astra.Hamming.noEarlyPartition48"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-SCALE",
+      "title": "A repair by scaling a smaller exact-two partition",
+      "kind": "research",
+      "status": "verified",
+      "notes": "The output is again a partition and also gives a class-constrained code.",
+      "module": "Astra.AllRepairs",
+      "declaration": "Astra.Hamming.scaledRepair"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-ERR",
+      "title": "A uniform remainder in the single-class repair problem",
+      "kind": "research",
+      "status": "verified",
+      "notes": "For Q = 2^(j+1) and j ≥ 4 the excess of minTail(Q²)+1 above Q is at most 4 Q^(3/4).",
+      "module": "Astra.AllRepairs",
+      "declaration": "Astra.Hamming.minTailError"
+    },
+    {
+      "id": "HAM-SUPP-TAIL-ALL",
+      "title": "Asymptotically sharp repair length at every power of four",
+      "kind": "research",
+      "status": "verified",
+      "notes": "minTail(4^(j+1)) / 2^(j+1) tends to one under the single-class assumption.",
+      "module": "Astra.AllRepairs",
+      "declaration": "Astra.Hamming.minTailAll"
     }
   ]
 }
