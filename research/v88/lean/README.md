@@ -133,3 +133,14 @@ The statement and proof guide are in [price.md](../price.md). This part uses no 
 | [Retention](V88/Retention.lean) | From the single-prime power hypothesis obtain the finite bound for every $z>1$. |
 | [Covers](V88/Covers.lean), [Carry](V88/Carry.lean) | Apply that estimate to two integral arrays and control both absolute sums. |
 | [TwoError](V88/TwoError.lean) | Pass from bounded denominator growth at each slack to order preservation. |
+
+## The weighted Liouville condition
+
+[The guide](../groundtests.md) explains the exact equivalences in the Sernau–Claude source. The further comparison with the OpenAI inequality is [by hand](../bidirectional.md).
+
+| Modules | What to check |
+|---|---|
+| [Center](V88/Center.lean), [SmallIdeal](V88/SmallIdeal.lean), [Charges](V88/Charges.lean) | Classify the restricted absolute value, construct a small nonzero integer of prescribed minimum order, and bound the combined weight at every prime. |
+| [LocalBounds](V88/LocalBounds.lean), [Distinct](V88/Distinct.lean) | Reflect local implications in the ground ring. Maximize the positive loss per unit of rate within each fiber. |
+| [PrimeFamily](V88/PrimeFamily.lean), [Liouville](V88/Liouville.lean) | Allow different rates, normalize one family in the other direction, recover the original weighted predicate. |
+| [PrimeTests](V88/PrimeTests.lean), [Unpinned](V88/Unpinned.lean) | Remove the trivial test by the scalar argument. Apply AAC duality with no wire equalities in the local bounds. |

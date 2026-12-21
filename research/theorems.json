@@ -1361,6 +1361,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "V88 hand proof in research/v88/pinderivative.md, including the small-parameter slope, a two-wire congruence formula and a test equivalent to ERH (4.3)-(4.4) for a prescribed geometry on the original field. Requires evaluations of the geometry. No effective convergence rate or simultaneous maximizer is claimed."
+    },
+    {
+      "id": "GROUNDTESTS-088",
+      "title": "The AAC weighted Liouville condition reduces to one ground-ring valuation per distinct prime",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Places.iff_primes and Places.iff_unpinned in the joint V88 Lean audit. Includes a sharp joint scalar bound and reflection through arbitrary auxiliary algebras at positive weight. No homogeneity or minimality. The comparison with the OpenAI regularization is a further hand argument."
+    },
+    {
+      "id": "TWOWAY-088",
+      "title": "Absolute-sum price inequalities with and without prescribed local wires are equivalent to the full AAC condition at fixed H",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/bidirectional.md for a homogeneous geometric H over one number field. Uses the modularity and local comparisons and AAC spreading. No pointwise equality of the two prices follows."
+    },
+    {
+      "id": "FULLMASS-088",
+      "title": "The Frobenius supremum comparison gives the weighted AAC estimate with the archimedean mean for arbitrary auxiliary families",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand implication in research/v88/bidirectional.md. The subsequent spread and simultaneous law use the hand replacement in research/v88/square.md sections 6 and 7. The change of norm from absolute sum to Frobenius has separate external inputs."
     }
   ]
 }

@@ -86,6 +86,15 @@ import V88.Retention
 import V88.Covers
 import V88.Carry
 import V88.TwoError
+import V88.Center
+import V88.SmallIdeal
+import V88.Charges
+import V88.LocalBounds
+import V88.Distinct
+import V88.PrimeFamily
+import V88.Liouville
+import V88.PrimeTests
+import V88.Unpinned
 import Lean
 
 open Lean Elab Command in
@@ -452,3 +461,31 @@ run_cmd do
 #print axioms V88.Retain.data_bound
 #check V88.Retain.monotone
 #print axioms V88.Retain.monotone
+#check V88.Places.classify
+#print axioms V88.Places.classify
+#check V88.Places.small_scalar
+#print axioms V88.Places.small_scalar
+#check V88.Places.weight
+#print axioms V88.Places.weight
+#check V88.Places.mass
+#print axioms V88.Places.mass
+#check V88.Places.faithful
+#print axioms V88.Places.faithful
+#check V88.Places.cap
+#print axioms V88.Places.cap
+#check V88.Places.local_iff
+#print axioms V88.Places.local_iff
+#check V88.Places.restrict_local
+#print axioms V88.Places.restrict_local
+#check V88.Places.aggregate
+#print axioms V88.Places.aggregate
+#check V88.Places.iff_ground
+#print axioms V88.Places.iff_ground
+#check V88.Places.trivial_bound
+#print axioms V88.Places.trivial_bound
+#check V88.Places.iff_primes
+#print axioms V88.Places.iff_primes
+#check V88.Places.implied_of_upper
+#print axioms V88.Places.implied_of_upper
+#check V88.Places.iff_unpinned
+#print axioms V88.Places.iff_unpinned

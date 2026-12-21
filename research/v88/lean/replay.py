@@ -104,6 +104,15 @@ MODULES = (
     "Covers",
     "Carry",
     "TwoError",
+    "Center",
+    "SmallIdeal",
+    "Charges",
+    "LocalBounds",
+    "Distinct",
+    "PrimeFamily",
+    "Liouville",
+    "PrimeTests",
+    "Unpinned",
 )
 
 
