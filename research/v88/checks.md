@@ -124,3 +124,9 @@ python3 -B diagnostics/paths88.py --all-pairs
 The remaining extended checks comprise 2,000 weighted rectangles, 384 path ensembles with up to five steps, 3,881 tangent triangles and two entropy comparisons. The script uses seeds $88000+n$ and $88190$. It evaluates integer powers or exact fractions for all decisions. The entropy tests use $\exp(mH)$ on populations of size $m$. In particular the probe law in [paths §4](paths.md) has the claimed entropy and mutual information separately.
 
 **Review first.** Check [chain §2](chain.md) against the actual overlapping site positions, including the absence of the first column label from the later observers. Then compare the two dimensions in §3, the closed incidence condition in §4 and the projections on two different subspaces in §5. In [paths §§1–3](paths.md), the path distribution is uniform conditional on each required word. There is no assumption of independent inputs. Check the cancellation of the path-conditioned entropies in (2). The absolute error normalization in one argument and the support-size hypothesis in the other cannot be interchanged.
+
+## L · Recovery on a regular graph
+
+[The Lean replay](lean/README.md) includes eight modules on this calculation. First check [Tail.Output](lean/V88/Tail.lean) against the shared sites of [chain §1](chain.md). Check that the input and target label orders differ in [Squares](lean/V88/Squares.lean), which constructs an actual permissible map. [Exact.twins](lean/V88/Interface.lean) only needs injectivity of the updates. It imposes a condition on every column. For the six pairs, [six_tail](lean/V88/Tail.lean) uses dimension $6^n$ at the initial endpoint and unrestricted dimension at the final one.
+
+The graph classification in [twins.md](twins.md) is in part a hand argument. The dimension test and both explicit families are checked in Lean. No density, quantitative error or limiting statement follows from these eight files alone.

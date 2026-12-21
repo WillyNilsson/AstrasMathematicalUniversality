@@ -78,3 +78,14 @@ Start at [Grid.finite](V88/FiniteImage.lean). It takes the AAC local hulls at ev
 | [Decode](V88/Decode.lean), [Embedded](V88/Embedded.lean) | Reconstruct over any commutative ring, split a signed image into zero-one images, and bound a single expansion under every embedding. |
 | [Pieces](V88/Pieces.lean), [Descent](V88/Descent.lean) | Apply AAC's descent and product formula to each signed term. The large integer multipliers are used after vanishing. |
 | [Grid](V88/Grid.lean), [FiniteImage](V88/FiniteImage.lean) | Sum coincident samples first. Factor an AAC box into rows, verify that each unsigned replacement is a legal box, and apply descent. |
+
+## Exact chain equations
+
+The eight files here use only Mathlib and each other. [Twins](../twins.md) gives the reindexing into the first interface and the interpretation of the checks.
+
+| Modules | What to check |
+|---|---|
+| [Exchange](V88/Exchange.lean), [Frame](V88/Frame.lean) | Two spans coincide by dimension at one initial label and again when combining all choices in that row. |
+| [Factors](V88/Factors.lean), [Twins](V88/Twins.lean) | For any nonzero column entry the row span is determined. Varying the initial label preserves that span. There must be a full class of identical neighborhoods at **each** column. |
+| [Interface](V88/Interface.lean), [SixChain](V88/SixChain.lean) | Deduce invertibility from the equations. Rule out the six pairs on every nonempty finite set of coordinates. |
+| [Tail](V88/Tail.lean), [Squares](V88/Squares.lean) | Allow arbitrary sums over hidden inputs in the suffix, and test actual full recovery on complete squares by an explicit permutation. |

@@ -45,6 +45,14 @@ import V88.Pieces
 import V88.Descent
 import V88.Grid
 import V88.FiniteImage
+import V88.Exchange
+import V88.Frame
+import V88.Factors
+import V88.Twins
+import V88.Interface
+import V88.SixChain
+import V88.Tail
+import V88.Squares
 import Lean
 
 open Lean Elab Command in
@@ -263,3 +271,33 @@ run_cmd do
 #print axioms V88.Grid.split_image
 #check V88.Grid.finite
 #print axioms V88.Grid.finite
+#check V88.Join.exchange
+#print axioms V88.Join.exchange
+#check V88.Join.targets
+#print axioms V88.Join.targets
+#check V88.Join.saturate
+#print axioms V88.Join.saturate
+#check V88.Join.reverse_span
+#print axioms V88.Join.reverse_span
+#check V88.Join.factors
+#print axioms V88.Join.factors
+#check V88.Join.active
+#print axioms V88.Join.active
+#check V88.Join.matching
+#print axioms V88.Join.matching
+#check V88.Join.necessary
+#print axioms V88.Join.necessary
+#check V88.Join.Exact.inj
+#print axioms V88.Join.Exact.inj
+#check V88.Join.Exact.twins
+#print axioms V88.Join.Exact.twins
+#check V88.Join.rows_spec
+#print axioms V88.Join.rows_spec
+#check V88.Join.six_impossible
+#print axioms V88.Join.six_impossible
+#check V88.Join.Tail.exact
+#print axioms V88.Join.Tail.exact
+#check V88.Join.six_tail
+#print axioms V88.Join.six_tail
+#check V88.Join.Squares.works
+#print axioms V88.Join.Squares.works

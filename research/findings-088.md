@@ -103,3 +103,9 @@ On the construction side, [the strict improvement over a complete helper](v88/re
 [With a smaller final record](v88/paths.md) the information argument handles ordinary symbols and sparse superpositions, provided reports for different steps are produced separately. If the fraction of target words falls only subexponentially, long chains with small lists still pass at most $3^n$ states up to subexponential factors. Passing nearly $6^n$ states at full rate would require the product of the two observer list sizes to have geometric mean at least $(1.23677-o(1))^n$.
 
 These are hand proofs with [finite checks](v88/checks.md). The principal gap is a method that sacrifices a small fraction of the **rate**, uses dense linear operations and can jointly process neighboring reports. Ruling out an exact transformation alone is insufficient to separate asymptotic prices.
+
+## L · Exact recovery on every regular graph
+
+[Every column must have a full set of twins](v88/twins.md). In a regular graph, exact recovery in K works for some choice of updates precisely when the allowed pairs split into complete square blocks. One square in a graph that also contains the six-pair component is insufficient.
+
+[Lean checks the obstruction](v88/lean/V88/Tail.lean) for the six pairs in every positive power over every field, including sums over arbitrary hidden labels. It also checks the [positive example](v88/lean/V88/Squares.lean) in block coordinates. Reindexing the physical graph, iterating the permutations and the claims about limits in K are hand arguments. The proof isolates the exact obstacle for a smaller initial space. We may no longer be able to select a single input by choosing a test at the endpoint.

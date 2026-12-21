@@ -1179,6 +1179,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand finite inequality with rational tangent certificate. The geometric mean of the joint lists has base at least 1.23677 in the high-rate limit. The entropy relaxation alone cannot give 1.236771. See research/v88/paths.md."
+    },
+    {
+      "id": "TWINS-088",
+      "title": "Every column must lie in a complete block under exact full recovery",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Join.Exact.twins proves the class-size inequality over any field and V88.Join.six_tail rules out recovery for the six pairs with arbitrary hidden sums. V88.Join.Squares.works supplies the converse in block coordinates. Reindexing a regular graph and grouping the physical sites are hand steps in research/v88/twins.md. No closure or rate conclusion here."
     }
   ]
 }

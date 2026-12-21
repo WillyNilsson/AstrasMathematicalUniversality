@@ -63,6 +63,14 @@ MODULES = (
     "Descent",
     "Grid",
     "FiniteImage",
+    "Exchange",
+    "Frame",
+    "Factors",
+    "Twins",
+    "Interface",
+    "SixChain",
+    "Tail",
+    "Squares",
 )
 
 
