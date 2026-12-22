@@ -270,6 +270,13 @@ MODULES = (
     "GateBound",
     "GateWires",
     "GateChoose",
+    "GapSoft",
+    "GapLaw",
+    "GapUpper",
+    "GapPeak",
+    "GapApprox",
+    "GapTail",
+    "GapRecover",
 )
 
 

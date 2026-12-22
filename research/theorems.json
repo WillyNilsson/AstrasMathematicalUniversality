@@ -2040,6 +2040,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "See research/v88/stableproof.md. Lean proves the criterion for an exact-power subadditive score with suitable signal and reference limits, and the compact selection consequence. Realizing the tests and interpreting both sources are hand steps."
+    },
+    {
+      "id": "SUMGAP-088",
+      "title": "Direct-sum discrepancies distinguish normalized means from pointwise optimization",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/sumgap.md. Lean checks strict Jensen for integrable scalar observations and bounds for the relative exponential readings. The binary wire and product criteria use the previous hand inputs."
+    },
+    {
+      "id": "GAPLAW-088",
+      "title": "Recover a nonconstant law using only its direct-sum discrepancies",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/gaplaw.md. Lean checks the scalar approximation, peak stability and determination of a bounded nonconstant real distribution, including atoms. The tensor reduction and joint statement are hand proofs."
     }
   ]
 }

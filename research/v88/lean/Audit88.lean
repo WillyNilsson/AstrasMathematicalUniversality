@@ -252,6 +252,13 @@ import V88.GateLocal
 import V88.GateBound
 import V88.GateWires
 import V88.GateChoose
+import V88.GapSoft
+import V88.GapLaw
+import V88.GapUpper
+import V88.GapPeak
+import V88.GapApprox
+import V88.GapTail
+import V88.GapRecover
 import Lean
 
 open Lean Elab Command in
@@ -1518,3 +1525,29 @@ run_cmd do
 #print axioms V88.Gate.single
 #check V88.Gate.regret
 #print axioms V88.Gate.regret
+#check V88.Gap.strict
+#print axioms V88.Gap.strict
+#check V88.Gap.jensen
+#print axioms V88.Gap.jensen
+#check V88.Gap.upper
+#print axioms V88.Gap.upper
+#check V88.Gap.pair_bounds
+#print axioms V88.Gap.pair_bounds
+#check V88.Gap.small_error
+#print axioms V88.Gap.small_error
+#check V88.Gap.chord
+#print axioms V88.Gap.chord
+#check V88.Gap.height
+#print axioms V88.Gap.height
+#check V88.Gap.peak
+#print axioms V88.Gap.peak
+#check V88.Gap.locate
+#print axioms V88.Gap.locate
+#check V88.Gap.observed
+#print axioms V88.Gap.observed
+#check V88.Gap.tail
+#print axioms V88.Gap.tail
+#check V88.Gap.deviations
+#print axioms V88.Gap.deviations
+#check V88.Gap.recover
+#print axioms V88.Gap.recover
