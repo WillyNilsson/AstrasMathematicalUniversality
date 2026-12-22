@@ -12,7 +12,7 @@ $$
  X_N=P+M Z+L,\qquad M\ge 2^n,\qquad Z\text{ integral},\qquad |L|_{\max}\le 2^{-n}.
 $$
 
-Here $P$ is a sum of $m\ge1$ local images, one per shared label. Each of the four leg maps for each label may permute the words differently and multiply them by arbitrary dyadic scalars of height at most $Kn$, where $K\ge1$ is an integer. In other words, the reduced numerator in absolute value and the denominator are at most $2^{Kn}$. Zero scalings are allowed. The same assumptions on the **first two** maps suffice, with arbitrary real scalings allowed on the last two.
+Here $P$ is a sum of $m\ge1$ local images, one per shared label. Each of the four leg maps for each label may permute the words differently and multiply them by arbitrary dyadic scalars of height at most $Kn$, where $K\ge1$ is an integer. Here the absolute value of the scalar and its reduced denominator are each at most $2^{Kn}$, as in [Eto v2, §4.2, p. 15](https://hexagonmath.org/pdf/2612.04265v2#page=15). The bound on a reduced numerator can be as large as $2^{2Kn}$. Zero scalings are allowed. The same assumptions on the **first two** maps suffice, with arbitrary real scalings allowed on the last two.
 
 Put $s=m+1$. Then
 

@@ -384,6 +384,20 @@ MODULES = (
     "ExactBasis",
     "ExactSign",
     "ExactWalsh",
+    "VolumePivot",
+    "VolumeHadamard",
+    "VolumeMixed",
+    "VolumeLower",
+    "VolumeMod",
+    "VolumeWords",
+    "VolumeDiagonal",
+    "VolumeDistance",
+    "VolumeLabels",
+    "PackDigits",
+    "PackRead",
+    "PackHeight",
+    "PackTable",
+    "PackImage",
 )
 
 

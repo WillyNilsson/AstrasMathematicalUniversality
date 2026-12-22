@@ -2222,6 +2222,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 §BO, research/v88/exact.md. Lean 4.36 V88.ExactSupport.signs proves N ≤ [m (2·2^m)^m m!]^2 for m tables and N rows with per-term factors a(x)b(y). Theorem four_exact gives the four independently permuted legs directly for 2r-bit Walsh words. The logarithmic corollary, general convention and comparison to arithmetic certificates are by hand. No nonzero errors, no claim of exponential width."
+    },
+    {
+      "id": "DIAGONAL-ERRORS-088",
+      "title": "Fixed diagonal width for the two-error crossing tests grows exponentially even with linear height",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BP, research/v88/volume.md. T_κ for nonzero integral κ ≠ 1 and W′₂, fixed-order diagonal maps. The sign and pair examples have width of order max(1,2^n k/(k+H)) for k ≥ n ≥ 2 at height H. Other κ have the matching estimate at high precision and sufficient height, and an exponential lower bound at every fixed k/n ≥ 1 and H=O(n). Lean 4.36 Volume.diagonal_labels and Volume.distance_labels prove the finite matrix inequalities. Reading the four sites and asymptotic consequences are hand arguments. No result for dense maps."
+    },
+    {
+      "id": "COLUMN-PACK-088",
+      "title": "Pack t columns of an arbitrary bounded two-index multiplier into one dyadic term up to both arithmetic errors",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BP, research/v88/volumepack.md. For integral source entries at most 2^h and k positive, height (2k+h+1)t suffices for t columns per term with real error 2^(-k) and integral error in 2^k Z. Lean 4.36 Pack.image is uniform over all entries and imposes no condition on the pattern of the multiplier beyond absolute value at most one. Applications to the two crossing tests and comparison with Eto are by hand."
     }
   ]
 }

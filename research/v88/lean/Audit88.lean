@@ -365,6 +365,20 @@ import V88.ExactCramer
 import V88.ExactBasis
 import V88.ExactSign
 import V88.ExactWalsh
+import V88.VolumePivot
+import V88.VolumeHadamard
+import V88.VolumeMixed
+import V88.VolumeLower
+import V88.VolumeMod
+import V88.VolumeWords
+import V88.VolumeDiagonal
+import V88.VolumeDistance
+import V88.VolumeLabels
+import V88.PackDigits
+import V88.PackRead
+import V88.PackHeight
+import V88.PackTable
+import V88.PackImage
 import Lean
 
 open Lean Elab Command in
@@ -1981,3 +1995,27 @@ run_cmd do
 #print axioms V88.ExactSupport.signs
 #check V88.ExactSupport.four_exact
 #print axioms V88.ExactSupport.four_exact
+#check V88.Volume.hadamard
+#print axioms V88.Volume.hadamard
+#check V88.Volume.mixed_rank
+#print axioms V88.Volume.mixed_rank
+#check V88.Volume.det_bound
+#print axioms V88.Volume.det_bound
+#check V88.Volume.cost
+#print axioms V88.Volume.cost
+#check V88.Volume.nonsingular
+#print axioms V88.Volume.nonsingular
+#check V88.Volume.invert
+#print axioms V88.Volume.invert
+#check V88.Volume.diagonal_labels
+#print axioms V88.Volume.diagonal_labels
+#check V88.Volume.distance_labels
+#print axioms V88.Volume.distance_labels
+#check V88.Pack.decode
+#print axioms V88.Pack.decode
+#check V88.Pack.encoded
+#print axioms V88.Pack.encoded
+#check V88.Pack.table
+#print axioms V88.Pack.table
+#check V88.Pack.image
+#print axioms V88.Pack.image
