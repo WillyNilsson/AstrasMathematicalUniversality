@@ -2341,6 +2341,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand characterization in research/v88/quadgrid.md using the least nonzero reading cost. Depends on the earlier field and square arguments and the cited modular square lemma. No universal existence claim."
+    },
+    {
+      "id": "LINEAR-READ-088",
+      "title": "From bounded annihilator readings to ranks under arbitrary integer linear maps",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.ReadRank.finite, all_matrices and witness give a quantitative comparison and a short separator under a strict rank failure. Application to a geometric price in research/v88/matrixread.md is by hand."
+    },
+    {
+      "id": "TWO-BOX-HEIGHT-088",
+      "title": "A weighted two-box bound via the primitive height of maximal minors",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand proof in research/v88/matrixvolume.md using both image lattices. V88.ReadRank.two_sides and product check two injections and the outer-product bound. Neither the general volume bound nor the geometric application is claimed formal."
+    },
+    {
+      "id": "READING-RANK-LIMIT-088",
+      "title": "Asymptotically sharp loss for square matrix rank under bounded readings",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/matrixsharp.md. The coefficient is attained by crossings with one wire factor replaced by a rank-one radix matrix. The example has bounded additive loss only."
     }
   ]
 }

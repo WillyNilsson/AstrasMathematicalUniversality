@@ -461,6 +461,18 @@ MODULES = (
     "QuadPaid",
     "QuadWindow",
     "QuadInvisible",
+    "ReadBasis",
+    "ReadCount",
+    "ReadForms",
+    "ReadTest",
+    "ReadRate",
+    "ReadWitness",
+    "ReadEquiv",
+    "ReadExp",
+    "ReadBound",
+    "ReadSquare",
+    "ReadInterval",
+    "ReadProduct",
 )
 
 

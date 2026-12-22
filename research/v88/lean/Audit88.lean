@@ -442,6 +442,18 @@ import V88.QuadDetect
 import V88.QuadPaid
 import V88.QuadWindow
 import V88.QuadInvisible
+import V88.ReadBasis
+import V88.ReadCount
+import V88.ReadForms
+import V88.ReadTest
+import V88.ReadRate
+import V88.ReadWitness
+import V88.ReadEquiv
+import V88.ReadExp
+import V88.ReadBound
+import V88.ReadSquare
+import V88.ReadInterval
+import V88.ReadProduct
 import Lean
 
 open Lean Elab Command in
@@ -2314,3 +2326,37 @@ run_cmd do
 #print axioms V88.GridPrice.window
 #check V88.GridPrice.invisible
 #print axioms V88.GridPrice.invisible
+#check V88.ReadRank.basis
+#print axioms V88.ReadRank.basis
+#check V88.ReadRank.cols
+#print axioms V88.ReadRank.cols
+#check V88.ReadRank.rows
+#print axioms V88.ReadRank.rows
+#check V88.ReadRank.count
+#print axioms V88.ReadRank.count
+#check V88.ReadRank.control
+#print axioms V88.ReadRank.control
+#check V88.ReadRank.finite
+#print axioms V88.ReadRank.finite
+#check V88.ReadRank.comparison
+#print axioms V88.ReadRank.comparison
+#check V88.ReadRank.uniform
+#print axioms V88.ReadRank.uniform
+#check V88.ReadRank.witness
+#print axioms V88.ReadRank.witness
+#check V88.ReadRank.reverse_bits
+#print axioms V88.ReadRank.reverse_bits
+#check V88.ReadRank.necessary
+#print axioms V88.ReadRank.necessary
+#check V88.ReadRank.sufficient
+#print axioms V88.ReadRank.sufficient
+#check V88.ReadRank.rate
+#print axioms V88.ReadRank.rate
+#check V88.ReadRank.all_matrices
+#print axioms V88.ReadRank.all_matrices
+#check V88.ReadRank.two_sides
+#print axioms V88.ReadRank.two_sides
+#check V88.ReadRank.interval
+#print axioms V88.ReadRank.interval
+#check V88.ReadRank.product
+#print axioms V88.ReadRank.product
