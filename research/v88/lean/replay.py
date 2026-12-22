@@ -277,6 +277,12 @@ MODULES = (
     "GapApprox",
     "GapTail",
     "GapRecover",
+    "BinaryGain",
+    "BinarySlope",
+    "BinaryScale",
+    "BinaryLimit",
+    "BinaryControl",
+    "BinaryCompact",
 )
 
 

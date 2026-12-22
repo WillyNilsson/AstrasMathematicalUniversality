@@ -259,6 +259,12 @@ import V88.GapPeak
 import V88.GapApprox
 import V88.GapTail
 import V88.GapRecover
+import V88.BinaryGain
+import V88.BinarySlope
+import V88.BinaryScale
+import V88.BinaryLimit
+import V88.BinaryControl
+import V88.BinaryCompact
 import Lean
 
 open Lean Elab Command in
@@ -1551,3 +1557,21 @@ run_cmd do
 #print axioms V88.Gap.deviations
 #check V88.Gap.recover
 #print axioms V88.Gap.recover
+#check V88.Binary.bound
+#print axioms V88.Binary.bound
+#check V88.Binary.support
+#print axioms V88.Binary.support
+#check V88.Binary.below
+#print axioms V88.Binary.below
+#check V88.Binary.above
+#print axioms V88.Binary.above
+#check V88.Binary.sufficient
+#print axioms V88.Binary.sufficient
+#check V88.Binary.rounded
+#print axioms V88.Binary.rounded
+#check V88.Binary.tends_one
+#print axioms V88.Binary.tends_one
+#check V88.Binary.fee_control
+#print axioms V88.Binary.fee_control
+#check V88.Binary.compact
+#print axioms V88.Binary.compact

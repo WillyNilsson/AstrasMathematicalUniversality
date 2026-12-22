@@ -432,3 +432,9 @@ Review handoff. [Seven Lean modules and the controls](v88/gapchecks.md) cover th
 [The fixed-dimension operation](v88/binaryread.md) takes a tensor multiplied by an integer and two ordinary binary wires on the axes. After subtracting a known baseline and rescaling, the tight unpinned reading gives the normalized whole-plane optimum in the limit. [The proof](v88/binaryproof.md) gives a one-sided bound at every step. [The family version](v88/binaryfamily.md) keeps restrictions on which laws may be chosen together and gives a simultaneous feasibility test under convex mixing. The result uses numerical values, moving positions and increasing coefficient precision.
 
 Review handoff. These are hand arguments. Check the three-branch inequality, the effect of rounding one coefficient for each underlying rational prime, the role of weak convergence of the optimizing tuples, and the original budget used in (45). Separate checks follow.
+
+## BD · One field-independent sequence, all finite places
+
+[The same three-branch measurements](v88/allprimes.md) now use an integer fixed by the rate and index, the first $n$ rational primes and radius $n^3$. After a universal subtraction, the score is $nH(T)-\mathcal L_*(T)+o(1)$ for finite optimum loss. This gives both the geometry and the optimized loss without supplying $H(T)$ to the decoder. If the loss is infinite, only the corrected divergence statement applies.
+
+Review handoff. [The separate Lean core](v88/binarychecks.md) checks (40), (41), the scalar asymptotics and the compact selection criterion for a fixed objective. The increasing collection of primes and the source interpretation are hand proofs. Check the summed rounding error and the use of one tuple for an entire list. Next determine when the intercept recovers more than an optimum on each input.

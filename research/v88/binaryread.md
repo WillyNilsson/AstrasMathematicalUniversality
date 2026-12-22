@@ -1,6 +1,6 @@
 # V88 · From the AAC ground bound to the normalized price with two binary wires
 
-[Proof](binaryproof.md) · [Keeping restrictions between choices](binaryfamily.md) · [Earlier large product of labels](anchors.md) · [Two possible meanings of a common price](stable.md)
+[Proof](binaryproof.md) · [Keeping restrictions between choices](binaryfamily.md) · [All finite places](allprimes.md) · [Checks](binarychecks.md) · [Earlier large product of labels](anchors.md) · [Two possible meanings of a common price](stable.md)
 
 **Hand theorem for review.** There is an explicit input operation that recovers the OpenAI normalized pointwise bound from the unpinned AAC one, without assuming the two values coincide on the original input. Use a single direct sum of the input and two ordinary binary wires. As the accuracy increases, **all array dimensions stay fixed**. The four wire positions and a rational integer coefficient vary. There is also a version that keeps a prescribed family of laws together, instead of reselecting a different law at each prime.
 
