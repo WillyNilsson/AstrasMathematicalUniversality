@@ -576,3 +576,9 @@ Review handoff. [Twelve Lean modules and controls](v88/frequencychecks.md) cover
 [Complementary trace arrays](v88/tracegap.md) have identical ordinary costs. The difference between separate and joint optimization detects the spread of their place responses. At one completely split prime satisfying the one-place height bound, all these differences vanish exactly when the ordinary extension is unique. [Mixed products and integral projections](v88/tracegapblock.md) handle uncalibrated optimizers and ramification. [A small ideal element](v88/tracegapcover.md) forces every orbit to occur for any finite list.
 
 Review handoff. [Seven Lean modules and exact controls](v88/tracegapchecks.md) cover numerical steps, including the affine tails. The field interpretation and arithmetic coverage are hand arguments. No actual nonunique geometry has been exhibited. Next ask what can be reconstructed about the extensions from the optimized losses alone.
+
+## CB · A finite test for joint geometric readings at one prime
+
+[One-step increments](v88/lossgrid.md) recover the conjugate readings of a whole finite list up to one common symmetry at a completely split prime satisfying (49). [The grid certificate](v88/lossgridproof.md) accepts from the losses alone. No separation estimate on the unknown values is needed. [One separating input](v88/markers.md) instead permits prescribing a class, forces actual local compatibility, and gives the exact minimum number of price choices on a scalar catalogue.
+
+Review handoff. [Eight Lean modules and controls](v88/lossgridchecks.md) cover the numerical arguments. The trace realization is by hand. The data are exact real losses. Next test how much imposing compatibility can cost on another input.

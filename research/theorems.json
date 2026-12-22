@@ -2432,6 +2432,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand proof using ideal lattices, one separating tensor, a scalar comparison, and the trace matching lemma. See research/v88/tracegapcover.md. No individual everywhere finite price or uniqueness of extension is concluded."
+    },
+    {
+      "id": "MARKER-GRID-088",
+      "title": "A bounded box always contains an identifiable row of an affine minimum",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Marker.grid and certificate. For q rows of equal total slope, a point with all forward increments on one row occurs at coordinates at most q(q−1). Tests give exact actual deficits. The arithmetic realization in research/v88/lossgrid.md is by hand."
+    },
+    {
+      "id": "LOSS-ORBIT-088",
+      "title": "Recover joint conjugate readings from finitely many first-order losses at one split prime",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof using local integral trace tags, the one-place bound, equal mass, and the finite grid certificate. The data are exact real losses. There is no assertion of a finite bit algorithm or that a nonunique extension exists. See research/v88/lossgrid.md."
+    },
+    {
+      "id": "MARKER-COUNT-088",
+      "title": "Place labels and simultaneous optimizers on a fixed family of scalar perturbations",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Marker.count and exact_shift are abstract cost results. Conditional on the trace comparison, one separating tensor gives a minimum cover by as many ground prices as orbits, with actual extension under the chosen upper geometry for finite marker loss. See research/v88/markers.md."
     }
   ]
 }

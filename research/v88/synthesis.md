@@ -50,3 +50,13 @@ The half-log term is forced by the archimedean direct-sum width. The main work i
 Does ordinary geometry or modularity alone force the needed arithmetic stability? [A test using only ordinary distance](window.md) and [the binary perimeter version](realperimeter.md) turn that question into a quantitative perturbation problem. Can we prove those bounds without assuming an equivalent arithmetic comparison? Does the unlabelled envelope actually coincide, tensor by tensor, with the [whole-plane maximum](anchors.md)? How much choice remains in the archimedean laws?
 
 These are questions about the mathematical interface. There is no claim of identifying how the two research teams made their discoveries, of proving a general unification of mathematics, or of independently verifying their downstream results.
+
+## 6 · What one finite prime can reveal, through CB
+
+A more recent line asks whether **separately optimized** local observations can tell us about the shared structure, even when the optimizing rule itself is hidden. Assume the [one-prime inequality (49)](tracegap.md) on all integral arrays for the fixed homogeneous rule and compact family.
+
+* [Product comparisons](frequencyjoint.md) test whether the same optimizer works on several inputs. At a completely split prime, [complementary trace inputs](tracegap.md) detect precisely whether the ordinary rule extends uniquely to that field. If multiple extensions exist, some two inputs receive strictly better separate optima.
+* [A finite grid](lossgrid.md) uses exact first-order losses over the original field to recover ordinary readings on any given finite list upstairs, up to a single field symmetry. It checks consistency from the observations and gives an error identity. It assumes access to exact real-valued losses.
+* [One specially chosen tensor](markers.md) has a stronger effect. Finite loss on its trace forces an actual compatible extension under the chosen global bound. The minimum number of ground prices needed on its entire scalar catalogue equals the number of orbits of places under symmetries preserving the ordinary extension.
+
+These are hand results using the local trace and extension argument, with [first-order](frequencychecks.md), [matching](tracegapchecks.md) and [finite recovery](lossgridchecks.md) components in Lean. They do not establish that nonunique ordinary extensions exist. An admissible distribution, a price attaining a sharp bound on one input and a price attaining all sharp bounds are three different requirements.

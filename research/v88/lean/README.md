@@ -344,3 +344,10 @@ The runner checks the order of local imports before the upstream build. In parti
 ## BQ · A modular flat below a given flat
 
 [Six modules](../lowerchecks.md) check the abstract selection and two-factor criterion. [The square application](../lower.md) is a hand argument. The full arithmetic estimates require the cited sources. Neither the additive selection theorem nor the interface construction by itself proves those estimates.
+
+## BR–CB · Further comparisons
+
+* [Tolerance](../tolerance.md), [field ascent](../ascentchecks.md) and [ordered extension](../fieldorderchecks.md) distinguish existence below an upper geometry from retention of a prescribed lower one.
+* [Unit readings](../unitrow.md), [the quadratic grid](../quadgrid.md), [matrix readings](../matrixread.md) and [polynomial controls](../repeatchecks.md) work with different types of prescribed operations and observations.
+* [Uniform stability](../stabilitychecks.md) and [first-order optimization](../frequencychecks.md) distinguish a bound from an exact minimum.
+* [Complementary trace arrays](../tracegapchecks.md) and [the finite recovery theorem](../lossgridchecks.md) separate the abstract numerical results from their hand application to Galois extensions.

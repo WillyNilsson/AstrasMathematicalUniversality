@@ -516,6 +516,14 @@ MODULES = (
     "TracePair",
     "TraceTail",
     "TraceIndicator",
+    "MarkerSelect",
+    "MarkerRead",
+    "MarkerCount",
+    "MarkerBox",
+    "MarkerLine",
+    "MarkerGrid",
+    "MarkerMass",
+    "MarkerScale",
 )
 
 

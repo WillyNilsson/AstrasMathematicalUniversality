@@ -497,6 +497,14 @@ import V88.TraceRead
 import V88.TracePair
 import V88.TraceTail
 import V88.TraceIndicator
+import V88.MarkerSelect
+import V88.MarkerRead
+import V88.MarkerCount
+import V88.MarkerBox
+import V88.MarkerLine
+import V88.MarkerGrid
+import V88.MarkerMass
+import V88.MarkerScale
 import Lean
 
 open Lean Elab Command in
@@ -2519,3 +2527,27 @@ run_cmd do
 #print axioms V88.TraceLoss.tail
 #check V88.TraceLoss.distinguish
 #print axioms V88.TraceLoss.distinguish
+#check V88.Marker.force
+#print axioms V88.Marker.force
+#check V88.Marker.read
+#print axioms V88.Marker.read
+#check V88.Marker.exact_shift
+#print axioms V88.Marker.exact_shift
+#check V88.Marker.together
+#print axioms V88.Marker.together
+#check V88.Marker.count
+#print axioms V88.Marker.count
+#check V88.Marker.box
+#print axioms V88.Marker.box
+#check V88.Marker.unique
+#print axioms V88.Marker.unique
+#check V88.Marker.grid
+#print axioms V88.Marker.grid
+#check V88.Marker.deficit
+#print axioms V88.Marker.deficit
+#check V88.Marker.certificate
+#print axioms V88.Marker.certificate
+#check V88.Marker.absolute
+#print axioms V88.Marker.absolute
+#check V88.Marker.error
+#print axioms V88.Marker.error
