@@ -398,6 +398,17 @@ import V88.FirstPath
 import V88.FirstResidue
 import V88.FirstJoint
 import V88.FirstTwo
+import V88.AscentLine
+import V88.AscentRat
+import V88.AscentDigits
+import V88.AscentRow
+import V88.AscentStep
+import V88.AscentStages
+import V88.AscentPrices
+import V88.AscentTrace
+import V88.AscentBase
+import V88.AscentIdeal
+import V88.AscentTogether
 import Lean
 
 open Lean Elab Command in
@@ -2102,3 +2113,47 @@ run_cmd do
 #print axioms V88.ReverseCut.combine
 #check V88.ReverseCut.simultaneous
 #print axioms V88.ReverseCut.simultaneous
+#check V88.Ascent.vanish
+#print axioms V88.Ascent.vanish
+#check V88.Ascent.close_real
+#print axioms V88.Ascent.close_real
+#check V88.Ascent.close_rat
+#print axioms V88.Ascent.close_rat
+#check V88.Ascent.odd_or_half
+#print axioms V88.Ascent.odd_or_half
+#check V88.Ascent.digits_zero
+#print axioms V88.Ascent.digits_zero
+#check V88.Ascent.decode
+#print axioms V88.Ascent.decode
+#check V88.Ascent.odd_or_list
+#print axioms V88.Ascent.odd_or_list
+#check V88.Ascent.contraction
+#print axioms V88.Ascent.contraction
+#check V88.Ascent.pulled_bound
+#print axioms V88.Ascent.pulled_bound
+#check V88.Ascent.replace_leg
+#print axioms V88.Ascent.replace_leg
+#check V88.Ascent.budget
+#print axioms V88.Ascent.budget
+#check V88.Ascent.insert_stage
+#print axioms V88.Ascent.insert_stage
+#check V88.Ascent.staged
+#print axioms V88.Ascent.staged
+#check V88.Ascent.one_discount
+#print axioms V88.Ascent.one_discount
+#check V88.Ascent.simultaneous
+#print axioms V88.Ascent.simultaneous
+#check V88.Ascent.read
+#print axioms V88.Ascent.read
+#check V88.Ascent.ground
+#print axioms V88.Ascent.ground
+#check V88.Ascent.rational
+#print axioms V88.Ascent.rational
+#check V88.Ascent.transfer
+#print axioms V88.Ascent.transfer
+#check V88.Ascent.cancel
+#print axioms V88.Ascent.cancel
+#check V88.Ascent.ideal
+#print axioms V88.Ascent.ideal
+#check V88.Ascent.together
+#print axioms V88.Ascent.together

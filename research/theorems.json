@@ -2264,6 +2264,20 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "V88 §BR, tolerancecode.md. Conditional hand proof using the earlier selected boundary inequality over a number field. Requires one proper nonzero ideal and explicit archimedean norm tests."
+    },
+    {
+      "id": "FIELD-ASCENT-088",
+      "title": "Rational square tests control every number-field extension of a given flat",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BS, ascent.md and ascentproof.md. Lean checks the finite and sequential short-form transfer, the trace list and the rational conversion. Hand proof for review of geometric specialization, extension, thresholds and consequences for a common modular minorant."
+    },
+    {
+      "id": "SQUARE-READING-088",
+      "title": "One short integer reading detects failure to pay for a rational square",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BS, ascentrows.md. Rational test equivalent to an odd separating reading on every discounted integral array of polynomial height at unbounded binary sizes. Lean checks the rational line alternative. Large-scale applications by hand."
     }
   ]
 }

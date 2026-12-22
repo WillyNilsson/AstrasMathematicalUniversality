@@ -417,6 +417,17 @@ MODULES = (
     "FirstResidue",
     "FirstJoint",
     "FirstTwo",
+    "AscentLine",
+    "AscentRat",
+    "AscentDigits",
+    "AscentRow",
+    "AscentStep",
+    "AscentStages",
+    "AscentPrices",
+    "AscentTrace",
+    "AscentBase",
+    "AscentIdeal",
+    "AscentTogether",
 )
 
 
