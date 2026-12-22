@@ -247,6 +247,11 @@ import V88.LadderRound
 import V88.MatchWeights
 import V88.MatchRows
 import V88.MatchTest
+import V88.GateRatio
+import V88.GateLocal
+import V88.GateBound
+import V88.GateWires
+import V88.GateChoose
 import Lean
 
 open Lean Elab Command in
@@ -1487,3 +1492,29 @@ run_cmd do
 #print axioms V88.Match.same
 #check V88.Match.pair_test
 #print axioms V88.Match.pair_test
+#check V88.Gate.grid
+#print axioms V88.Gate.grid
+#check V88.Gate.flip
+#print axioms V88.Gate.flip
+#check V88.Gate.first_loss
+#print axioms V88.Gate.first_loss
+#check V88.Gate.loss
+#print axioms V88.Gate.loss
+#check V88.Gate.iff_add
+#print axioms V88.Gate.iff_add
+#check V88.Gate.tends_zero
+#print axioms V88.Gate.tends_zero
+#check V88.Gate.point
+#print axioms V88.Gate.point
+#check V88.Gate.precision
+#print axioms V88.Gate.precision
+#check V88.Gate.limit
+#print axioms V88.Gate.limit
+#check V88.Gate.wire_iff
+#print axioms V88.Gate.wire_iff
+#check V88.Gate.all_iff
+#print axioms V88.Gate.all_iff
+#check V88.Gate.single
+#print axioms V88.Gate.single
+#check V88.Gate.regret
+#print axioms V88.Gate.regret

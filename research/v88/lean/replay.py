@@ -265,6 +265,11 @@ MODULES = (
     "MatchWeights",
     "MatchRows",
     "MatchTest",
+    "GateRatio",
+    "GateLocal",
+    "GateBound",
+    "GateWires",
+    "GateChoose",
 )
 
 

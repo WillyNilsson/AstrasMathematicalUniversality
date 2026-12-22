@@ -2026,6 +2026,20 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand result in research/v88/localfailure.md with 3-power inputs. It rules out a sign argument term by term, while leaving global comparisons open."
+    },
+    {
+      "id": "WIREORDER-088",
+      "title": "Binary multiplier stability of matched single-place orders detects equality of the two optimized values",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand theorem in research/v88/stable.md under the local representation and two-axis results. Lean verifies the abstract endpoint test and the equivalence assuming the anchor limit. No claim that all AAC prices pass it."
+    },
+    {
+      "id": "ALLORDER-088",
+      "title": "Stability under arbitrary common multipliers detects one simultaneous maximizing price",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/stableproof.md. Lean proves the criterion for an exact-power subadditive score with suitable signal and reference limits, and the compact selection consequence. Realizing the tests and interpreting both sources are hand steps."
     }
   ]
 }
