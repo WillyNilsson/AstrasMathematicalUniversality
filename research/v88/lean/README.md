@@ -335,3 +335,12 @@ The one-sample theorem in `PriceDecode` has explicit degree, size and denominato
 * [The cycle criterion](../cyclechecks.md) includes finite convex separation and a local law identification theorem. The arithmetic realization and the localization at fixed parameter pairs are hand arguments.
 
 The runner checks the order of local imports before the upstream build. In particular `LadderRound` must precede `LadderTel` in a clean build. The local module count includes proofs in the separate V88 replay. It is not a count of verified registry entries.
+
+## BH–BP · Precision, moving wires and two crossing examples
+
+* [Wire gaps](../wire.md), [higher precision lifts](../deepchecks.md) and [common shifts](../movechecks.md) concern how arithmetic information survives rescaling.
+* [The two-pair example](../pairchecks.md), [sign relabellings](../walshchecks.md), [real errors](../shortchecks.md), [exact equality](../exactchecks.md) and [the diagonal height tradeoff](../volumechecks.md) have different restrictions on the maps.
+
+## BQ · A modular flat below a given flat
+
+[Six modules](../lowerchecks.md) check the abstract selection and two-factor criterion. [The square application](../lower.md) is a hand argument. The full arithmetic estimates require the cited sources. Neither the additive selection theorem nor the interface construction by itself proves those estimates.

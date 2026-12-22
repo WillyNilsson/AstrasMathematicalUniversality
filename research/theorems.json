@@ -2236,6 +2236,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 §BP, research/v88/volumepack.md. For integral source entries at most 2^h and k positive, height (2k+h+1)t suffices for t columns per term with real error 2^(-k) and integral error in 2^k Z. Lean 4.36 Pack.image is uniform over all entries and imposes no condition on the pattern of the multiplier beyond absolute value at most one. Applications to the two crossing tests and comparison with Eto are by hand."
+    },
+    {
+      "id": "LOWER-088",
+      "title": "Crossing supply tests and a modular flat below a given rational flat",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/lower.md and lowerproof.md. Lean 4.36 checks V88.Lower.criterion and the abstract selection. Application and plane extension by hand. The equivalence with Err uses Eto v2 Theorem 5.11 citing Alpöge. Arithmetic estimates on a common lower choice depend on the indicated prior inputs. No unrestricted upward closure."
+    },
+    {
+      "id": "LOWERMARK-088",
+      "title": "Least loss on a prescribed product under one modular flat below an upper geometry",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/lowermarks.md and lowerchecks.md. V88.Lower.marked proves the abstract two-factor equivalence. Passing to every radius and the plane is by hand. Further minimal descent may lose the required equality. The countermodels are abstract only."
     }
   ]
 }

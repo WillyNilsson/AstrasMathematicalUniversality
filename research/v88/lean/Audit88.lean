@@ -379,6 +379,12 @@ import V88.PackRead
 import V88.PackHeight
 import V88.PackTable
 import V88.PackImage
+import V88.LowerRule
+import V88.LowerRate
+import V88.LowerJoin
+import V88.LowerShift
+import V88.LowerSelect
+import V88.LowerMark
 import Lean
 
 open Lean Elab Command in
@@ -2019,3 +2025,17 @@ run_cmd do
 #print axioms V88.Pack.table
 #check V88.Pack.image
 #print axioms V88.Pack.image
+#check V88.Lower.Bound.weak
+#print axioms V88.Lower.Bound.weak
+#check V88.Lower.Weak.rooted
+#print axioms V88.Lower.Weak.rooted
+#check V88.Lower.Rooted.shifted
+#print axioms V88.Lower.Rooted.shifted
+#check V88.Lower.select
+#print axioms V88.Lower.select
+#check V88.Lower.attain
+#print axioms V88.Lower.attain
+#check V88.Lower.criterion
+#print axioms V88.Lower.criterion
+#check V88.Lower.marked
+#print axioms V88.Lower.marked

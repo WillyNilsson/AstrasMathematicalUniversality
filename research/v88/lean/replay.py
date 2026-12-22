@@ -398,6 +398,12 @@ MODULES = (
     "PackHeight",
     "PackTable",
     "PackImage",
+    "LowerRule",
+    "LowerRate",
+    "LowerJoin",
+    "LowerShift",
+    "LowerSelect",
+    "LowerMark",
 )
 
 
