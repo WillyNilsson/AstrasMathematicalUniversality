@@ -480,3 +480,9 @@ Review handoff. [Eight Lean modules and controls](v88/movechecks.md) include the
 [The slice calculation](v88/eto.md) rules out an integral reduction to the full crossing for every alphabet above two letters, answering the algebraic question in Eto v2, Remark C.16, in a larger range. The three-site extension works on every positive power even with arbitrary local mixing. [At binary size](v88/etobinary.md), the exact single-copy valuation threshold is the size of two. Over the rationals modulo an integer greater than one the only possible equal-alphabet case with at least two letters is binary modulo two.
 
 Review handoff. [Seven Lean modules and controls](v88/etochecks.md) include the rectangular slice, the three-site cover inequality and both directions of the binary threshold. The tensor-power substitution is by hand. Arbitrary slices of two copies can have full rank. Extra summands and real error in the arithmetic preorder remain outside this result. Next test binary precision under joint maps on several copies.
+
+## BL · Binary precision survives arbitrary mixing at every power
+
+[One binary factor](v88/pairpower.md) with an arbitrary four-site tail forces $|8|\le d^2$ for a full-size crossing approximation of error $d<1$. [Two conjugated linear equations](v88/pairproof.md) prove it. Consequently over the rationals one image of any positive power of the two-pair example reaches a full crossing modulo an integer greater than one exactly for two letters modulo two. For binary powers exactly two shared labels are necessary and sufficient modulo four.
+
+Review handoff. [Twelve Lean modules and tests](v88/pairchecks.md) cover the arbitrary-factor inequality including the four matrices. Specialization to rational powers and the matching two-label construction are by hand. Precision at ramified places and the cost of more shared labels remain open here.

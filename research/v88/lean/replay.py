@@ -339,6 +339,18 @@ MODULES = (
     "PairBinary",
     "PairDepth",
     "PairSwap",
+    "PairNorm",
+    "PairEight",
+    "PairBlocks",
+    "PairJoint",
+    "PairPivot",
+    "PairBasis",
+    "PairAdapt",
+    "PairRows",
+    "PairFactor",
+    "PairRaw",
+    "PairProduct",
+    "PairPrime",
 )
 
 

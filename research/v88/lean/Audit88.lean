@@ -320,6 +320,18 @@ import V88.PairTensor
 import V88.PairBinary
 import V88.PairDepth
 import V88.PairSwap
+import V88.PairNorm
+import V88.PairEight
+import V88.PairBlocks
+import V88.PairJoint
+import V88.PairPivot
+import V88.PairBasis
+import V88.PairAdapt
+import V88.PairRows
+import V88.PairFactor
+import V88.PairRaw
+import V88.PairProduct
+import V88.PairPrime
 import Lean
 
 open Lean Elab Command in
@@ -1866,3 +1878,23 @@ run_cmd do
 #print axioms V88.Pairing.precision
 #check V88.Pairing.exact_threshold
 #print axioms V88.Pairing.exact_threshold
+#check V88.Pairing.eight
+#print axioms V88.Pairing.eight
+#check V88.Pairing.joint
+#print axioms V88.Pairing.joint
+#check V88.Pairing.pivot
+#print axioms V88.Pairing.pivot
+#check V88.Pairing.basis_transport
+#print axioms V88.Pairing.basis_transport
+#check V88.Pairing.rows
+#print axioms V88.Pairing.rows
+#check V88.Pairing.factor
+#print axioms V88.Pairing.factor
+#check V88.Pairing.obstruction
+#print axioms V88.Pairing.obstruction
+#check V88.Pairing.binary_product
+#print axioms V88.Pairing.binary_product
+#check V88.Pairing.finite_depth
+#print axioms V88.Pairing.finite_depth
+#check V88.Pairing.unramified
+#print axioms V88.Pairing.unramified

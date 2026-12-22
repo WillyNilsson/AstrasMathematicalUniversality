@@ -2187,6 +2187,13 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 §BK, research/v88/etobinary.md. Pairing.exact_threshold in the joint Lean 4.36 track gives both directions for two horizontal rows per site and arbitrary two by two vertical maps. The identification of the explicit permutations with an orbit element is by hand. No claim for unrestricted powers here."
+    },
+    {
+      "id": "PAIR-POWER-088",
+      "title": "A binary factor forces squared error at least the valuation of eight under arbitrary full-size local maps",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BL, research/v88/pairpower.md. Lean 4.36 Pairing.binary_product and finite_depth take an explicit arbitrary four-site factor with matched output sizes, including singular matrices and arbitrary denominators. At every power over Q, a congruence to the full crossing modulo m>1 is possible exactly at m=2. The tensor-power substitution, specialization to integer moduli and simultaneous permutations are hand arguments. No claim for extra copies in direct sum, smaller vertical outputs or both arithmetic errors."
     }
   ]
 }
