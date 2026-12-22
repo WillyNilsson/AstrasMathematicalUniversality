@@ -376,3 +376,11 @@ Review handoff. [The comparison build](v88/fourchecks.md) proves both implicatio
 Review handoff. [The three formal checks](v88/contactchecks.md) cover the rational upper-bound equivalence and two pieces of the construction. The general theorem is a hand proof. The main review points are content control, simultaneous attainment at the boundary, and passage from finite lists to a countable profile. Next test how these joint measurements transform under changes of representation.
 
 **Construction checks.** The [integer experiment](v88/contactchecks.md) checks 3,541 prescribed orders on the selected scales and includes an overloaded control. [The detailed proof](v88/contactlattice.md) now spells out both determinant bounds and the scale of a fixed line. [Before using abc](v88/contactfull.md), one can prescribe all the stated positions and speeds and reach at least the requested deficits. The arithmetic bound excludes extra losses.
+
+## AV · What measurements survive a change of representation?
+
+[The exact rule](v88/changes.md) distinguishes repeated prime powers from hits counted once. A degree-$D$ substitution transports the mass on geometric marks by adding the ramification divisor, pushing forward, then dividing by $D$. This works before invoking abc. Even an impossible total can pass those transformation rules.
+
+[One fixed array](v88/allcovers.md) after rational changes detects the missing inequality. The worst discrepancy of the four-by-four test, multiplied by the degree of the map before taking the supremum, equals the total mass minus two. This yields a criterion over every fixed number field. [The inverse problem](v88/readmarks.md) has a precise degree cutoff. The normalized rank readings recover each marked deficit and the determinant heights recover its total archimedean exposure. Moving-prime loss and a fixed finite prime can remain indistinguishable.
+
+Review handoff. [Five additional Lean modules and exact diagnostics](v88/coverchecks.md) cover the arbitrary-field ranks, finite identities, conditional detection, and the separation and error bounds in the construction. The general geometry and number-field passages remain hand proofs. Next examine the joint information in a small number of fixed incomplete representations.

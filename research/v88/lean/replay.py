@@ -235,6 +235,11 @@ MODULES = (
     "ContactBalance",
     "ContactMass",
     "ContactTriangle",
+    "CoverRank",
+    "CoverFiber",
+    "CoverScore",
+    "CoverRead",
+    "CoverSubstitute",
 )
 
 

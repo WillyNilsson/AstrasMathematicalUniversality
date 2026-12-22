@@ -217,6 +217,11 @@ import V88.SharedAbc
 import V88.ContactBalance
 import V88.ContactMass
 import V88.ContactTriangle
+import V88.CoverRank
+import V88.CoverFiber
+import V88.CoverScore
+import V88.CoverRead
+import V88.CoverSubstitute
 import Lean
 
 open Lean Elab Command in
@@ -1235,3 +1240,49 @@ run_cmd do
 #print axioms V88.Contact.budget_iff
 #check V88.Contact.budget_openai
 #print axioms V88.Contact.budget_openai
+#check V88.SixPoint.primitive_pair
+#print axioms V88.SixPoint.primitive_pair
+#check V88.SixPoint.over_field
+#print axioms V88.SixPoint.over_field
+#check V88.SixPoint.determinant
+#print axioms V88.SixPoint.determinant
+#check V88.Contact.difference
+#print axioms V88.Contact.difference
+#check V88.Contact.fiber_bounds
+#print axioms V88.Contact.fiber_bounds
+#check V88.Contact.composable
+#print axioms V88.Contact.composable
+#check V88.Contact.scaled_excess
+#print axioms V88.Contact.scaled_excess
+#check V88.Contact.Reading.identity
+#print axioms V88.Contact.Reading.identity
+#check V88.Contact.Reading.upper
+#print axioms V88.Contact.Reading.upper
+#check V88.Contact.Reading.lower
+#print axioms V88.Contact.Reading.lower
+#check V88.Contact.Reading.sharp
+#print axioms V88.Contact.Reading.sharp
+#check V88.Contact.Reading.criterion
+#print axioms V88.Contact.Reading.criterion
+#check V88.Contact.Reading.corrected_eq
+#print axioms V88.Contact.Reading.corrected_eq
+#check V88.Contact.Reading.isolate
+#print axioms V88.Contact.Reading.isolate
+#check V88.Contact.Reading.samples
+#print axioms V88.Contact.Reading.samples
+#check V88.Contact.Reading.noisy
+#print axioms V88.Contact.Reading.noisy
+#check V88.Contact.Reading.compare
+#print axioms V88.Contact.Reading.compare
+#check V88.Contact.denom
+#print axioms V88.Contact.denom
+#check V88.Contact.wronskian
+#print axioms V88.Contact.wronskian
+#check V88.Contact.standard_image
+#print axioms V88.Contact.standard_image
+#check V88.Contact.outside
+#print axioms V88.Contact.outside
+#check V88.Contact.from_ratio
+#print axioms V88.Contact.from_ratio
+#check V88.Contact.disjoint
+#print axioms V88.Contact.disjoint

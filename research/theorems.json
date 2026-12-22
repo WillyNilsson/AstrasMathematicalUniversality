@@ -1935,6 +1935,27 @@
       "kind": "research",
       "status": "partial",
       "notes": "Hand classification assuming fixed-field abc in research/v88/contacts.md. Lean checks the rational three-term bound, the recurrence implication and the finite error bound. Lattice construction, number-field upper estimate, completion and diagonal passage remain hand proofs."
+    },
+    {
+      "id": "CONTACTCHANGE-088",
+      "title": "Transformation of the marked-line deficits and speeds",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/changes.md gives hand proofs under fixed rational maps and fixed number-field extensions. Lean checks the finite ramification identities and cap implications. No abc estimate is needed for the rules."
+    },
+    {
+      "id": "COVERSCORE-088",
+      "title": "Exact total deficit from scaled four-by-four readings",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand profile identity and fixed-number-field equivalence in research/v88/allcovers.md. Lean checks the rank and determinant formulas and the comparison under the explicit coverage hypotheses. Belyi reduction and the number-field limit argument remain outside Lean."
+    },
+    {
+      "id": "COVERREAD-088",
+      "title": "Degree filtration and retained information of the arithmetic measurements",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/readmarks.md. Lean checks disjointness by ratios, finite error bounds and order detection under isolation. The arithmetic interpretation and classification with restricted coefficients are hand proofs. Examples of realization use fixed-field abc."
     }
   ]
 }

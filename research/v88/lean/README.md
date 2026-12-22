@@ -309,3 +309,9 @@ The normal comparison build proves `V88.SixPoint.fixed_size` and `V88.SixPoint.o
 [Three modules and their assumptions](../contactchecks.md) · [Classification](../contacts.md)
 
 The rational bound uses the actual OpenAI definition. The recurrence and finite error lemmas are abstract. The number-field construction remains outside the formalization.
+
+## AV · Changes of representation
+
+[Five modules and assumptions](../coverchecks.md) · [Scaled discrepancy](../allcovers.md) · [Degree filtration](../readmarks.md)
+
+The rank statement works over an arbitrary field. The geometric existence of the covers and the passage to limiting arithmetic readings remain hand arguments. The Lean score theorem is conditional on the explicit coverage hypotheses.
