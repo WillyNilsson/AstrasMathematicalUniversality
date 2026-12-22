@@ -2054,6 +2054,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "See research/v88/gaplaw.md. Lean checks the scalar approximation, peak stability and determination of a bounded nonconstant real distribution, including atoms. The tensor reduction and joint statement are hand proofs."
+    },
+    {
+      "id": "BINARYREAD-088",
+      "title": "Two binary summands convert unpinned AAC tight readings to a whole-plane maximum in fixed array dimensions",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/binaryread.md. The proof uses the earlier whole-plane rigidity result. The coefficient, positions and evaluation precision change with n. No uniform error rate for a moving optimizer is claimed."
+    },
+    {
+      "id": "BINARYFAMILY-088",
+      "title": "Preserving restrictions between admissible laws and testing one common tuple with two wires",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand theorem in research/v88/binaryfamily.md for compact families at a fixed H and rate. Common convex mixing and an additive budget are required for simultaneous feasibility. The corrected test is stronger than using uncorrected product inequalities on the probes."
     }
   ]
 }

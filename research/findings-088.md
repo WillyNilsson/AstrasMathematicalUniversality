@@ -426,3 +426,9 @@ Review handoff. [The abstract criteria are checked in Lean](v88/stablechecks.md)
 [Averaging and maximizing](v88/sumgap.md) give opposite signs. Equality for a mean holds exactly when the price difference is constant almost surely. Equality for the normalized maximum asks for a common optimizer. A binary sum with a wire tests the preceding agreement criterion. [The inverse theorem](v88/gaplaw.md) recovers the joint law of ground evaluations from these numerical discrepancies alone whenever the law is nonconstant. All point masses give zero and are indistinguishable by this observation.
 
 Review handoff. [Seven Lean modules and the controls](v88/gapchecks.md) cover the scalar results, including the recovery of a bounded real distribution with a positive peak. The tensor and joint-law implications use the stated hand steps. No genuinely varying arithmetic law is asserted. Next look for a direct transformation of the optimized readings on the two sides.
+
+## BC · Two binary summands instead of large products of labels
+
+[The fixed-dimension operation](v88/binaryread.md) takes a tensor multiplied by an integer and two ordinary binary wires on the axes. After subtracting a known baseline and rescaling, the tight unpinned reading gives the normalized whole-plane optimum in the limit. [The proof](v88/binaryproof.md) gives a one-sided bound at every step. [The family version](v88/binaryfamily.md) keeps restrictions on which laws may be chosen together and gives a simultaneous feasibility test under convex mixing. The result uses numerical values, moving positions and increasing coefficient precision.
+
+Review handoff. These are hand arguments. Check the three-branch inequality, the effect of rounding one coefficient for each underlying rational prime, the role of weak convergence of the optimizing tuples, and the original budget used in (45). Separate checks follow.
