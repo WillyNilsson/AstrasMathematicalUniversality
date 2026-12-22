@@ -240,10 +240,10 @@ import V88.PriceFactors
 import V88.PriceDecode
 import V88.PriceDigits
 import V88.LadderPrime
+import V88.LadderRound
 import V88.LadderTel
 import V88.LadderTail
 import V88.LadderLocal
-import V88.LadderRound
 import V88.MatchWeights
 import V88.MatchRows
 import V88.MatchTest
@@ -276,6 +276,15 @@ import V88.OrderScale
 import V88.OrderCompact
 import V88.OrderDecision
 import V88.OrderDense
+import V88.CycleSigned
+import V88.CycleProfiles
+import V88.CycleSeparate
+import V88.CycleBalance
+import V88.CycleSpan
+import V88.CycleLattice
+import V88.CycleDensity
+import V88.CycleMeasure
+import V88.CycleTriangle
 import Lean
 
 open Lean Elab Command in
@@ -1622,3 +1631,33 @@ run_cmd do
 #print axioms V88.OrderRate.reaches
 #check V88.OrderRate.dense
 #print axioms V88.OrderRate.dense
+#check V88.Cycle.signed
+#print axioms V88.Cycle.signed
+#check V88.Cycle.pair
+#print axioms V88.Cycle.pair
+#check V88.Cycle.telescope
+#print axioms V88.Cycle.telescope
+#check V88.Cycle.common
+#print axioms V88.Cycle.common
+#check V88.Cycle.separate
+#print axioms V88.Cycle.separate
+#check V88.Cycle.balance
+#print axioms V88.Cycle.balance
+#check V88.Cycle.impossible
+#print axioms V88.Cycle.impossible
+#check V88.Cycle.scaled
+#print axioms V88.Cycle.scaled
+#check V88.Cycle.maximum
+#print axioms V88.Cycle.maximum
+#check V88.Cycle.ramp
+#print axioms V88.Cycle.ramp
+#check V88.Cycle.dense
+#print axioms V88.Cycle.dense
+#check V88.Cycle.measure
+#print axioms V88.Cycle.measure
+#check V88.Cycle.triangle
+#print axioms V88.Cycle.triangle
+#check V88.Cycle.exact_gaps
+#print axioms V88.Cycle.exact_gaps
+#check V88.Cycle.rankings
+#print axioms V88.Cycle.rankings

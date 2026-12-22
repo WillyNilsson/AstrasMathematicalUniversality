@@ -4,6 +4,7 @@
 import argparse
 from contextlib import contextmanager
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -258,10 +259,10 @@ MODULES = (
     "PriceDecode",
     "PriceDigits",
     "LadderPrime",
+    "LadderRound",
     "LadderTel",
     "LadderTail",
     "LadderLocal",
-    "LadderRound",
     "MatchWeights",
     "MatchRows",
     "MatchTest",
@@ -294,7 +295,31 @@ MODULES = (
     "OrderCompact",
     "OrderDecision",
     "OrderDense",
+    "CycleSigned",
+    "CycleProfiles",
+    "CycleSeparate",
+    "CycleBalance",
+    "CycleSpan",
+    "CycleLattice",
+    "CycleDensity",
+    "CycleMeasure",
+    "CycleTriangle",
 )
+
+
+def check_order(folder, modules):
+    """Catch missing and late local imports before building the pinned dependencies."""
+    seen = set()
+    for mod in modules:
+        if mod in seen:
+            raise RuntimeError(f"Repeated module V88.{mod}")
+        source = (folder / f"{mod}.lean").read_text(encoding="utf-8")
+        for dep in re.findall(r"^\s*(?:public\s+)?import\s+(?:all\s+)?V88\.(\w+)", source, re.M):
+            if dep not in seen:
+                raise RuntimeError(f"V88.{mod} needs V88.{dep} earlier in MODULES")
+        seen.add(mod)
+    if {p.stem for p in folder.glob("*.lean")} != seen:
+        raise RuntimeError("V88 module list is out of sync")
 
 
 @contextmanager
@@ -324,6 +349,7 @@ def main():
     )
     parser.add_argument("--output", type=Path, help="Keep outputs at this NEW directory")
     args = parser.parse_args()
+    check_order(HERE / "V88", MODULES)
     abc = args.abc.resolve()
     git = ["git", "-C", abc]
     if subprocess.check_output(git + ["rev-parse", "HEAD"], text=True).strip() != ABC:
@@ -373,8 +399,6 @@ def main():
     ).strip()
     if set(p.stem for p in (PREVIOUS / "V87").glob("*.lean")) != set(LOCAL):
         raise RuntimeError("Module list is out of sync")
-    if set(p.stem for p in (HERE / "V88").glob("*.lean")) != set(MODULES):
-        raise RuntimeError("V88 module list is out of sync")
     with workdir(args.output) as folder:
         # Snapshot this round before the lengthy dependency and kernel replay.
         # The next checkpoint can then be edited while this build is running.
@@ -382,6 +406,7 @@ def main():
         for mod in MODULES:
             name = Path("V88") / (mod + ".lean")
             shutil.copyfile(HERE / name, folder / name)
+        check_order(folder / "V88", MODULES)
         shutil.copy2(HERE / "Audit88.lean", folder)
         if args.roots:
             shutil.copy2(HERE / "Source88.lean", folder)

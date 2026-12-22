@@ -2103,6 +2103,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand proof in research/v88/orderhull.md conditional on the ground-price interface and two-axis rigidity. A compact family allows common mixtures to be read through its closed convex hull. Identifying a nonmaximal member requires additional information."
+    },
+    {
+      "id": "CYCLE-LAW-088",
+      "title": "Unpinned local means including all direct sums identify the full law at a fixed positive rate",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Cycle.measure in the joint Lean replay proves uniqueness for regular probabilities on any compact Hausdorff space with the indicated additive observations and bounded error in the maximum. The application to divided prices under the source rules in research/v88/cyclelaw.md is by hand."
+    },
+    {
+      "id": "CYCLE-COMMON-088",
+      "title": "A finite family of compact convex sets of local laws has a common tuple exactly when there is no unanimous cyclic reversal",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand proof of the tensor realization in research/v88/cycle.md, research/v88/cycleproof.md. V88.Cycle.separate and balance check finite profile separation and integral offsets. At finite places one may use matched arrays of full column rank. Comparing within each choice is essential."
+    },
+    {
+      "id": "CYCLE-BASE-088",
+      "title": "Varying rates and geometries can be separated before selecting the common tuple",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/cyclebase.md. The global estimate gives a uniform local scaling bound. Assume compactness, positive rates and convexity on each fixed rate and geometry. No conclusion that two unspecified or independent witnesses agree."
+    },
+    {
+      "id": "CYCLE-TRIANGLE-088",
+      "title": "Three two-site matrices distinguish pairwise overlap from joint feasibility in a family of unpinned local laws",
+      "kind": "research",
+      "status": "partial",
+      "notes": "The local mixture example in research/v88/cycleexamples.md assumes the existence of normalized prices at two primes and also permits the entry-only price. The exact gaps and all three strict signs are in V88.Cycle.rankings. No assertion of an obstruction inside the valid adelic family."
     }
   ]
 }

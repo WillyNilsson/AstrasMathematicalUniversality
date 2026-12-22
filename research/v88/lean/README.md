@@ -327,3 +327,11 @@ The decoder in `DiskFamily` acts on the sphere and the full space of absolutely 
 [Six modules and the numerical tests](../paddingchecks.md) · [Construction](../padding.md) · [Limitations](../paddingfield.md)
 
 The one-sample theorem in `PriceDecode` has explicit degree, size and denominator hypotheses. The number-field interpretation of those hypotheses remains a hand argument.
+
+## AY–BG · Common rows, arithmetic observations and common laws
+
+* [The factorial estimate](../ladderchecks.md), [matching](../matchedchecks.md) and [the scalar Gram identity](../tightchecks.md) have distinct formal scopes.
+* [The two additivity tests](../stable.md), [the direct-sum discrepancy](../gapchecks.md), [the binary measurements](../binarychecks.md) and [the order recovery](../orderchecks.md) concern values, maximizers and distributions under different assumptions.
+* [The cycle criterion](../cyclechecks.md) includes finite convex separation and a local law identification theorem. The arithmetic realization and the localization at fixed parameter pairs are hand arguments.
+
+The runner checks the order of local imports before the upstream build. In particular `LadderRound` must precede `LadderTel` in a clean build. The local module count includes proofs in the separate V88 replay. It is not a count of verified registry entries.
