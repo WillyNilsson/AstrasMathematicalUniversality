@@ -266,3 +266,14 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 |---|---|
 | [DemandRank](V88/DemandRank.lean), [DemandPick](V88/DemandPick.lean) | Unions of tight sets, shrinking a request and independent representatives. |
 | [DemandColor](V88/DemandColor.lean), [DemandMix](V88/DemandMix.lean) | Direct-sum colors, fractional covering and the exact partition into bases. |
+
+## AQ · Three cuts of a single abc tensor
+
+[What is mechanized](../markchecks.md) · [Main claims](../marks.md)
+
+| Modules | What to check |
+|---|---|
+| [PairBalance](V88/PairBalance.lean) | Simultaneous centering and the pointwise comparison of opposite directions. |
+| [TwoEnds](V88/TwoEnds.lean), [PrimeMass](V88/PrimeMass.lean) | Both limits and the product identities over the actual prime factors. |
+| [MarkedProduct](V88/MarkedProduct.lean), [MarkedEstimate](V88/MarkedEstimate.lean) | Coprime addition, the natural radical and equivalence of the two scalar estimates. |
+| [WedgeTail](V88/WedgeTail.lean), [RankTail](V88/RankTail.lean) | Binomial moment, selected mass, logarithmic rank bound and absorption. |

@@ -183,6 +183,13 @@ import V88.DemandRank
 import V88.DemandPick
 import V88.DemandColor
 import V88.DemandMix
+import V88.PairBalance
+import V88.TwoEnds
+import V88.PrimeMass
+import V88.MarkedProduct
+import V88.MarkedEstimate
+import V88.WedgeTail
+import V88.RankTail
 import Lean
 
 open Lean Elab Command in
@@ -973,3 +980,51 @@ run_cmd do
 #print axioms V88.Demand.sizes
 #check V88.Demand.pack
 #print axioms V88.Demand.pack
+#check V88.Mark.pair_eq
+#print axioms V88.Mark.pair_eq
+#check V88.Mark.center_exists
+#print axioms V88.Mark.center_exists
+#check V88.Mark.center_min
+#print axioms V88.Mark.center_min
+#check V88.Mark.cut
+#print axioms V88.Mark.cut
+#check V88.Mark.kernel_cosh
+#print axioms V88.Mark.kernel_cosh
+#check V88.Mark.error
+#print axioms V88.Mark.error
+#check V88.Mark.far
+#print axioms V88.Mark.far
+#check V88.Mark.near
+#print axioms V88.Mark.near
+#check V88.Mark.logs_radical
+#print axioms V88.Mark.logs_radical
+#check V88.Mark.logs_value
+#print axioms V88.Mark.logs_value
+#check V88.Mark.radical_end
+#print axioms V88.Mark.radical_end
+#check V88.Mark.height_end
+#print axioms V88.Mark.height_end
+#check V88.Mark.divisor_test
+#print axioms V88.Mark.divisor_test
+#check V88.Mark.mark_product
+#print axioms V88.Mark.mark_product
+#check V88.Mark.low
+#print axioms V88.Mark.low
+#check V88.Mark.high
+#print axioms V88.Mark.high
+#check V88.Mark.compare_iff
+#print axioms V88.Mark.compare_iff
+#check V88.Mark.scales_iff
+#print axioms V88.Mark.scales_iff
+#check V88.Mark.moment
+#print axioms V88.Mark.moment
+#check V88.Mark.submass
+#print axioms V88.Mark.submass
+#check V88.Mark.rank_log
+#print axioms V88.Mark.rank_log
+#check V88.Mark.weighted_rank
+#print axioms V88.Mark.weighted_rank
+#check V88.Mark.budget
+#print axioms V88.Mark.budget
+#check V88.Mark.absorb
+#print axioms V88.Mark.absorb

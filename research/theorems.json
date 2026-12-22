@@ -1823,6 +1823,34 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "See research/v88/sectorchecks.md. Coefficient of xy in the product of x+y and x−y vanishes in a single copy. Two copies restore feasibility. Exact instance and numerical multiprecision checks separated from the general proof."
+    },
+    {
+      "id": "MARKED-THREE-088",
+      "title": "Three cuts of one exterior sector give the three complementary determinant products and their exact prime loss curves",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/marks.md and markproof.md. Positive primitive rational addition triples. The matrix evaluation uses the prescribed-sector theorem. V88.Mark.center_min and center_exists check the minimizer. No assertion about a preferred global price."
+    },
+    {
+      "id": "MARKED-TAIL-088",
+      "title": "Rank-one primes are exact and extra prime contributions vanish uniformly relative to height",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/markrank.md and marktail.md. Cauchy-Binet, alternating vectors and integral matrices by hand. V88.Mark.submass, rank_log, weighted_rank and budget check parts of the tail estimate."
+    },
+    {
+      "id": "MARKED-ENDS-088",
+      "title": "The normalized loss sees logarithmic radical and height at opposite scales",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/marks.md and markscale.md. V88.Mark.radical_end, height_end, scales_iff for the actual prime sum and natural-number abc statement. From matrix values to the prime sum is a hand proof. The equivalence proves no bound on its own."
+    },
+    {
+      "id": "MARKED-UNIFORM-088",
+      "title": "A rank and maximal-minor inequality for arbitrarily large fixed sectors is equivalent to rational abc",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/markscale.md. Direct argument using uniform determinant and modular-rank estimates, independent of the two pressure identifications. Constants are allowed to depend on the chosen length. Lean checks the absorption inequality."
     }
   ]
 }

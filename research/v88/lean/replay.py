@@ -201,6 +201,13 @@ MODULES = (
     "DemandPick",
     "DemandColor",
     "DemandMix",
+    "PairBalance",
+    "TwoEnds",
+    "PrimeMass",
+    "MarkedProduct",
+    "MarkedEstimate",
+    "WedgeTail",
+    "RankTail",
 )
 
 

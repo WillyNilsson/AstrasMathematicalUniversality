@@ -334,3 +334,11 @@ Review handoff. [The Lean results and tests](v88/valuationchecks.md) cover the d
 [Splitting and rounding](v88/sectorround.md) keep only a bounded number of fractional requests. [The last step](v88/sectorbasis.md) uses integral packing in the reduction of a least-cost face, or a separate copy for each row in the symmetric case. Lean checks the independent representatives and the fractional covering step. The full estimate is by hand.
 
 Review handoff. Check the treatment of unbounded symmetric totals, release of whole copies and the exact valuation at the last exterior step. A next test is a common balanced sector encoding the three products of complementary minors in rank two.
+
+## AQ · Three cuts of one four-input tensor for abc
+
+[One family of integer arrays](v88/marks.md) gives all three prime sums attached to a primitive addition triple. The cut for $c$ reads $\log c$ at large distance. All three read $\log\operatorname{rad}(abc)$ together at small distance, with the indicated normalization. [The price formula](v88/markproof.md) holds on the unlabelled envelope and for each calibrated local price. [A finite inequality](v88/markscale.md) using ordinary rank drops and maximal-minor gcds for arbitrarily large fixed sectors is equivalent to rational abc.
+
+[The second determinantal divisor](v88/markrank.md) is exactly the selected integer at every length. Additional primes can decrease rank too. [Uniform control of their sum](v88/marktail.md) uses alternating vectors over every field and the singular values of a balanced two-by-two matrix.
+
+Review handoff. [The checks](v88/markchecks.md) include Lean proofs on the actual prime sums, the moment estimate and scalar inequalities. The matrix arguments and the fixed-length equivalence are by hand. This is a common arithmetic test and a reformulation. Proving the comparison between different cuts independently would require more than the separate matrix formulas.
