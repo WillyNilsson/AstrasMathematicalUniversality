@@ -237,3 +237,23 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 | [StackBound](V88/StackBound.lean), [StackTest](V88/StackTest.lean) | Fold arithmetic and the compound implication from finite weighted inequalities. |
 | [RecordFamily](V88/RecordFamily.lean) | Selection on the maximizing geometric fiber. |
 | [RowIdeal](V88/RowIdeal.lean), [BalancedRows](V88/BalancedRows.lean) | Local-global matrix maps and integer blocks preserving the Euclidean cost. |
+
+## AN · Cost of linear reports at one site
+
+[Reproduction and scope](../chargedchecks.md) · [Statement](../charged.md)
+
+| Modules | What to check |
+|---|---|
+| [Charges](V88/Charges.lean), [WordRanks](V88/WordRanks.lean), [WordQuotient](V88/WordQuotient.lean) | Word costs and descent to the quotient. |
+| [WordRows](V88/WordRows.lean), [DigitCost](V88/DigitCost.lean) | Supply on character coordinates and the digit criterion with basis words available. |
+| [CarryDigit](V88/CarryDigit.lean), [CarryMoments](V88/CarryMoments.lean), [CarryProduct](V88/CarryProduct.lean), [CarrySeparate](V88/CarrySeparate.lean), [CarryDepth](V88/CarryDepth.lean) | Lucas selector, vanishing on low degrees and nonvanishing on the carry, with the input size chosen at each prime and depth. |
+
+## AO · Three calculations with one determinant function
+
+[Reproduction and scope](../valuationchecks.md) · [Hand proof](../calculus.md)
+
+| Modules | What to check |
+|---|---|
+| [MinorTerm](V88/MinorTerm.lean), [BasisPrice](V88/BasisPrice.lean), [ThresholdMinor](V88/ThresholdMinor.lean) | Determinant expansion, valuation, choice of pivot, attainment and threshold at a maximizing basis. |
+| [Extrusion](V88/Extrusion.lean), [DyadicLaw](V88/DyadicLaw.lean) | Segment increment under explicit hypotheses and exact series of projection tails. |
+| [HingePrefix](V88/HingePrefix.lean), [TentRows](V88/TentRows.lean) | Convex duality of a sorted list and recovery from polynomial tent responses. |

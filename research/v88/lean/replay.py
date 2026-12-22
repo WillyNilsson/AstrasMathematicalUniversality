@@ -190,6 +190,13 @@ MODULES = (
     "CarryProduct",
     "CarrySeparate",
     "CarryDepth",
+    "MinorTerm",
+    "BasisPrice",
+    "ThresholdMinor",
+    "Extrusion",
+    "TentRows",
+    "DyadicLaw",
+    "HingePrefix",
 )
 
 

@@ -318,3 +318,11 @@ At one receiver [the exact rule](v88/charged.md) uses the maximum below the thre
 [A carry in a quadratic expression](v88/chargedcarry.md) separates the integer calculation from the one with binomial coefficients reduced modulo the prime. At every prime and depth $s$ the degree required on the selected inputs is $2p^s$, while the divided quadratic has mixed cost $2+s(p-1)$ in the indicated units. [A six-bit calculation](v88/chargedgap.md) has identical total determinant orders 374 and different sums of the first 36 orders, 149 versus 150. It gives a strict price gap at every positive distance between the two arithmetic inputs.
 
 Review handoff. [The checks](v88/chargedchecks.md) include a Lean proof of the degree lower bound for all primes and depths, conditional row and order calculations and direct integral tests. The complete comparison of prices remains a hand argument. The number of variables grows with depth, and the two matrices use different coefficient rings.
+
+## AO · One determinant function in three constructions
+
+[The comparison](v88/calculus.md) fixes an individual finite-place witness before any global estimate. The same maximum over bases, with the cost of the determinant **before reduction**, controls [exterior sectors](v88/localwedge.md) and [linear symmetric powers](v88/localpowers.md). The latter includes bad reduction and an exact boundary test. [A dyadic series](v88/bothstatistics.md) converts the two optimized values in a finite chart.
+
+[OpenAI's polynomial measurements](v88/tentprice.md) recover every intermediate determinant order at fixed positive rescaled valuation. In the six-bit example the first distinction occurs just above 5 for ideal windows and 10 for these polynomial measurements. Sending the valuation scale to zero loses it. The comparison uses OpenAI ATG Appendix B, ERH §7 and SAC §§10–11.
+
+Review handoff. [The Lean results and tests](v88/valuationchecks.md) cover the determinant pivot, slope argument, series of tails and two inversions. The pressure identifications are hand proofs. Check the score signs when scaling by a nonunit and the zero-momentum condition. The next step is to fix the degrees instead of maximizing over them.

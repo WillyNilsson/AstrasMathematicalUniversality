@@ -172,6 +172,13 @@ import V88.CarryMoments
 import V88.CarryProduct
 import V88.CarrySeparate
 import V88.CarryDepth
+import V88.MinorTerm
+import V88.BasisPrice
+import V88.ThresholdMinor
+import V88.Extrusion
+import V88.TentRows
+import V88.DyadicLaw
+import V88.HingePrefix
 import Lean
 
 open Lean Elab Command in
@@ -908,3 +915,35 @@ run_cmd do
 #print axioms V88.Carry.degree_barrier
 #check V88.Carry.saving
 #print axioms V88.Carry.saving
+#check V88.Valued.major_term
+#print axioms V88.Valued.major_term
+#check V88.Valued.coordinates
+#print axioms V88.Valued.coordinates
+#check V88.Valued.upper
+#print axioms V88.Valued.upper
+#check V88.Valued.exact_pivot
+#print axioms V88.Valued.exact_pivot
+#check V88.Valued.threshold
+#print axioms V88.Valued.threshold
+#check V88.Valued.extrusion
+#print axioms V88.Valued.extrusion
+#check V88.Valued.positive
+#print axioms V88.Valued.positive
+#check V88.Valued.upper_triangle
+#print axioms V88.Valued.upper_triangle
+#check V88.Valued.read_injective
+#print axioms V88.Valued.read_injective
+#check V88.Valued.dyadic_step
+#print axioms V88.Valued.dyadic_step
+#check V88.Valued.small_tail
+#print axioms V88.Valued.small_tail
+#check V88.Valued.dyadic_tail
+#print axioms V88.Valued.dyadic_tail
+#check V88.Valued.affine_le
+#print axioms V88.Valued.affine_le
+#check V88.Valued.sharp
+#print axioms V88.Valued.sharp
+#check V88.Valued.envelope
+#print axioms V88.Valued.envelope
+#check V88.Valued.dual
+#print axioms V88.Valued.dual

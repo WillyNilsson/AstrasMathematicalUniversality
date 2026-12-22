@@ -1774,6 +1774,34 @@
       "kind": "research",
       "status": "partial",
       "notes": "research/v88/chargedminors.md and chargedgap.md. Hand construction for each prime and depth, using the Lean degree separator, actual integer determinants and strict convexity. A statement about a change of valued input, not disagreement among calibrated prices on the same input."
+    },
+    {
+      "id": "VALUED-PIVOT-088",
+      "title": "The gain of a new form is the excess over a threshold computed in any optimal old basis",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/pricedbasis.md. V88.Valued.threshold for matrices over any nonarchimedean absolute field with an attained old optimum. Passage to integral operations and an integrated expression by hand."
+    },
+    {
+      "id": "VALUED-PRESSURE-088",
+      "title": "One determinant function for scored exterior and linear symmetric powers at a finite place",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/calculus.md, localwedge.md, localpowers.md. Fixed whole-plane price before domination, any number field. Hand proof using OpenAI ATG B.1 and ERH 7.8 for ordinary geometries, the two slopes and integral shears. No basis preservation on reduction required. Lean checks the pivot and extrusion implications only."
+    },
+    {
+      "id": "DYADIC-PRESSURE-088",
+      "title": "Exact conversion between the two pressures by dyadic changes of scale",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/bothstatistics.md. V88.Valued.dyadic_tail gives the series on every positive projection threshold. Measure identification, finite chart condition and integrals by hand."
+    },
+    {
+      "id": "VALUED-WINDOW-088",
+      "title": "Recover Smith orders and the same determinant function from OpenAI polynomial readings",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/tentprice.md. Deduced by hand from SAC 11.5 and 11.11 with fixed positive rescaled valuation. V88.Valued.read_injective, envelope and dual prove the triangular inversion and sorted prefix statements. The geometric specialization in SAC 11.13 has a different normalization."
     }
   ]
 }
