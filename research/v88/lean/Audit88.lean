@@ -239,6 +239,11 @@ import V88.PricePrecision
 import V88.PriceFactors
 import V88.PriceDecode
 import V88.PriceDigits
+import V88.LadderPrime
+import V88.LadderTel
+import V88.LadderTail
+import V88.LadderLocal
+import V88.LadderRound
 import Lean
 
 open Lean Elab Command in
@@ -1451,3 +1456,21 @@ run_cmd do
 #print axioms V88.Padding.enough
 #check V88.Padding.natural_factor
 #print axioms V88.Padding.natural_factor
+#check V88.Ladder.before
+#print axioms V88.Ladder.before
+#check V88.Ladder.after
+#print axioms V88.Ladder.after
+#check V88.Ladder.active
+#print axioms V88.Ladder.active
+#check V88.Ladder.increasing
+#print axioms V88.Ladder.increasing
+#check V88.Ladder.budget
+#print axioms V88.Ladder.budget
+#check V88.Ladder.tail
+#print axioms V88.Ladder.tail
+#check V88.Ladder.local_control
+#print axioms V88.Ladder.local_control
+#check V88.Ladder.rank_control
+#print axioms V88.Ladder.rank_control
+#check V88.Ladder.rounded
+#print axioms V88.Ladder.rounded

@@ -79,4 +79,4 @@ For fixed $K,q$, (22) for all marked inputs with one suitable integer $C$ is equ
 
 This construction spends $O_q((1+\log B)^2)$ tensor factors, but their factorial entries may have exponentially many bits compared with $\log B$. It is a mathematical comparison of information and inequalities. It gives no efficient algorithm and no independent proof of (22). The common arithmetic estimate on these **pairs** remains the essential additional input.
 
-**Review handoff.** Check clipping with the lower identity block, the two weights $e_v f_v/d$ and $f_v/d$, and the direction of the rounding error. Independent calculations and a separate Lean check of the comparison steps are pending.
+**Review handoff.** Check clipping with the lower identity block, the two weights $e_v f_v/d$ and $f_v/d$, and the direction of the rounding error. See the [independent calculations, partial Lean checks and exact reduction of factorial entries](ladderchecks.md).

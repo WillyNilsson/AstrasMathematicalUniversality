@@ -257,6 +257,11 @@ MODULES = (
     "PriceFactors",
     "PriceDecode",
     "PriceDigits",
+    "LadderPrime",
+    "LadderTel",
+    "LadderTail",
+    "LadderLocal",
+    "LadderRound",
 )
 
 
