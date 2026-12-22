@@ -1907,6 +1907,27 @@
       "kind": "research",
       "status": "partial",
       "notes": "See research/v88/mirror.md. On the enlarged positive cone, even the height of the cut for c is large. Lean checks the strict binomial ratio and separation lemmas. The eigenvalue identification, content, asymptotics and unbounded discrepancy are by hand."
+    },
+    {
+      "id": "FOURTEST-088",
+      "title": "Rational abc in both source conventions is equivalent to the determinant and modular ranks of three fixed four-by-four regroupings for every coefficient above an explicit threshold",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/fourtest.md and research/v88/lean/V88/FourTest.lean, SharedAbc.lean. The independent Lean 4.36 comparison build proves both iff statements for the explicit signed array, without either source abc proof. This external project has its own audit and is not promoted in the main Astra audit."
+    },
+    {
+      "id": "FOURBOUND-088",
+      "title": "The critical coefficient in the size-four criterion fails, as do all smaller positive coefficients",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/fourproof.md. V88.SixPoint.test_fails proves this on the actual three matrices via two elementary covers and a power-of-three sequence. Separate comparison build."
+    },
+    {
+      "id": "VIA-CUTS-088",
+      "title": "The AAC theorem supplies the sharp rank test and the pinned OpenAI conjecture statement via those same three matrices",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/lean/Source88.lean. Separate roots build importing Theorems.Abc and the unmodified OAI.NumberTheory.ABC.Basic. This does not replay the separate OpenAI proof or show equality of selected proof witnesses."
     }
   ]
 }

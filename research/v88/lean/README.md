@@ -6,7 +6,7 @@ This is a separate comparison build, using the [V87 environment and source pins]
 python3 -B research/v88/lean/replay.py ../abc-lean-v87
 ```
 
-Optionally supply `--openai ../math` with the V87 pinned OpenAI files available under `../math/lean/`. The runner imports the V87 manifest and compatibility edits, checks the same hashes, builds and replays its modules and audit, then builds and replays the V88 modules with a new declaration audit. It checks the source lists against the module lists. `--output PATH` keeps the fresh build in a directory that must not exist beforehand. `--roots` also repeats the V87 upstream proof dependency check.
+Optionally supply `--openai ../math` with the V87 pinned OpenAI files available under `../math/lean/`. The runner imports the V87 manifest and compatibility edits, checks the same hashes, builds and replays its modules and audit, then builds and replays the V88 modules with a new declaration audit. It checks the source lists against the module lists. `--output PATH` keeps the fresh build in a directory that must not exist beforehand. `--roots` also repeats the V87 upstream proof dependency check and compiles, audits and replays [the application to the imported AAC proof](Source88.lean).
 
 | Module | What to check |
 |---|---|
@@ -18,7 +18,7 @@ Optionally supply `--openai ../math` with the V87 pinned OpenAI files available 
 
 ## From the actual crossing identity to a common coordinate system
 
-[books.py](books.py) adds seven files at the same OpenAI pin to the previous manifest. The original source SHA-256 digests are checked before adaptation. Three files require proof-only edits on Mathlib 4.36. The runner also checks their resulting bytes. The edits qualify `Matrix.mul_apply`, add `Finsupp.single_apply` to a simplification, and specify the product type and membership proof in a convex-hull argument. No theorem statements are edited.
+[books.py](books.py) adds seven geometry and spectral files plus the unmodified `OAI.NumberTheory.ABC.Basic` at the same OpenAI pin to the previous manifest. The original source SHA-256 digests are checked before adaptation. Three files require proof-only edits on Mathlib 4.36. The runner also checks their resulting bytes. The edits qualify `Matrix.mul_apply`, add `Finsupp.single_apply` to a simplification, and specify the product type and membership proof in a convex-hull argument. No theorem statements are edited.
 
 | Module | What to check |
 |---|---|
@@ -297,3 +297,9 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 | [DivisionRolle](V88/DivisionRolle.lean), [PositiveRays](V88/PositiveRays.lean) | Root counts with multiplicity after dividing by a power. Induction on the number of powers. |
 | [RayMoments](V88/RayMoments.lean), [RayChannel](V88/RayChannel.lean) | Normalized readings, degrees, root multiplicity and joint prefix bound. |
 | [BinomialRatio](V88/BinomialRatio.lean), [LossGroups](V88/LossGroups.lean) | Strict coefficient ratios on two positive points, modular separation and simultaneous losses. |
+
+## AT · The fixed four-by-four criterion
+
+[Statement](../fourtest.md) · [Index of all thirteen modules and the optional application](../fourchecks.md)
+
+The normal comparison build proves `V88.SixPoint.fixed_size` and `V88.SixPoint.openai_fixed` in both directions. It also proves `V88.SixPoint.test_fails` at and below the boundary. The additional `--roots` pass applies these to the pinned AAC theorem. It does not import the separate OpenAI proof. The actual statement module is included in both modes.

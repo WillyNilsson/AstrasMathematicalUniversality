@@ -358,3 +358,13 @@ Review handoff. [The proof checks](v88/pairedchecks.md) separate Lean factorizat
 [The joint zero bound](v88/rayprefix.md) is sharp. For $k\le m+1$ positive points, changing weights can hide at most $k-1$ initial eigenvalue readings across all three cuts. Every split of $k-1$ can be hidden. [The modular spectral formula](v88/cutprime.md) works at every prime above $2m$ and can fail below it.
 
 Review handoff. [The six new Lean modules and checks](v88/mixchecks.md) cover the normalized prefix bound and parts of the loss calculation. The construction and matrix identities remain hand proofs. Next test how much of the failure is forced by interchanging the summands, separating conditional uses of abc from elementary counterexamples.
+
+## AT · A sharp common test in one fixed size
+
+[Three four-by-four matrices](v88/fourtest.md), all regroupings of one signed binary array, suffice for rational abc. The coefficient on the total modular rank loss must be strictly greater than
+$$
+ \frac{\log4}{\log4+3\log(4/3)}=0.6163114534\ldots .
+$$
+The family of estimates for all larger coefficients is **equivalent** to conventional rational abc. Each smaller positive coefficient and equality fail. [The proof](v88/fourproof.md) retains the extra factors in the determinants via the degree-six discriminant and uses a degree-two change of triple when the third determinant is too small. The extra factors explain the coefficient below one.
+
+Review handoff. [The comparison build](v88/fourchecks.md) proves both implications for the actual matrices, with ordinary prime support, and identifies the precise OpenAI and AAC statement conventions. The separate roots application uses the AAC proof to obtain the matrix test and routes it to the pinned OpenAI definition. The separate OpenAI proof is not imported. This gives a common arithmetic **criterion** with an exact threshold, leaving open how far the proof mechanisms themselves agree.

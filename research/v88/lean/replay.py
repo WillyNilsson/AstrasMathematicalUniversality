@@ -219,6 +219,19 @@ MODULES = (
     "RayChannel",
     "BinomialRatio",
     "LossGroups",
+    "SixDivisor",
+    "RadLog",
+    "SixHeight",
+    "SmithFour",
+    "SixLoss",
+    "SixWide",
+    "SixSlope",
+    "SixEndpoint",
+    "SixCriterion",
+    "SignedFour",
+    "OneArray",
+    "FourTest",
+    "SharedAbc",
 )
 
 
@@ -308,6 +321,8 @@ def main():
             name = Path("V88") / (mod + ".lean")
             shutil.copyfile(HERE / name, folder / name)
         shutil.copy2(HERE / "Audit88.lean", folder)
+        if args.roots:
+            shutil.copy2(HERE / "Source88.lean", folder)
         get_sources(folder, args.openai)
         get_books(folder, args.openai, MATH)
         (folder / "V87").mkdir()
@@ -343,6 +358,17 @@ def main():
         run(folder, env, lean, "-DwarningAsError=true", "Audit88.lean")
         for mod in MODULES:
             run(folder, env, checker, "-v", "V88." + mod)
+        if args.roots:
+            run(
+                folder,
+                env,
+                lean,
+                "-DwarningAsError=true",
+                "-o",
+                "Source88.olean",
+                "Source88.lean",
+            )
+            run(folder, env, checker, "-v", "Source88")
     print("V87 and V88 proof replay completed")
 
 

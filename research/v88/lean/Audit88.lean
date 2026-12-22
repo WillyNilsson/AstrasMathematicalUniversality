@@ -201,6 +201,19 @@ import V88.RayMoments
 import V88.RayChannel
 import V88.BinomialRatio
 import V88.LossGroups
+import V88.SixDivisor
+import V88.RadLog
+import V88.SixHeight
+import V88.SmithFour
+import V88.SixLoss
+import V88.SixWide
+import V88.SixSlope
+import V88.SixEndpoint
+import V88.SixCriterion
+import V88.SignedFour
+import V88.OneArray
+import V88.FourTest
+import V88.SharedAbc
 import Lean
 
 open Lean Elab Command in
@@ -1105,3 +1118,95 @@ run_cmd do
 #print axioms V88.Mixture.small_groups
 #check V88.Mixture.separated_groups
 #print axioms V88.Mixture.separated_groups
+#check V88.SixPoint.discriminant
+#print axioms V88.SixPoint.discriminant
+#check V88.SixPoint.coprime_AD
+#print axioms V88.SixPoint.coprime_AD
+#check V88.SixPoint.content
+#print axioms V88.SixPoint.content
+#check V88.SixPoint.normalize
+#print axioms V88.SixPoint.normalize
+#check V88.SixPoint.rad_abc
+#print axioms V88.SixPoint.rad_abc
+#check V88.SixPoint.produce
+#print axioms V88.SixPoint.produce
+#check V88.SixPoint.six_estimate
+#print axioms V88.SixPoint.six_estimate
+#check V88.SixPoint.smith_det
+#print axioms V88.SixPoint.smith_det
+#check V88.SixPoint.smith_rank
+#print axioms V88.SixPoint.smith_rank
+#check V88.SixPoint.residue_eq
+#print axioms V88.SixPoint.residue_eq
+#check V88.SixPoint.cut_eq
+#print axioms V88.SixPoint.cut_eq
+#check V88.SixPoint.cut_bounds
+#print axioms V88.SixPoint.cut_bounds
+#check V88.SixPoint.total_bounds
+#print axioms V88.SixPoint.total_bounds
+#check V88.SixPoint.wide_normalize
+#print axioms V88.SixPoint.wide_normalize
+#check V88.SixPoint.second_cover
+#print axioms V88.SixPoint.second_cover
+#check V88.SixPoint.extend_all
+#print axioms V88.SixPoint.extend_all
+#check V88.SixPoint.forward
+#print axioms V88.SixPoint.forward
+#check V88.SixPoint.converse
+#print axioms V88.SixPoint.converse
+#check V88.SixPoint.iff_third
+#print axioms V88.SixPoint.iff_third
+#check V88.SixPoint.iff_max
+#print axioms V88.SixPoint.iff_max
+#check V88.SixPoint.sequence
+#print axioms V88.SixPoint.sequence
+#check V88.SixPoint.no_unit
+#print axioms V88.SixPoint.no_unit
+#check V88.SixPoint.no_endpoint
+#print axioms V88.SixPoint.no_endpoint
+#check V88.SixPoint.no_larger_max
+#print axioms V88.SixPoint.no_larger_max
+#check V88.SixPoint.log_standard
+#print axioms V88.SixPoint.log_standard
+#check V88.SixPoint.third_iff
+#print axioms V88.SixPoint.third_iff
+#check V88.SixPoint.highest_iff
+#print axioms V88.SixPoint.highest_iff
+#check V88.SixPoint.sharp
+#print axioms V88.SixPoint.sharp
+#check V88.SixPoint.reduce_frame
+#print axioms V88.SixPoint.reduce_frame
+#check V88.SixPoint.frame_det
+#print axioms V88.SixPoint.frame_det
+#check V88.SixPoint.frame_rank
+#print axioms V88.SixPoint.frame_rank
+#check V88.SixPoint.frames
+#print axioms V88.SixPoint.frames
+#check V88.SixPoint.represent
+#print axioms V88.SixPoint.represent
+#check V88.SixPoint.actual_det
+#print axioms V88.SixPoint.actual_det
+#check V88.SixPoint.actual_rank
+#print axioms V88.SixPoint.actual_rank
+#check V88.SixPoint.reduction
+#print axioms V88.SixPoint.reduction
+#check V88.SixPoint.drops_eq
+#print axioms V88.SixPoint.drops_eq
+#check V88.SixPoint.measured_eq
+#print axioms V88.SixPoint.measured_eq
+#check V88.SixPoint.test_iff
+#print axioms V88.SixPoint.test_iff
+#check V88.SixPoint.fixed_size
+#print axioms V88.SixPoint.fixed_size
+#check V88.SixPoint.test_sharp
+#print axioms V88.SixPoint.test_sharp
+#check V88.SixPoint.test_fails
+#print axioms V88.SixPoint.test_fails
+#check V88.SixPoint.same_radical
+#print axioms V88.SixPoint.same_radical
+#check V88.SixPoint.standard_iff_openai
+#print axioms V88.SixPoint.standard_iff_openai
+#check V88.SixPoint.openai_fixed
+#print axioms V88.SixPoint.openai_fixed
+#check V88.SixPoint.openai_sharp
+#print axioms V88.SixPoint.openai_sharp

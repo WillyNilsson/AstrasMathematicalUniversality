@@ -1,10 +1,14 @@
-"""Seven further OpenAI modules at the V87 pin, with proof-only compatibility edits."""
+"""Supplementary OpenAI modules at the V87 pin, with proof-only compatibility edits."""
 
 from hashlib import sha256
 import urllib.error
 import urllib.request
 
 BOOKS = (
+    (
+        "a5954693027ba9fe7d0419c87618cafaaeaf83721fce8975d7bb2d95e34ed80e",
+        "OAI/NumberTheory/ABC/Basic.lean",
+    ),
     (
         "0b3223ddbbdd881f4fbd0d8a05406e10c3e385b3f09521e181f163d36eac465f",
         "OAI/NumberTheory/Transcendence/Shared/Compound.lean",
