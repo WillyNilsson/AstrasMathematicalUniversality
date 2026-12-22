@@ -408,3 +408,9 @@ Review handoff. [The separate build and exact controls](v88/paddingchecks.md) co
 Review handoff. Check the first block up to $p-1$, the summability over later factorial blocks, and the normalization of the determinant column. A comparison of losses on a specified pair asks for more than knowing that two separate product margins are nonnegative. Independent checks of the reformulation follow.
 
 [Uniform constants and smaller entries](v88/ladderchecks.md) follow from a telescoping majorant and reduction modulo an integer divisible by suitable minors. Five modules in the separate Lean build check the local bound and the rounding steps. The extended run has 71,101 controls, including a counterexample to keeping only the distinct prime divisors of the modulus. The order criterion over a general field remains a hand argument.
+
+## AZ · Matching the infinite terms, preserving the finite data
+
+[A common presentation](v88/matched.md) makes the absolute sums, Euclidean Gram matrices and every archimedean price agree on the two sides, while keeping each side's own integral row module at all finite places. For the two-site factorial criterion, the order of the actual margins then has the same meaning for both sources at the specified rate. Three [separate Lean modules](v88/matchedchecks.md) cover the row and moment theorem.
+
+[The obstruction at 3](v88/localfailure.md) grows without bound on an explicit sequence of the actual inputs, even for coefficients above the threshold. No termwise proof by a locally favorable sign at every place can establish the comparison. Review handoff. Check the normalization of the two margins and the difference between finite and infinite row maps. Next determine what a collection of these orders can identify about higher tensors and their local laws.

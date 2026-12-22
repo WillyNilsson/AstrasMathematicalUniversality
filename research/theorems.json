@@ -2012,6 +2012,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "Hand result in research/v88/factorial.md. Lean checks the unramified local error, summability and rounding as detailed in research/v88/ladderchecks.md. Factorial stacks approximate the weighted rank loss to bounded additive error. Opposite sides of an equal-rank tensor comparison recover the sharp threshold. This does not prove that the separate product inequalities imply the required order."
+    },
+    {
+      "id": "MATCHED-088",
+      "title": "Equal absolute sums and Gram matrices with separate original integral row modules",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/matched.md. Lean proves simultaneous equality for row observations homogeneous of degrees one to three and preservation of row spans. Interpretation for the two sources and the order comparison are hand arguments."
+    },
+    {
+      "id": "PRIMESIGN-088",
+      "title": "Unbounded obstruction to a placewise proof of the factorial comparison",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand result in research/v88/localfailure.md with 3-power inputs. It rules out a sign argument term by term, while leaving global comparisons open."
     }
   ]
 }

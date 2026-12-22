@@ -244,6 +244,9 @@ import V88.LadderTel
 import V88.LadderTail
 import V88.LadderLocal
 import V88.LadderRound
+import V88.MatchWeights
+import V88.MatchRows
+import V88.MatchTest
 import Lean
 
 open Lean Elab Command in
@@ -1474,3 +1477,13 @@ run_cmd do
 #print axioms V88.Ladder.rank_control
 #check V88.Ladder.rounded
 #print axioms V88.Ladder.rounded
+#check V88.Match.exists_weights
+#print axioms V88.Match.exists_weights
+#check V88.Match.rows
+#print axioms V88.Match.rows
+#check V88.Match.equal
+#print axioms V88.Match.equal
+#check V88.Match.same
+#print axioms V88.Match.same
+#check V88.Match.pair_test
+#print axioms V88.Match.pair_test

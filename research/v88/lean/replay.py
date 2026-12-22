@@ -262,6 +262,9 @@ MODULES = (
     "LadderTail",
     "LadderLocal",
     "LadderRound",
+    "MatchWeights",
+    "MatchRows",
+    "MatchTest",
 )
 
 
