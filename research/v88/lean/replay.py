@@ -509,6 +509,13 @@ MODULES = (
     "WeightTogether",
     "WeightZero",
     "WeightExample",
+    "TraceAlign",
+    "TraceTilt",
+    "TraceChange",
+    "TraceRead",
+    "TracePair",
+    "TraceTail",
+    "TraceIndicator",
 )
 
 

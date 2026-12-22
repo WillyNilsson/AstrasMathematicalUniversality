@@ -490,6 +490,13 @@ import V88.WeightResult
 import V88.WeightTogether
 import V88.WeightZero
 import V88.WeightExample
+import V88.TraceAlign
+import V88.TraceTilt
+import V88.TraceChange
+import V88.TraceRead
+import V88.TracePair
+import V88.TraceTail
+import V88.TraceIndicator
 import Lean
 
 open Lean Elab Command in
@@ -2496,3 +2503,19 @@ run_cmd do
 #print axioms V88.Stable.no_loss
 #check V88.Stable.finite_gap
 #print axioms V88.Stable.finite_gap
+#check V88.TraceLoss.aligned
+#print axioms V88.TraceLoss.aligned
+#check V88.TraceLoss.bracket
+#print axioms V88.TraceLoss.bracket
+#check V88.TraceLoss.change
+#print axioms V88.TraceLoss.change
+#check V88.TraceLoss.aggregate
+#print axioms V88.TraceLoss.aggregate
+#check V88.TraceLoss.readout
+#print axioms V88.TraceLoss.readout
+#check V88.TraceLoss.pair
+#print axioms V88.TraceLoss.pair
+#check V88.TraceLoss.tail
+#print axioms V88.TraceLoss.tail
+#check V88.TraceLoss.distinguish
+#print axioms V88.TraceLoss.distinguish

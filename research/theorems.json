@@ -2411,6 +2411,27 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 §BZ frequencyjoint.md. V88.Stable.joint and no_loss prove the abstract criteria at positive weights. The residue-field and whole-plane characterizations and numerical rate comparison are hand arguments."
+    },
+    {
+      "id": "TRACE-ALIGN-088",
+      "title": "One matching from mixed products and equal trace totals",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.TraceLoss.aligned proves finite numerical alignment with variable scales. The geometric specialization to possibly uncalibrated local extensions is a hand proof in research/v88/tracegapblock.md."
+    },
+    {
+      "id": "TRACE-GAP-088",
+      "title": "Complementary trace perturbations test the ambiguity of an ordinary extension",
+      "kind": "research",
+      "status": "partial",
+      "notes": "At one nontrivial finite place assume the one-place budget for the chosen compact family. A local integral basis and divisibility in ground uniformizer steps are required. The group and arithmetic interpretation is by hand, with Lean support for the slope, pair and tail. See research/v88/tracegap.md. No example of nonunique extension is asserted."
+    },
+    {
+      "id": "TRACE-COVER-088",
+      "title": "A one-place optimized height bound forces every orbit to be represented on each finite list",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof using ideal lattices, one separating tensor, a scalar comparison, and the trace matching lemma. See research/v88/tracegapcover.md. No individual everywhere finite price or uniqueness of extension is concluded."
     }
   ]
 }

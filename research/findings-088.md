@@ -570,3 +570,9 @@ Review handoff. [Eleven Lean modules and controls](v88/stabilitychecks.md) cover
 [The product formula](v88/frequency.md) replaces direct-sum expressions by products using multiplicities chosen from the ordinary geometry, independently of the prime. [Two tangents and compact selection](v88/frequencyproof.md) handle even unbounded losses. [Equality with the separate minima](v88/frequencyjoint.md) detects one common optimizer. At zero loss the full-family criterion also has a residue-field interpretation. Two actual diagonal matrices illustrate the distinction at positive rates.
 
 Review handoff. [Twelve Lean modules and controls](v88/frequencychecks.md) cover the numerical result through compact optimization and integer schedules. The application to local prices and the residue-field criterion are by hand. Next ask whether allowing the expression to grow with the scale can recover joint distributions of the losses.
+
+## CA · Two scalar perturbations test uniqueness of geometric extension
+
+[Complementary trace arrays](v88/tracegap.md) have identical ordinary costs. The difference between separate and joint optimization detects the spread of their place responses. At one completely split prime satisfying the one-place height bound, all these differences vanish exactly when the ordinary extension is unique. [Mixed products and integral projections](v88/tracegapblock.md) handle uncalibrated optimizers and ramification. [A small ideal element](v88/tracegapcover.md) forces every orbit to occur for any finite list.
+
+Review handoff. [Seven Lean modules and exact controls](v88/tracegapchecks.md) cover numerical steps, including the affine tails. The field interpretation and arithmetic coverage are hand arguments. No actual nonunique geometry has been exhibited. Next ask what can be reconstructed about the extensions from the optimized losses alone.
