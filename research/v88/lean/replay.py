@@ -197,6 +197,10 @@ MODULES = (
     "TentRows",
     "DyadicLaw",
     "HingePrefix",
+    "DemandRank",
+    "DemandPick",
+    "DemandColor",
+    "DemandMix",
 )
 
 

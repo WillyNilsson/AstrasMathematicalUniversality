@@ -179,6 +179,10 @@ import V88.Extrusion
 import V88.TentRows
 import V88.DyadicLaw
 import V88.HingePrefix
+import V88.DemandRank
+import V88.DemandPick
+import V88.DemandColor
+import V88.DemandMix
 import Lean
 
 open Lean Elab Command in
@@ -947,3 +951,25 @@ run_cmd do
 #print axioms V88.Valued.envelope
 #check V88.Valued.dual
 #print axioms V88.Valued.dual
+#check V88.Demand.tight_union
+#print axioms V88.Demand.tight_union
+#check V88.Demand.largest
+#print axioms V88.Demand.largest
+#check V88.Demand.shrink
+#print axioms V88.Demand.shrink
+#check V88.Demand.singleton_choice
+#print axioms V88.Demand.singleton_choice
+#check V88.Demand.rado
+#print axioms V88.Demand.rado
+#check V88.Demand.direct_rank
+#print axioms V88.Demand.direct_rank
+#check V88.Demand.color
+#print axioms V88.Demand.color
+#check V88.Demand.sub_count
+#print axioms V88.Demand.sub_count
+#check V88.Demand.fractional
+#print axioms V88.Demand.fractional
+#check V88.Demand.sizes
+#print axioms V88.Demand.sizes
+#check V88.Demand.pack
+#print axioms V88.Demand.pack

@@ -1802,6 +1802,27 @@
       "kind": "research",
       "status": "partial",
       "notes": "See research/v88/tentprice.md. Deduced by hand from SAC 11.5 and 11.11 with fixed positive rescaled valuation. V88.Valued.read_injective, envelope and dual prove the triangular inversion and sorted prefix statements. The geometric specialization in SAC 11.13 has a different normalization."
+    },
+    {
+      "id": "DEMAND-PACK-088",
+      "title": "Fractional covering by independent sets of total integral weight gives a partition into independent lists",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Demand.rado, color, pack for actual vector families over an arbitrary field, including finite fields. See research/v88/sectorbasis.md. Reduction of a tight face of the determinant problem and LP duality are hand steps."
+    },
+    {
+      "id": "SECTOR-PRICE-088",
+      "title": "A prescribed exterior or linear symmetric coefficient sector has a uniform logarithmic squared error to its pressure dual at bounded density",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/sector.md, sectorround.md and sectorbasis.md. Hand proof. All feasible exterior totals, feasible symmetric totals from the row count onward. No agreement claim at a single finite length. Lean covers the independent packing step."
+    },
+    {
+      "id": "SECTOR-COUNTER-088",
+      "title": "Feasible linear symmetric totals can give a zero tensor before the row count",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "See research/v88/sectorchecks.md. Coefficient of xy in the product of x+y and x−y vanishes in a single copy. Two copies restore feasibility. Exact instance and numerical multiprecision checks separated from the general proof."
     }
   ]
 }

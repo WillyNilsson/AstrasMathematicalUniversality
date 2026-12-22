@@ -326,3 +326,11 @@ Review handoff. [The checks](v88/chargedchecks.md) include a Lean proof of the d
 [OpenAI's polynomial measurements](v88/tentprice.md) recover every intermediate determinant order at fixed positive rescaled valuation. In the six-bit example the first distinction occurs just above 5 for ideal windows and 10 for these polynomial measurements. Sending the valuation scale to zero loses it. The comparison uses OpenAI ATG Appendix B, ERH §7 and SAC §§10–11.
 
 Review handoff. [The Lean results and tests](v88/valuationchecks.md) cover the determinant pivot, slope argument, series of tails and two inversions. The pressure identifications are hand proofs. Check the score signs when scaling by a nonunit and the zero-momentum condition. The next step is to fix the degrees instead of maximizing over them.
+
+## AP · The same prescribed sector at every place
+
+[The sector comparison](v88/sector.md) removes the maximization over degrees in the limit. The price at any feasible count vector of bounded density is within $O(\log^2(n+1))$ of the common prediction at length $n$, with a uniform error independent of the prime and determinant costs. The exterior result starts at one copy. For linear symmetric powers the number of rows suffices. A [two-row cancellation](v88/sectorchecks.md) shows why some length condition is needed.
+
+[Splitting and rounding](v88/sectorround.md) keep only a bounded number of fractional requests. [The last step](v88/sectorbasis.md) uses integral packing in the reduction of a least-cost face, or a separate copy for each row in the symmetric case. Lean checks the independent representatives and the fractional covering step. The full estimate is by hand.
+
+Review handoff. Check the treatment of unbounded symmetric totals, release of whole copies and the exact valuation at the last exterior step. A next test is a common balanced sector encoding the three products of complementary minors in rank two.

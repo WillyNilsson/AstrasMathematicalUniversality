@@ -257,3 +257,12 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 | [MinorTerm](V88/MinorTerm.lean), [BasisPrice](V88/BasisPrice.lean), [ThresholdMinor](V88/ThresholdMinor.lean) | Determinant expansion, valuation, choice of pivot, attainment and threshold at a maximizing basis. |
 | [Extrusion](V88/Extrusion.lean), [DyadicLaw](V88/DyadicLaw.lean) | Segment increment under explicit hypotheses and exact series of projection tails. |
 | [HingePrefix](V88/HingePrefix.lean), [TentRows](V88/TentRows.lean) | Convex duality of a sorted list and recovery from polynomial tent responses. |
+
+## AP · Exact degree requests
+
+[Reproduction and scope](../sectorchecks.md) · [Theorem](../sector.md)
+
+| Modules | What to check |
+|---|---|
+| [DemandRank](V88/DemandRank.lean), [DemandPick](V88/DemandPick.lean) | Unions of tight sets, shrinking a request and independent representatives. |
+| [DemandColor](V88/DemandColor.lean), [DemandMix](V88/DemandMix.lean) | Direct-sum colors, fractional covering and the exact partition into bases. |
