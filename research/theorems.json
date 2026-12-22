@@ -1956,6 +1956,34 @@
       "kind": "research",
       "status": "partial",
       "notes": "See research/v88/readmarks.md. Lean checks disjointness by ratios, finite error bounds and order detection under isolation. The arithmetic interpretation and classification with restricted coefficients are hand proofs. Examples of realization use fixed-field abc."
+    },
+    {
+      "id": "VIEWNORM-088",
+      "title": "Exact metric on the rank readings under covers",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/viewnorm.md. Lean proves equality of the directed systems of bounds assuming separating covers. The arithmetic isolation argument and passage to geometric masses are hand proofs."
+    },
+    {
+      "id": "VIEWINVERSE-088",
+      "title": "Stable reconstruction from three quadratic changes of representation",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/threeviews.md and research/v88/viewinverse.md. Lean verifies the separated maps, recovery of absolutely summable signed input from the paired equations, and sharp upper bound for sensitivity. Arithmetic interpretation and coverage are hand proofs."
+    },
+    {
+      "id": "VIEWLIMIT-088",
+      "title": "Universal obstruction for two arbitrary quadratic maps and sharp weighted bound",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/viewlimit.md. Lean checks the alternating lists for a group action with finite coincidence sets, signed cancellation, and weighted clipping. Deck involutions, realization and optimality conclusions are by hand."
+    },
+    {
+      "id": "VIEWFIELD-088",
+      "title": "Two quadratic views distinguish some fields and reveal a descent constraint",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "research/v88/viewfield.md. Hand classification for the two separated maps and the change from Q to Q(sqrt(5)). Realization of the specified profiles assumes fixed-field abc."
     }
   ]
 }

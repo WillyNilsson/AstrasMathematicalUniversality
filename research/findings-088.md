@@ -384,3 +384,11 @@ Review handoff. [The three formal checks](v88/contactchecks.md) cover the ration
 [One fixed array](v88/allcovers.md) after rational changes detects the missing inequality. The worst discrepancy of the four-by-four test, multiplied by the degree of the map before taking the supremum, equals the total mass minus two. This yields a criterion over every fixed number field. [The inverse problem](v88/readmarks.md) has a precise degree cutoff. The normalized rank readings recover each marked deficit and the determinant heights recover its total archimedean exposure. Moving-prime loss and a fixed finite prime can remain indistinguishable.
 
 Review handoff. [Five additional Lean modules and exact diagnostics](v88/coverchecks.md) cover the arbitrary-field ranks, finite identities, conditional detection, and the separation and error bounds in the construction. The general geometry and number-field passages remain hand proofs. Next examine the joint information in a small number of fixed incomplete representations.
+
+## AW · Three quadratic changes are necessary and sufficient for stability
+
+[Three specified quadratic changes](v88/threeviews.md) recover the entire global deficit list with total error at most twice the sum of the three output errors. [Two never suffice uniformly](v88/viewlimit.md). More generally the optimal lower bound for weighted output distances is half the sum of the weights after discarding the two largest. The same constant holds for the [metric read from the four-by-four ranks](v88/viewnorm.md). Each output here is a **list**, potentially infinite.
+
+[Exact uniqueness can depend on the field](v88/viewfield.md). The first two maps distinguish every rational-field list, while the two conjugate roots of $T^2-3T+1$ can be assigned different masses over $\mathbb Q(\sqrt5)$ and give identical output lists. Base extension of a fixed rational sequence cannot introduce this ambiguity.
+
+Review handoff. [The formal core and checks](v88/viewchecks.md) include [actual reconstruction in the full summable space](v88/lean/V88/DiskFamily.lean). Arithmetic input, classification of the ambiguity and the final hand arguments for optimality require review. Next isolate what happens when the same local datum must be used across several tests, or when changing representations repeatedly.

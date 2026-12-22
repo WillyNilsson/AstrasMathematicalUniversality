@@ -240,6 +240,17 @@ MODULES = (
     "CoverScore",
     "CoverRead",
     "CoverSubstitute",
+    "SignedReading",
+    "MassView",
+    "DiskView",
+    "MassPool",
+    "MassInverse",
+    "DiskPair",
+    "DiskFamily",
+    "ThreePositions",
+    "PathRead",
+    "PathExist",
+    "WorstTwo",
 )
 
 

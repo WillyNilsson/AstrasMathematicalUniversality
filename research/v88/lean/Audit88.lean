@@ -222,6 +222,17 @@ import V88.CoverFiber
 import V88.CoverScore
 import V88.CoverRead
 import V88.CoverSubstitute
+import V88.SignedReading
+import V88.MassView
+import V88.DiskView
+import V88.MassPool
+import V88.MassInverse
+import V88.DiskPair
+import V88.DiskFamily
+import V88.ThreePositions
+import V88.PathRead
+import V88.PathExist
+import V88.WorstTwo
 import Lean
 
 open Lean Elab Command in
@@ -1286,3 +1297,101 @@ run_cmd do
 #print axioms V88.Contact.from_ratio
 #check V88.Contact.disjoint
 #print axioms V88.Contact.disjoint
+#check V88.Contact.Reading.corrected_diff
+#print axioms V88.Contact.Reading.corrected_diff
+#check V88.Contact.Reading.convex
+#print axioms V88.Contact.Reading.convex
+#check V88.Contact.Reading.directed
+#print axioms V88.Contact.Reading.directed
+#check V88.View.sum_push
+#print axioms V88.View.sum_push
+#check V88.View.contraction
+#print axioms V88.View.contraction
+#check V88.View.test
+#print axioms V88.View.test
+#check V88.View.outside
+#print axioms V88.View.outside
+#check V88.View.one_bad
+#print axioms V88.View.one_bad
+#check V88.View.joint
+#print axioms V88.View.joint
+#check V88.View.separate
+#print axioms V88.View.separate
+#check V88.View.injective
+#print axioms V88.View.injective
+#check V88.View.disjoint
+#print axioms V88.View.disjoint
+#check V88.View.disk_bound
+#print axioms V88.View.disk_bound
+#check V88.View.mass_sum
+#print axioms V88.View.mass_sum
+#check V88.View.finite_mass
+#print axioms V88.View.finite_mass
+#check V88.View.mass_bound
+#print axioms V88.View.mass_bound
+#check V88.View.Bins.control
+#print axioms V88.View.Bins.control
+#check V88.View.Bins.gather_apply
+#print axioms V88.View.Bins.gather_apply
+#check V88.View.Bins.le
+#print axioms V88.View.Bins.le
+#check V88.View.Bins.sub
+#print axioms V88.View.Bins.sub
+#check V88.View.Bins.lipschitz
+#print axioms V88.View.Bins.lipschitz
+#check V88.View.Decoder.pos
+#print axioms V88.View.Decoder.pos
+#check V88.View.Decoder.contract
+#print axioms V88.View.Decoder.contract
+#check V88.View.Decoder.fits
+#print axioms V88.View.Decoder.fits
+#check V88.View.Decoder.stable
+#print axioms V88.View.Decoder.stable
+#check V88.View.Decoder.iterate
+#print axioms V88.View.Decoder.iterate
+#check V88.View.exchange
+#print axioms V88.View.exchange
+#check V88.View.same_record
+#print axioms V88.View.same_record
+#check V88.View.folded
+#print axioms V88.View.folded
+#check V88.View.fiber_eq
+#print axioms V88.View.fiber_eq
+#check V88.View.Family.discard
+#print axioms V88.View.Family.discard
+#check V88.View.Family.take_card
+#print axioms V88.View.Family.take_card
+#check V88.View.Family.chosen
+#print axioms V88.View.Family.chosen
+#check V88.View.Family.divided
+#print axioms V88.View.Family.divided
+#check V88.View.Family.actual
+#print axioms V88.View.Family.actual
+#check V88.View.Family.robust
+#print axioms V88.View.Family.robust
+#check V88.View.coincidence
+#print axioms V88.View.coincidence
+#check V88.View.two_centers
+#print axioms V88.View.two_centers
+#check V88.View.three
+#print axioms V88.View.three
+#check V88.View.triple_bound
+#print axioms V88.View.triple_bound
+#check V88.View.hidden
+#print axioms V88.View.hidden
+#check V88.View.ends
+#print axioms V88.View.ends
+#check V88.View.bounded
+#print axioms V88.View.bounded
+#check V88.View.attained
+#print axioms V88.View.attained
+#check V88.View.obstruction
+#print axioms V88.View.obstruction
+#check V88.View.parity
+#print axioms V88.View.parity
+#check V88.View.alternating
+#print axioms V88.View.alternating
+#check V88.View.worst_two
+#print axioms V88.View.worst_two
+#check V88.View.agreement
+#print axioms V88.View.agreement

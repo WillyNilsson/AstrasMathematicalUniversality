@@ -315,3 +315,9 @@ The rational bound uses the actual OpenAI definition. The recurrence and finite 
 [Five modules and assumptions](../coverchecks.md) · [Scaled discrepancy](../allcovers.md) · [Degree filtration](../readmarks.md)
 
 The rank statement works over an arbitrary field. The geometric existence of the covers and the passage to limiting arithmetic readings remain hand arguments. The Lean score theorem is conditional on the explicit coverage hypotheses.
+
+## AW · Stable inversion and its obstruction
+
+[Eleven modules and their assumptions](../viewchecks.md) · [Theorem](../threeviews.md) · [Reconstruction](../viewinverse.md)
+
+The decoder in `DiskFamily` acts on the sphere and the full space of absolutely summable signed data. Arithmetic realization of inputs and the transfer of the general alternating-path argument to every quadratic map are hand steps.
