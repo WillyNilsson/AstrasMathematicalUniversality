@@ -1984,6 +1984,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "research/v88/viewfield.md. Hand classification for the two separated maps and the change from Q to Q(sqrt(5)). Realization of the specified profiles assumes fixed-field abc."
+    },
+    {
+      "id": "PADDEDLOSS-088",
+      "title": "One fixed rate and one padded two-site loss recover three sets of arithmetic orders",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand theorem in research/v88/padding.md, with links to the two normalizations. Lean verifies the finite loss formula, rational precision and polynomial uniqueness, and elementary digits. Arithmetic bounds and decoding of places are hand steps."
+    },
+    {
+      "id": "PLACELOSS-088",
+      "title": "Exact obstruction to recovering distinct-prime weights without identifying ramification",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand classification and examples in research/v88/paddingfield.md. The quartic example gives the same unlabelled normalized two-site prices on rational expressions and different rank counts. A fixed ideal block resolves the ambiguity."
+    },
+    {
+      "id": "LOSSORDER-088",
+      "title": "Common-scale comparison does not imply the order of the weighted radical readings",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "See research/v88/paddingfield.md. A two-by-two family reverses the order uniformly in positive scale and identity padding. Full numerical equality and order comparison have different consequences."
     }
   ]
 }

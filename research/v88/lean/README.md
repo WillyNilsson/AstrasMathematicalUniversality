@@ -321,3 +321,9 @@ The rank statement works over an arbitrary field. The geometric existence of the
 [Eleven modules and their assumptions](../viewchecks.md) · [Theorem](../threeviews.md) · [Reconstruction](../viewinverse.md)
 
 The decoder in `DiskFamily` acts on the sphere and the full space of absolutely summable signed data. Arithmetic realization of inputs and the transfer of the general alternating-path argument to every quadratic map are hand steps.
+
+## AX · One aggregate matrix loss
+
+[Six modules and the numerical tests](../paddingchecks.md) · [Construction](../padding.md) · [Limitations](../paddingfield.md)
+
+The one-sample theorem in `PriceDecode` has explicit degree, size and denominator hypotheses. The number-field interpretation of those hypotheses remains a hand argument.

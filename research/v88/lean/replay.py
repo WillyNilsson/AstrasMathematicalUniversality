@@ -251,6 +251,12 @@ MODULES = (
     "PathRead",
     "PathExist",
     "WorstTwo",
+    "PricePolynomial",
+    "PrecisionRead",
+    "PricePrecision",
+    "PriceFactors",
+    "PriceDecode",
+    "PriceDigits",
 )
 
 

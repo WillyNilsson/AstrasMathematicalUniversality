@@ -233,6 +233,12 @@ import V88.ThreePositions
 import V88.PathRead
 import V88.PathExist
 import V88.WorstTwo
+import V88.PricePolynomial
+import V88.PrecisionRead
+import V88.PricePrecision
+import V88.PriceFactors
+import V88.PriceDecode
+import V88.PriceDigits
 import Lean
 
 open Lean Elab Command in
@@ -1395,3 +1401,53 @@ run_cmd do
 #print axioms V88.View.worst_two
 #check V88.View.agreement
 #print axioms V88.View.agreement
+#check V88.Padding.response
+#print axioms V88.Padding.response
+#check V88.Padding.affine
+#print axioms V88.Padding.affine
+#check V88.Padding.bounded
+#print axioms V88.Padding.bounded
+#check V88.Padding.separated
+#print axioms V88.Padding.separated
+#check V88.Padding.grid_gap
+#print axioms V88.Padding.grid_gap
+#check V88.Padding.sample_eq
+#print axioms V88.Padding.sample_eq
+#check V88.Padding.one_reading
+#print axioms V88.Padding.one_reading
+#check V88.Padding.fact_ne
+#print axioms V88.Padding.fact_ne
+#check V88.Padding.at_point
+#print axioms V88.Padding.at_point
+#check V88.Padding.cons_record
+#print axioms V88.Padding.cons_record
+#check V88.Padding.factors_unique
+#print axioms V88.Padding.factors_unique
+#check V88.Padding.degree_bound
+#print axioms V88.Padding.degree_bound
+#check V88.Padding.coeff_next
+#print axioms V88.Padding.coeff_next
+#check V88.Padding.coeff_constant
+#print axioms V88.Padding.coeff_constant
+#check V88.Padding.coeff_size
+#print axioms V88.Padding.coeff_size
+#check V88.Padding.clear_cons
+#print axioms V88.Padding.clear_cons
+#check V88.Padding.recorded
+#print axioms V88.Padding.recorded
+#check V88.Padding.total_read
+#print axioms V88.Padding.total_read
+#check V88.Padding.certified
+#print axioms V88.Padding.certified
+#check V88.Padding.unique_record
+#print axioms V88.Padding.unique_record
+#check V88.Padding.channel_size
+#print axioms V88.Padding.channel_size
+#check V88.Padding.slots
+#print axioms V88.Padding.slots
+#check V88.Padding.visible
+#print axioms V88.Padding.visible
+#check V88.Padding.enough
+#print axioms V88.Padding.enough
+#check V88.Padding.natural_factor
+#print axioms V88.Padding.natural_factor

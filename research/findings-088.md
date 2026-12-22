@@ -392,3 +392,11 @@ Review handoff. [Five additional Lean modules and exact diagnostics](v88/coverch
 [Exact uniqueness can depend on the field](v88/viewfield.md). The first two maps distinguish every rational-field list, while the two conjugate roots of $T^2-3T+1$ can be assigned different masses over $\mathbb Q(\sqrt5)$ and give identical output lists. Base extension of a fixed rational sequence cannot introduce this ambiguity.
 
 Review handoff. [The formal core and checks](v88/viewchecks.md) include [actual reconstruction in the full summable space](v88/lean/V88/DiskFamily.lean). Arithmetic input, classification of the ambiguity and the final hand arguments for optimality require review. Next isolate what happens when the same local datum must be used across several tests, or when changing representations repeatedly.
+
+## AX · One rate and one numerical observation
+
+[The fixed-rate construction](v88/padding.md) recovers the three sets of Smith orders needed for the rank criterion from one padded two-site aggregate. The geometry and all local rules can stay fixed. A single block determined by the field accounts for ramification. The [precision proof](v88/paddingproof.md) gives an explicit error threshold, with potentially very large matrix dimension.
+
+[An obstruction](v88/paddingfield.md) occurs at 3 in a quartic example. All unlabelled normalized two-site prices on rational expressions in two conjugate inputs agree, but the marked rank sums are different. Even over the rationals a uniform ordering of losses at every positive scale with all identity paddings can reverse the ordering of distinct-prime counts.
+
+Review handoff. [The separate build and exact controls](v88/paddingchecks.md) cover the numerical uniqueness theorem and test actual reverse decoding with deliberate noise. The arithmetic and field identifications are hand arguments. Distinguish access to a value from a bound on that value.
