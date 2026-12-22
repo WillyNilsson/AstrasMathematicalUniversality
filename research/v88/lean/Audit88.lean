@@ -478,6 +478,18 @@ import V88.RayRound
 import V88.RayProduct
 import V88.RayFree
 import V88.RayFactor
+import V88.WeightLimit
+import V88.WeightSlope
+import V88.WeightExact
+import V88.WeightRise
+import V88.WeightCompact
+import V88.WeightOptimal
+import V88.WeightRound
+import V88.WeightCut
+import V88.WeightResult
+import V88.WeightTogether
+import V88.WeightZero
+import V88.WeightExample
 import Lean
 
 open Lean Elab Command in
@@ -2452,3 +2464,35 @@ run_cmd do
 #print axioms V88.Stable.ratio
 #check V88.Stable.threshold_ratio
 #print axioms V88.Stable.threshold_ratio
+#check V88.Stable.Tree.limits
+#print axioms V88.Stable.Tree.limits
+#check V88.Stable.Tree.lower
+#print axioms V88.Stable.Tree.lower
+#check V88.Stable.Tree.upper
+#print axioms V88.Stable.Tree.upper
+#check V88.Stable.exact_cut
+#print axioms V88.Stable.exact_cut
+#check V88.Stable.increase
+#print axioms V88.Stable.increase
+#check V88.Stable.branch_rising
+#print axioms V88.Stable.branch_rising
+#check V88.Stable.choose
+#print axioms V88.Stable.choose
+#check V88.Stable.optimize
+#print axioms V88.Stable.optimize
+#check V88.Stable.relative
+#print axioms V88.Stable.relative
+#check V88.Stable.direct
+#print axioms V88.Stable.direct
+#check V88.Stable.back
+#print axioms V88.Stable.back
+#check V88.Stable.products
+#print axioms V88.Stable.products
+#check V88.Stable.simultaneous
+#print axioms V88.Stable.simultaneous
+#check V88.Stable.joint
+#print axioms V88.Stable.joint
+#check V88.Stable.no_loss
+#print axioms V88.Stable.no_loss
+#check V88.Stable.finite_gap
+#print axioms V88.Stable.finite_gap

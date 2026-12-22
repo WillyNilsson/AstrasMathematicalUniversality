@@ -2397,6 +2397,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 §BY stabilitybudget.md. V88.Stable.from_products and from_budget check rounding and the numerical threshold from attainable bounds on all products. The application to local laws and a finite list of primes is by hand. This uses a specific estimate as input and does not assert an optimizer common to all tests."
+    },
+    {
+      "id": "FREQUENCY-CUT-088",
+      "title": "The exact optimized local loss of a direct-sum expression from products alone",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BZ frequency.md. V88.Stable.products proves the complete cut identity and the integer schedule on a compact family of monotone leaf losses, including the unbounded case. Geometric application to the first-order finite-place maximum by hand."
+    },
+    {
+      "id": "FREQUENCY-COMMON-088",
+      "title": "A single local price attaining all the optimal losses on a finite list",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BZ frequencyjoint.md. V88.Stable.joint and no_loss prove the abstract criteria at positive weights. The residue-field and whole-plane characterizations and numerical rate comparison are hand arguments."
     }
   ]
 }

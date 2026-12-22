@@ -497,6 +497,18 @@ MODULES = (
     "RayProduct",
     "RayFree",
     "RayFactor",
+    "WeightLimit",
+    "WeightSlope",
+    "WeightExact",
+    "WeightRise",
+    "WeightCompact",
+    "WeightOptimal",
+    "WeightRound",
+    "WeightCut",
+    "WeightResult",
+    "WeightTogether",
+    "WeightZero",
+    "WeightExample",
 )
 
 

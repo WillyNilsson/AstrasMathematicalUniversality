@@ -564,3 +564,9 @@ Review handoff. [Thirteen Lean modules and exact tests](v88/repeatchecks.md) cov
 [The stability theorem](v88/stability.md) gives one homogeneous lower geometry preserving prices asymptotically under high-precision approximations with arbitrarily changing substitutes. In particular it respects the height-free preorder. For direct sums [the finite loss](v88/stabilityproof.md) is controlled by a weighted average. Under the additional [arithmetic estimates on products](v88/stabilitybudget.md) the weights give a dimension-independent bound for different approximants at several places.
 
 Review handoff. [Eleven Lean modules and controls](v88/stabilitychecks.md) cover the numerical comparisons, convergence implication, adaptive product tests and one-shot factor. The geometric specializations are by hand. The stronger implication back from fixed supplies alone uses Eto's cited cell-subdivision input. The gap between exact congruence and allowing a small real error is still open. Next ask whether weighted products recover the actual optimized loss.
+
+## BZ · The exact first-order loss from integer products
+
+[The product formula](v88/frequency.md) replaces direct-sum expressions by products using multiplicities chosen from the ordinary geometry, independently of the prime. [Two tangents and compact selection](v88/frequencyproof.md) handle even unbounded losses. [Equality with the separate minima](v88/frequencyjoint.md) detects one common optimizer. At zero loss the full-family criterion also has a residue-field interpretation. Two actual diagonal matrices illustrate the distinction at positive rates.
+
+Review handoff. [Twelve Lean modules and controls](v88/frequencychecks.md) cover the numerical result through compact optimization and integer schedules. The application to local prices and the residue-field criterion are by hand. Next ask whether allowing the expression to grow with the scale can recover joint distributions of the losses.
