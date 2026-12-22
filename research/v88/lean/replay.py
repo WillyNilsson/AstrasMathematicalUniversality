@@ -213,6 +213,12 @@ MODULES = (
     "PairUpdate",
     "GapPolynomial",
     "SparseCuts",
+    "DivisionRolle",
+    "PositiveRays",
+    "RayMoments",
+    "RayChannel",
+    "BinomialRatio",
+    "LossGroups",
 )
 
 

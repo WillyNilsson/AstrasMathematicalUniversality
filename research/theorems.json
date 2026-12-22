@@ -1879,6 +1879,34 @@
       "kind": "research",
       "status": "partial",
       "notes": "See research/v88/pairfail.md. The rank-one determinant updates are included in Lean. Counterexamples use sums of arrays outside the single pure family."
+    },
+    {
+      "id": "POSITIVE-PREFIX-088",
+      "title": "The joint prefix lengths hidden by a change on k positive rays sum to at most k minus one, with all extremal splits attained",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/rayprefix.md. Lean proves the common polynomial zero budget on the closed interval and the implication for the three normalized readings. Translation and sharpness by linear algebra are hand arguments."
+    },
+    {
+      "id": "PRIME-BASIS-088",
+      "title": "Simultaneous alternating bases compute all three cut ranks in every characteristic greater than the number of colors",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "See research/v88/cutprime.md. Direct argument on subsets, with a specific small-prime failure. No characteristic-zero choice of generic eigenvalues is required."
+    },
+    {
+      "id": "POSITIVE-GAP-088",
+      "title": "Positive rational combinations of a fixed list of genuine primitive arrays can violate every fixed factor even using the smallest cut height",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/positive.md. A fixed-length hand construction with explicit prefix and rank budgets. The local loss lemma and zero bounds are partly mechanized. No counterexample for pure powers."
+    },
+    {
+      "id": "MIRROR-GAP-088",
+      "title": "Just the two reflected positive addition triples exclude all factors below twice the natural logarithm of two in the large-length limit",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/mirror.md. On the enlarged positive cone, even the height of the cut for c is large. Lean checks the strict binomial ratio and separation lemmas. The eigenvalue identification, content, asymptotics and unbounded discrepancy are by hand."
     }
   ]
 }

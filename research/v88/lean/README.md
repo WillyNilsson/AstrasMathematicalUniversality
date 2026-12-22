@@ -287,3 +287,13 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 | [RankOneWord](V88/RankOneWord.lean), [WordLine](V88/WordLine.lean) | Factorization from minors and a cyclic symmetry. The three-term relation on a product and on sums. |
 | [PairUpdate](V88/PairUpdate.lean) | Determinants of the two rank-one updates and the rank of the outer product. |
 | [GapPolynomial](V88/GapPolynomial.lean), [SparseCuts](V88/SparseCuts.lean) | Recurrence implications on a short interval, logarithmic rank losses and exclusion of an additive constant. |
+
+## AS · Positive mixtures on the actual addition line
+
+[Scope and diagnostics](../mixchecks.md) · [Results and bounds](../positive.md)
+
+| Modules | What to check |
+|---|---|
+| [DivisionRolle](V88/DivisionRolle.lean), [PositiveRays](V88/PositiveRays.lean) | Root counts with multiplicity after dividing by a power. Induction on the number of powers. |
+| [RayMoments](V88/RayMoments.lean), [RayChannel](V88/RayChannel.lean) | Normalized readings, degrees, root multiplicity and joint prefix bound. |
+| [BinomialRatio](V88/BinomialRatio.lean), [LossGroups](V88/LossGroups.lean) | Strict coefficient ratios on two positive points, modular separation and simultaneous losses. |

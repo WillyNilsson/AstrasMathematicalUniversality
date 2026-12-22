@@ -195,6 +195,12 @@ import V88.WordLine
 import V88.PairUpdate
 import V88.GapPolynomial
 import V88.SparseCuts
+import V88.DivisionRolle
+import V88.PositiveRays
+import V88.RayMoments
+import V88.RayChannel
+import V88.BinomialRatio
+import V88.LossGroups
 import Lean
 
 open Lean Elab Command in
@@ -1061,3 +1067,41 @@ run_cmd do
 #print axioms V88.Paired.sparse
 #check V88.Paired.no_constant
 #print axioms V88.Paired.no_constant
+#check V88.Mixture.mult_drop
+#print axioms V88.Mixture.mult_drop
+#check V88.Mixture.between
+#print axioms V88.Mixture.between
+#check V88.Mixture.lower_length
+#print axioms V88.Mixture.lower_length
+#check V88.Mixture.combo_diff
+#print axioms V88.Mixture.combo_diff
+#check V88.Mixture.zero_budget
+#print axioms V88.Mixture.zero_budget
+#check V88.Mixture.three_budget
+#print axioms V88.Mixture.three_budget
+#check V88.Mixture.triangular
+#print axioms V88.Mixture.triangular
+#check V88.Mixture.expansion
+#print axioms V88.Mixture.expansion
+#check V88.Mixture.vanish
+#print axioms V88.Mixture.vanish
+#check V88.Mixture.mode_degree
+#print axioms V88.Mixture.mode_degree
+#check V88.Mixture.prefixes
+#print axioms V88.Mixture.prefixes
+#check V88.Mixture.ratio
+#print axioms V88.Mixture.ratio
+#check V88.Mixture.strict_ratio
+#print axioms V88.Mixture.strict_ratio
+#check V88.Mixture.separate
+#print axioms V88.Mixture.separate
+#check V88.Mixture.below
+#print axioms V88.Mixture.below
+#check V88.Mixture.above
+#print axioms V88.Mixture.above
+#check V88.Mixture.exchange
+#print axioms V88.Mixture.exchange
+#check V88.Mixture.small_groups
+#print axioms V88.Mixture.small_groups
+#check V88.Mixture.separated_groups
+#print axioms V88.Mixture.separated_groups

@@ -350,3 +350,11 @@ Review handoff. [The checks](v88/markchecks.md) include Lean proofs on the actua
 [Common eigenvalues](v88/threespectra.md) give exact multiplicities. [Two boundary terms](v88/pairfail.md) already lose a factor approaching two. [An interior support calculation](v88/pencil.md) and [its sign variant](v88/pencilsigns.md) give much larger failures.
 
 Review handoff. [The proof checks](v88/pairedchecks.md) separate Lean factorization and scalar lemmas from the hand argument. Check the primes lost in changing bases and normalizing content. The counterexamples do not disprove any estimate on single addition triples. Next test positive mixtures of actual triples.
+
+## AS · The obstruction survives positive mixtures of genuine points
+
+[Positive rational combinations](v88/positive.md) preserve support, signs, all linear identities and positivity as moments on the genuine addition line. Even the **least** of the three determinant heights can exceed any fixed multiple of the total normalized modular rank loss by an unbounded amount. The number of points is allowed to grow with the fixed length. With [just two reflected triples](v88/mirror.md), all factors below $2\log 2$ are excluded in the limit.
+
+[The joint zero bound](v88/rayprefix.md) is sharp. For $k\le m+1$ positive points, changing weights can hide at most $k-1$ initial eigenvalue readings across all three cuts. Every split of $k-1$ can be hidden. [The modular spectral formula](v88/cutprime.md) works at every prime above $2m$ and can fail below it.
+
+Review handoff. [The six new Lean modules and checks](v88/mixchecks.md) cover the normalized prefix bound and parts of the loss calculation. The construction and matrix identities remain hand proofs. Next test how much of the failure is forced by interchanging the summands, separating conditional uses of abc from elementary counterexamples.
