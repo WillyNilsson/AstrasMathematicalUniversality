@@ -2082,6 +2082,27 @@
       "kind": "research",
       "status": "partial",
       "notes": "The abstract simultaneous span, moment and scalar Gram identities are in V88.Tight.simultaneous and V88.Tight.scalar_gram of the separate Lean replay. The integral basis, tensor realization and effect on optimization in research/v88/tight.md are hand arguments. A common frame with constant archimedean value is essential for the optimization application."
+    },
+    {
+      "id": "ORDER-RATE-088",
+      "title": "A pair of rank-two coefficient matrices identifies the common positive rate by one spacing cutoff",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.OrderRate.cut proves the numerical cutoff. The unpinned upper bound, normalized attainment and common frame transfer in research/v88/ordercut.md are by hand. Assume at least one normalized tuple."
+    },
+    {
+      "id": "ORDER-FINITE-088",
+      "title": "Comparison of optimized margins determines all joint optima for nonnegative finite lists of local losses",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand argument in research/v88/ordercut.md and research/v88/orderproof.md with Lean for the three-branch estimates, rational thresholds and compact selection. A common positive rate and a compact family containing a normalized tuple are required. The observations compare two optimized margins. They are stronger than positivity."
+    },
+    {
+      "id": "ORDER-HULL-088",
+      "title": "Recovery of maximal finite law profiles and simultaneous arithmetic feasibility from order alone",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/orderhull.md conditional on the ground-price interface and two-axis rigidity. A compact family allows common mixtures to be read through its closed convex hull. Identifying a nonmaximal member requires additional information."
     }
   ]
 }

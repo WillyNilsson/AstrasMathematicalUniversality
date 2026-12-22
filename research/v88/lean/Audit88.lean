@@ -270,6 +270,12 @@ import V88.TightWeights
 import V88.TightSpan
 import V88.TightFamily
 import V88.TightGram
+import V88.OrderRate
+import V88.OrderLog
+import V88.OrderScale
+import V88.OrderCompact
+import V88.OrderDecision
+import V88.OrderDense
 import Lean
 
 open Lean Elab Command in
@@ -1594,3 +1600,25 @@ run_cmd do
 #print axioms V88.Tight.simultaneous
 #check V88.Tight.scalar_gram
 #print axioms V88.Tight.scalar_gram
+#check V88.OrderRate.cubic
+#print axioms V88.OrderRate.cubic
+#check V88.OrderRate.cut
+#print axioms V88.OrderRate.cut
+#check V88.OrderLog.lower
+#print axioms V88.OrderLog.lower
+#check V88.OrderLog.wire
+#print axioms V88.OrderLog.wire
+#check V88.OrderLog.calibrated
+#print axioms V88.OrderLog.calibrated
+#check V88.OrderLog.observe
+#print axioms V88.OrderLog.observe
+#check V88.OrderLog.outside
+#print axioms V88.OrderLog.outside
+#check V88.OrderCut.levels
+#print axioms V88.OrderCut.levels
+#check V88.OrderCut.detect
+#print axioms V88.OrderCut.detect
+#check V88.OrderRate.reaches
+#print axioms V88.OrderRate.reaches
+#check V88.OrderRate.dense
+#print axioms V88.OrderRate.dense

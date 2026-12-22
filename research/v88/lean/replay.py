@@ -288,6 +288,12 @@ MODULES = (
     "TightSpan",
     "TightFamily",
     "TightGram",
+    "OrderRate",
+    "OrderLog",
+    "OrderScale",
+    "OrderCompact",
+    "OrderDecision",
+    "OrderDense",
 )
 
 
