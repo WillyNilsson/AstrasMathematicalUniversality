@@ -467,6 +467,17 @@ import V88.SameOutput
 import V88.SameSize
 import V88.SameSchedule
 import V88.SameResult
+import V88.RayJoin
+import V88.RayTree
+import V88.RayGate
+import V88.RayThreshold
+import V88.RayUniform
+import V88.RayBudget
+import V88.RayMass
+import V88.RayRound
+import V88.RayProduct
+import V88.RayFree
+import V88.RayFactor
 import Lean
 
 open Lean Elab Command in
@@ -2407,3 +2418,37 @@ run_cmd do
 #print axioms V88.Repeat.subtotal
 #check V88.Repeat.simultaneous
 #print axioms V88.Repeat.simultaneous
+#check V88.Stable.join_eq
+#print axioms V88.Stable.join_eq
+#check V88.Stable.tangent
+#print axioms V88.Stable.tangent
+#check V88.Stable.Tree.loss
+#print axioms V88.Stable.Tree.loss
+#check V88.Stable.Tree.uniform
+#print axioms V88.Stable.Tree.uniform
+#check V88.Stable.Tree.weights
+#print axioms V88.Stable.Tree.weights
+#check V88.Stable.gate
+#print axioms V88.Stable.gate
+#check V88.Stable.threshold
+#print axioms V88.Stable.threshold
+#check V88.Stable.stable
+#print axioms V88.Stable.stable
+#check V88.Stable.budget
+#print axioms V88.Stable.budget
+#check V88.Stable.rounded
+#print axioms V88.Stable.rounded
+#check V88.Stable.from_products
+#print axioms V88.Stable.from_products
+#check V88.Stable.from_budget
+#print axioms V88.Stable.from_budget
+#check V88.Stable.powers
+#print axioms V88.Stable.powers
+#check V88.Stable.order
+#print axioms V88.Stable.order
+#check V88.Stable.trade
+#print axioms V88.Stable.trade
+#check V88.Stable.ratio
+#print axioms V88.Stable.ratio
+#check V88.Stable.threshold_ratio
+#print axioms V88.Stable.threshold_ratio

@@ -486,6 +486,17 @@ MODULES = (
     "SameSize",
     "SameSchedule",
     "SameResult",
+    "RayJoin",
+    "RayTree",
+    "RayGate",
+    "RayThreshold",
+    "RayUniform",
+    "RayBudget",
+    "RayMass",
+    "RayRound",
+    "RayProduct",
+    "RayFree",
+    "RayFactor",
 )
 
 

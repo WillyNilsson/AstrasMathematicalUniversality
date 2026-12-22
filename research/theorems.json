@@ -2383,6 +2383,20 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "V88 §BX repeatobserve.md. Hand applications to arbitrary matrix dimensions and fixed families of ordinary spectral prices using Zariski closure. Pointwise supremum treated as a separate observation."
+    },
+    {
+      "id": "RAY-STABILITY-088",
+      "title": "The limiting geometry of a local price tolerates varying high-precision approximations",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BY stability.md and stabilityproof.md. Every nontrivial local price gives one ordinary homogeneous geometry with uniform stability for all bounded-width expressions from a fixed finite set of primitive leaves. V88.Stable.stable and order check the numerical implications. The geometric specialization and equivalence to the exact square via anchors and the grid are by hand."
+    },
+    {
+      "id": "RAY-WEIGHTS-088",
+      "title": "Arithmetic transfer using the geometric weights of direct sums",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BY stabilitybudget.md. V88.Stable.from_products and from_budget check rounding and the numerical threshold from attainable bounds on all products. The application to local laws and a finite list of primes is by hand. This uses a specific estimate as input and does not assert an optimizer common to all tests."
     }
   ]
 }

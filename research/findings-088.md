@@ -558,3 +558,9 @@ Review handoff. [Twelve Lean modules and exact controls](v88/matrixreadchecks.md
 [The polynomial implication](v88/repeat.md) would hold for one discounted array at each large size if the real-error condition failed. [The finite proof](v88/repeatproof.md) first uses a sequence of different inputs, then extracts the permutations using a binary weight to handle repetitions of the same input. A three-coordinate example shows the need for an extra step. Consequences include [arbitrary matrix dimensions and fixed tensor observations](v88/repeatobserve.md), including a given pointwise supremum treated separately.
 
 Review handoff. [Thirteen Lean modules and exact tests](v88/repeatchecks.md) cover the finite construction and its bit bound. The asymptotic and geometric implications are by hand. The remaining problem is to detect a discount on growing formats or to transfer a more specific arithmetic condition.
+
+## BY · What one finite place forces on the large-distance geometry
+
+[The stability theorem](v88/stability.md) gives one homogeneous lower geometry preserving prices asymptotically under high-precision approximations with arbitrarily changing substitutes. In particular it respects the height-free preorder. For direct sums [the finite loss](v88/stabilityproof.md) is controlled by a weighted average. Under the additional [arithmetic estimates on products](v88/stabilitybudget.md) the weights give a dimension-independent bound for different approximants at several places.
+
+Review handoff. [Eleven Lean modules and controls](v88/stabilitychecks.md) cover the numerical comparisons, convergence implication, adaptive product tests and one-shot factor. The geometric specializations are by hand. The stronger implication back from fixed supplies alone uses Eto's cited cell-subdivision input. The gap between exact congruence and allowing a small real error is still open. Next ask whether weighted products recover the actual optimized loss.
