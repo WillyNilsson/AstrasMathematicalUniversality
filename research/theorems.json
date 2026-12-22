@@ -2145,6 +2145,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 BH, wirelift.md. Hand proof for one homogeneous geometry at a nontrivial finite place. Requires the minorant representation. The lower bound, large-rate endpoint and inverse estimate do not settle whether a bad lift exists. Lean checks the metric and scalar estimates."
+    },
+    {
+      "id": "DEEP-CROSSING-088",
+      "title": "From one defective residue lift to quadratic precision with controlled height",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 BI, deep.md, deepproof.md and deepchecks.md. Hand theorem for a fixed number field, nontrivial finite place and homogeneous geometry. Lean proves an explicit array theorem given geometric estimates on the tiles and the boundary, plus the size and height estimates. No existence of a defective input is claimed."
+    },
+    {
+      "id": "DEEP-PROFILE-088",
+      "title": "The zero-rate gap equals the maximal loss at arbitrarily high precision per copy",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 BI, deepvalue.md. Hand theorem using the regularized short decompositions and the width bound on the four-terminal crossing. Distinguishes unrestricted depth per copy from quadratic precision with height control."
     }
   ]
 }

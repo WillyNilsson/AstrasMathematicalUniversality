@@ -292,6 +292,19 @@ import V88.WireSlope
 import V88.WireGap
 import V88.WireCompact
 import V88.WireSmall
+import V88.TilePoly
+import V88.TileIdeal
+import V88.TileBudget
+import V88.TileValue
+import V88.TileCut
+import V88.TileFrame
+import V88.TileBoard
+import V88.TileEdge
+import V88.TileLoss
+import V88.TileHouse
+import V88.TileMass
+import V88.TileDeep
+import V88.TileSize
 import Lean
 
 open Lean Elab Command in
@@ -1714,3 +1727,65 @@ run_cmd do
 #print axioms V88.Shift.Cap.small_limit
 #check V88.Shift.inverse
 #print axioms V88.Shift.inverse
+#check V88.Tile.full
+#print axioms V88.Tile.full
+#check V88.Tile.size
+#print axioms V88.Tile.size
+#check V88.Tile.vanish
+#print axioms V88.Tile.vanish
+#check V88.Tile.split
+#print axioms V88.Tile.split
+#check V88.Tile.order
+#print axioms V88.Tile.order
+#check V88.Tile.precision
+#print axioms V88.Tile.precision
+#check V88.Tile.formula
+#print axioms V88.Tile.formula
+#check V88.Tile.total
+#print axioms V88.Tile.total
+#check V88.Tile.charges
+#print axioms V88.Tile.charges
+#check V88.Tile.upper
+#print axioms V88.Tile.upper
+#check V88.Tile.produce
+#print axioms V88.Tile.produce
+#check V88.Tile.Frame.slice
+#print axioms V88.Tile.Frame.slice
+#check V88.Tile.Frame.pass
+#print axioms V88.Tile.Frame.pass
+#check V88.Tile.Frame.congr
+#print axioms V88.Tile.Frame.congr
+#check V88.Tile.strands
+#print axioms V88.Tile.strands
+#check V88.Tile.connect
+#print axioms V88.Tile.connect
+#check V88.Tile.lift
+#print axioms V88.Tile.lift
+#check V88.Tile.edge_sum
+#print axioms V88.Tile.edge_sum
+#check V88.Tile.edge_simple
+#print axioms V88.Tile.edge_simple
+#check V88.Tile.outer
+#print axioms V88.Tile.outer
+#check V88.Tile.choose
+#print axioms V88.Tile.choose
+#check V88.Tile.round
+#print axioms V88.Tile.round
+#check V88.Tile.majorant
+#print axioms V88.Tile.majorant
+#check V88.Tile.body_bound
+#print axioms V88.Tile.body_bound
+#check V88.Tile.house
+#print axioms V88.Tile.house
+#check V88.Tile.internal_count
+#print axioms V88.Tile.internal_count
+#check V88.Tile.states
+#print axioms V88.Tile.states
+#check V88.Tile.boundary_house
+#print axioms V88.Tile.boundary_house
+#check V88.Tile.deepen
+#print axioms V88.Tile.deepen
+#check V88.Tile.cover
+#print axioms V88.Tile.cover
+#check V88.Tile.quadratic
+#print axioms V88.Tile.quadratic

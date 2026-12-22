@@ -311,6 +311,19 @@ MODULES = (
     "WireGap",
     "WireCompact",
     "WireSmall",
+    "TilePoly",
+    "TileIdeal",
+    "TileBudget",
+    "TileValue",
+    "TileCut",
+    "TileFrame",
+    "TileBoard",
+    "TileEdge",
+    "TileLoss",
+    "TileHouse",
+    "TileMass",
+    "TileDeep",
+    "TileSize",
 )
 
 

@@ -462,3 +462,9 @@ Review handoff. [Nine Lean modules, controls and a replay order correction](v88/
 [Two moving crossing tests](v88/wire.md) suffice on compact families closed under common translations. If every choice misses a fixed amount on a short test, [the square estimate](v88/wireproof.md) forces linear loss on all sufficiently long tests. [One bad lift modulo a prime](v88/wirelift.md) therefore forces a uniform gap at every positive rate on the original binary crossing. The associated residual is either zero or minus infinity. This leaves the existence of a bad lift open.
 
 Review handoff. [Seven Lean modules and exact controls](v88/wirechecks.md) isolate the metric and compactness arguments. The arithmetic comparison is a hand proof. The collapsed-square example explains why moving the centre matters. Next try to produce deep congruence failures directly from a single bad lift.
+
+## BI · A single faulty lift would persist to quadratic precision
+
+[The construction](v88/deep.md) uses [local polynomial sums in a square](v88/deepproof.md). From a congruent lift of two wires with geometric loss $\delta$ per log letter it produces, at every sufficiently large binary size $2^n$, a lift with any fixed loss below $G_1(\delta)$, congruence depth at least $\kappa n^2$ and log house at most $Cn^2$. No faulty seed is known here. [The small-rate limit](v88/deepvalue.md) measures the best loss at unbounded precision per copy without that height control.
+
+Review handoff. [Thirteen Lean modules and exact controls](v88/deepchecks.md) include the simultaneous array construction given explicit block and boundary estimates. Their geometric interpretation and the endpoint calculation are hand proofs. Next return to how arithmetic normalization can preserve constraints on several choices at once.
