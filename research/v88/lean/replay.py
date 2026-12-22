@@ -324,6 +324,14 @@ MODULES = (
     "TileMass",
     "TileDeep",
     "TileSize",
+    "MoveLine",
+    "MoveSample",
+    "MoveMany",
+    "MoveKeep",
+    "MoveWire",
+    "MovePenalty",
+    "MoveRead",
+    "MoveProgram",
 )
 
 

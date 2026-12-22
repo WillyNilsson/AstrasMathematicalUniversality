@@ -305,6 +305,14 @@ import V88.TileHouse
 import V88.TileMass
 import V88.TileDeep
 import V88.TileSize
+import V88.MoveLine
+import V88.MoveSample
+import V88.MoveMany
+import V88.MoveKeep
+import V88.MoveWire
+import V88.MovePenalty
+import V88.MoveRead
+import V88.MoveProgram
 import Lean
 
 open Lean Elab Command in
@@ -1789,3 +1797,51 @@ run_cmd do
 #print axioms V88.Tile.cover
 #check V88.Tile.quadratic
 #print axioms V88.Tile.quadratic
+#check V88.Move.concat
+#print axioms V88.Move.concat
+#check V88.Move.long_line
+#print axioms V88.Move.long_line
+#check V88.Move.uniform
+#print axioms V88.Move.uniform
+#check V88.Move.Sample.left
+#print axioms V88.Move.Sample.left
+#check V88.Move.Sample.right
+#print axioms V88.Move.Sample.right
+#check V88.Move.one
+#print axioms V88.Move.one
+#check V88.Move.together
+#print axioms V88.Move.together
+#check V88.Move.one_shift
+#print axioms V88.Move.one_shift
+#check V88.Move.many
+#print axioms V88.Move.many
+#check V88.Move.simultaneous
+#print axioms V88.Move.simultaneous
+#check V88.Move.Limit.keep
+#print axioms V88.Move.Limit.keep
+#check V88.Move.Limit.point
+#print axioms V88.Move.Limit.point
+#check V88.Move.Limit.fixed
+#print axioms V88.Move.Limit.fixed
+#check V88.Move.Limit.comm
+#print axioms V88.Move.Limit.comm
+#check V88.Move.retract
+#print axioms V88.Move.retract
+#check V88.Move.portion
+#print axioms V88.Move.portion
+#check V88.Move.wire
+#print axioms V88.Move.wire
+#check V88.Move.penalty
+#print axioms V88.Move.penalty
+#check V88.Move.Sample.paid
+#print axioms V88.Move.Sample.paid
+#check V88.Move.averages
+#print axioms V88.Move.averages
+#check V88.Move.all_moves
+#print axioms V88.Move.all_moves
+#check V88.Move.feasible
+#print axioms V88.Move.feasible
+#check V88.Move.normalize
+#print axioms V88.Move.normalize
+#check V88.Move.same_estimates
+#print axioms V88.Move.same_estimates

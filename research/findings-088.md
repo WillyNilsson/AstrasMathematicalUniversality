@@ -468,3 +468,9 @@ Review handoff. [Seven Lean modules and exact controls](v88/wirechecks.md) isola
 [The construction](v88/deep.md) uses [local polynomial sums in a square](v88/deepproof.md). From a congruent lift of two wires with geometric loss $\delta$ per log letter it produces, at every sufficiently large binary size $2^n$, a lift with any fixed loss below $G_1(\delta)$, congruence depth at least $\kappa n^2$ and log house at most $Cn^2$. No faulty seed is known here. [The small-rate limit](v88/deepvalue.md) measures the best loss at unbounded precision per copy without that height control.
 
 Review handoff. [Thirteen Lean modules and exact controls](v88/deepchecks.md) include the simultaneous array construction given explicit block and boundary estimates. Their geometric interpretation and the endpoint calculation are hand proofs. Next return to how arithmetic normalization can preserve constraints on several choices at once.
+
+## BJ · One displacement procedure can preserve many joint restrictions
+
+[The retraction theorem](v88/move.md) takes a pointwise limit of common translations. It keeps every closed relation that those translations preserve. [The proof](v88/moveproof.md) needs only separately small relative errors for each choice and each direction. [The arithmetic application](v88/moveprogram.md) takes the separately optimized ground inequality to normalized laws at the same budget without invoking the spread theorem for that step.
+
+Review handoff. [Eight Lean modules and controls](v88/movechecks.md) include the abstract integer-test equivalence, a compact action proof and the wire estimate. The arithmetic interpretation and any change of norm remain hand arguments. The limiting map need not be unique or continuous. Next distinguish retention of a budget from retention of all individual optimal values.

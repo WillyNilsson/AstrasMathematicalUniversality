@@ -2159,6 +2159,20 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "V88 BI, deepvalue.md. Hand theorem using the regularized short decompositions and the width bound on the four-terminal crossing. Distinguishes unrestricted depth per copy from quadratic precision with height control."
+    },
+    {
+      "id": "MOVE-RETRACT-088",
+      "title": "One limit of translations normalizes a compact family and preserves all closed joint restrictions",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 BJ, move.md and moveproof.md. Lean proves the compact action theorem with pointwise cheap prefixes, the wire reduction, preservation of closed relations and the finite average criterion. Application to actual prices uses hand results."
+    },
+    {
+      "id": "MOVE-PROGRAM-088",
+      "title": "Separate integer tests select a normalized tuple with the same arithmetic bounds",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 BJ, moveprogram.md. Lean proves same_estimates for a compact action, convex finite margin images and closed stable feasibility. The application preserves h1 or h2 as given without the spreading theorem. Additional steps for arbitrary norm changes and adelic completion are hand results."
     }
   ]
 }
