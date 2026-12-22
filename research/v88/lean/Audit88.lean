@@ -214,6 +214,9 @@ import V88.SignedFour
 import V88.OneArray
 import V88.FourTest
 import V88.SharedAbc
+import V88.ContactBalance
+import V88.ContactMass
+import V88.ContactTriangle
 import Lean
 
 open Lean Elab Command in
@@ -1210,3 +1213,25 @@ run_cmd do
 #print axioms V88.SixPoint.openai_fixed
 #check V88.SixPoint.openai_sharp
 #print axioms V88.SixPoint.openai_sharp
+#check V88.Contact.coherent
+#print axioms V88.Contact.coherent
+#check V88.Contact.balanced
+#print axioms V88.Contact.balanced
+#check V88.Contact.from_local
+#print axioms V88.Contact.from_local
+#check V88.Contact.complete
+#print axioms V88.Contact.complete
+#check V88.Contact.uniform
+#print axioms V88.Contact.uniform
+#check V88.Contact.spare
+#print axioms V88.Contact.spare
+#check V88.Contact.clipped
+#print axioms V88.Contact.clipped
+#check V88.Contact.interval
+#print axioms V88.Contact.interval
+#check V88.Contact.equation
+#print axioms V88.Contact.equation
+#check V88.Contact.budget_iff
+#print axioms V88.Contact.budget_iff
+#check V88.Contact.budget_openai
+#print axioms V88.Contact.budget_openai

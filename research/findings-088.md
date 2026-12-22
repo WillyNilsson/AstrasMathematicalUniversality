@@ -368,3 +368,9 @@ $$
 The family of estimates for all larger coefficients is **equivalent** to conventional rational abc. Each smaller positive coefficient and equality fail. [The proof](v88/fourproof.md) retains the extra factors in the determinants via the degree-six discriminant and uses a degree-two change of triple when the third determinant is too small. The extra factors explain the coefficient below one.
 
 Review handoff. [The comparison build](v88/fourchecks.md) proves both implications for the actual matrices, with ordinary prime support, and identifies the precise OpenAI and AAC statement conventions. The separate roots application uses the AAC proof to obtain the matrix test and routes it to the pinned OpenAI definition. The separate OpenAI proof is not imported. This gives a common arithmetic **criterion** with an exact threshold, leaving open how far the proof mechanisms themselves agree.
+
+## AU · Which losses can occur together?
+
+[The profile theorem](v88/contacts.md) proposes an exact classification over a fixed number field, assuming fixed-field abc. The total deficit of distinct-prime counts across all marked points is at most two. The [construction](v88/contactlattice.md) can assign the loss at specified places and put the rest at primes tending to infinity. The [upper bound](v88/contactupper.md) can use either source's fixed-field consequence.
+
+Review handoff. [The three formal checks](v88/contactchecks.md) cover the rational upper-bound equivalence and two pieces of the construction. The general theorem is a hand proof. The main review points are content control, simultaneous attainment at the boundary, and passage from finite lists to a countable profile. Next test how these joint measurements transform under changes of representation.

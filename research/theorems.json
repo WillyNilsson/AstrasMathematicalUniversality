@@ -1928,6 +1928,13 @@
       "kind": "research",
       "status": "partial",
       "notes": "See research/v88/lean/Source88.lean. Separate roots build importing Theorems.Abc and the unmodified OAI.NumberTheory.ABC.Basic. This does not replay the separate OpenAI proof or show equality of selected proof witnesses."
+    },
+    {
+      "id": "CONTACTS-088",
+      "title": "Simultaneous truncated counts and local contacts on the marked projective line",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand classification assuming fixed-field abc in research/v88/contacts.md. Lean checks the rational three-term bound, the recurrence implication and the finite error bound. Lattice construction, number-field upper estimate, completion and diagonal passage remain hand proofs."
     }
   ]
 }

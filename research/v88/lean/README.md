@@ -303,3 +303,9 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 [Statement](../fourtest.md) · [Index of all thirteen modules and the optional application](../fourchecks.md)
 
 The normal comparison build proves `V88.SixPoint.fixed_size` and `V88.SixPoint.openai_fixed` in both directions. It also proves `V88.SixPoint.test_fails` at and below the boundary. The additional `--roots` pass applies these to the pinned AAC theorem. It does not import the separate OpenAI proof. The actual statement module is included in both modes.
+
+## AU · Joint arithmetic profiles
+
+[Three modules and their assumptions](../contactchecks.md) · [Classification](../contacts.md)
+
+The rational bound uses the actual OpenAI definition. The recurrence and finite error lemmas are abstract. The number-field construction remains outside the formalization.

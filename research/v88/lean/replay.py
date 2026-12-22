@@ -232,6 +232,9 @@ MODULES = (
     "OneArray",
     "FourTest",
     "SharedAbc",
+    "ContactBalance",
+    "ContactMass",
+    "ContactTriangle",
 )
 
 
