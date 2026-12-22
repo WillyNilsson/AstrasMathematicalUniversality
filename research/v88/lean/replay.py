@@ -446,6 +446,21 @@ MODULES = (
     "UnitSquare",
     "UnitLoss",
     "UnitSharp",
+    "QuadGroups",
+    "QuadCombine",
+    "QuadTree",
+    "QuadCost",
+    "QuadRoot",
+    "QuadLeaf",
+    "QuadAll",
+    "QuadFee",
+    "QuadEdge",
+    "QuadLength",
+    "QuadScale",
+    "QuadDetect",
+    "QuadPaid",
+    "QuadWindow",
+    "QuadInvisible",
 )
 
 

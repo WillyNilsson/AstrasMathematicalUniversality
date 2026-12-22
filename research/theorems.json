@@ -2320,6 +2320,27 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88.UnitRow.join and long_coordinate formalize the combination and the integer lower bound. The square example in research/v88/unitrowproof.md tests this combination step only."
+    },
+    {
+      "id": "COUNT-TREE-088",
+      "title": "Uniform cost of the retained two-count sum on a square grid",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.GridPrice.complete proves the finite estimate under explicit local value inequalities. Hand specialization for the two-error crossing in research/v88/quadgridproof.md, including the outer contraction."
+    },
+    {
+      "id": "HEIGHT-WINDOW-088",
+      "title": "Dichotomy for short readings throughout a range of input heights",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.GridPrice.window and invisible check the parameter choice and disappearance of bounded readings from the stated grid hypotheses. The geometric and arithmetic inputs and the equivalences in research/v88/quadgrid.md are hand arguments."
+    },
+    {
+      "id": "READING-RATIO-088",
+      "title": "A single asymptotic ratio for the existence of a common lower rule",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand characterization in research/v88/quadgrid.md using the least nonzero reading cost. Depends on the earlier field and square arguments and the cited modular square lemma. No universal existence claim."
     }
   ]
 }

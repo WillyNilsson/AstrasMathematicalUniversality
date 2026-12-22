@@ -427,6 +427,21 @@ import V88.UnitChoice
 import V88.UnitSquare
 import V88.UnitLoss
 import V88.UnitSharp
+import V88.QuadGroups
+import V88.QuadCombine
+import V88.QuadTree
+import V88.QuadCost
+import V88.QuadRoot
+import V88.QuadLeaf
+import V88.QuadAll
+import V88.QuadFee
+import V88.QuadEdge
+import V88.QuadLength
+import V88.QuadScale
+import V88.QuadDetect
+import V88.QuadPaid
+import V88.QuadWindow
+import V88.QuadInvisible
 import Lean
 
 open Lean Elab Command in
@@ -2251,3 +2266,51 @@ run_cmd do
 #print axioms V88.UnitRow.detect
 #check V88.UnitRow.long_coordinate
 #print axioms V88.UnitRow.long_coordinate
+#check V88.GridPrice.one_split
+#print axioms V88.GridPrice.one_split
+#check V88.GridPrice.combine
+#print axioms V88.GridPrice.combine
+#check V88.GridPrice.recombine
+#print axioms V88.GridPrice.recombine
+#check V88.GridPrice.conv
+#print axioms V88.GridPrice.conv
+#check V88.GridPrice.fits
+#print axioms V88.GridPrice.fits
+#check V88.GridPrice.vanished
+#print axioms V88.GridPrice.vanished
+#check V88.GridPrice.distribute
+#print axioms V88.GridPrice.distribute
+#check V88.GridPrice.bound
+#print axioms V88.GridPrice.bound
+#check V88.GridPrice.selected_iff
+#print axioms V88.GridPrice.selected_iff
+#check V88.GridPrice.root
+#print axioms V88.GridPrice.root
+#check V88.GridPrice.portion_bound
+#print axioms V88.GridPrice.portion_bound
+#check V88.GridPrice.leaf
+#print axioms V88.GridPrice.leaf
+#check V88.GridPrice.retained
+#print axioms V88.GridPrice.retained
+#check V88.GridPrice.fee_bound
+#print axioms V88.GridPrice.fee_bound
+#check V88.GridPrice.close
+#print axioms V88.GridPrice.close
+#check V88.GridPrice.complete
+#print axioms V88.GridPrice.complete
+#check V88.GridPrice.volume
+#print axioms V88.GridPrice.volume
+#check V88.GridPrice.pick
+#print axioms V88.GridPrice.pick
+#check V88.GridPrice.scales
+#print axioms V88.GridPrice.scales
+#check V88.GridPrice.detect
+#print axioms V88.GridPrice.detect
+#check V88.GridPrice.pay
+#print axioms V88.GridPrice.pay
+#check V88.GridPrice.threshold
+#print axioms V88.GridPrice.threshold
+#check V88.GridPrice.window
+#print axioms V88.GridPrice.window
+#check V88.GridPrice.invisible
+#print axioms V88.GridPrice.invisible
