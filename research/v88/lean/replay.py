@@ -436,6 +436,16 @@ MODULES = (
     "LiftCriterion",
     "LiftPeak",
     "LiftControl",
+    "UnitEuclid",
+    "UnitReal",
+    "UnitReach",
+    "UnitPeriod",
+    "UnitRows",
+    "UnitJoin",
+    "UnitChoice",
+    "UnitSquare",
+    "UnitLoss",
+    "UnitSharp",
 )
 
 

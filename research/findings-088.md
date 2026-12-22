@@ -534,3 +534,9 @@ Review handoff. [Eleven Lean modules and exact controls](v88/ascentchecks.md) co
 [Two ground trace arrays](v88/fieldorder.md) test whether a chosen lower rule extends below a chosen upper extension. Under a finite Galois extension remove one conjugate factor before taking a trace. The gap between rules must not increase. [The converse and the least factor](v88/fieldorderproof.md) use the harmonic mean of the conjugate readings in exponential coordinates. [A compact choice argument](v88/fieldchoice.md) combines separate failures into one tensor.
 
 Review handoff. [Eight Lean modules and exact tests](v88/fieldorderchecks.md) cover the abstract criterion and an invariant-polynomial control. The geometric specialization and extension steps are by hand. The control demonstrates a genuine obstruction for the abstract rules. Whether tensor flats can exhibit it remains open here.
+
+## BU · One bounded row with exact reading one
+
+[The joint test](v88/unitrow.md) uses the ideal of readings of integral rows killing an underpriced array. At a fixed prime the exact lifting condition says the unrestricted ideal escapes that prime. With real error allowed the rational square test is equivalent to a sparse test demanding a single polynomial-size row reading exactly one, also [over any fixed number field](v88/unitrowfield.md). [The example](v88/unitrowproof.md) forces cost of order $qR^2$ when combining short coprime readings, without a geometric assumption.
+
+Review handoff. [Ten Lean modules and exact controls](v88/unitrowchecks.md) cover the Euclidean alternative, bounded combination, numerical implication and coordinate obstruction. The geometric specialization and number-field proofs are by hand. The gap between unrestricted and bounded readings at discounted arrays remains open. Next test how far the radius can grow when the square estimate fails.

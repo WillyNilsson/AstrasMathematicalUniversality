@@ -2292,6 +2292,34 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 §BT. Existence of one member below a fixed budget follows from the pointwise minimum tests under the stated direct-sum and power hypotheses. Lean abstract proof. Does not identify a pointwise minimum as a member."
+    },
+    {
+      "id": "READING-IDEAL-088",
+      "title": "Exact square lifts and the unbounded ideal of annihilator readings",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/unitrow.md §1 over any number field. Normalize separately at each prime. The unit statement needs all primes, whereas Eto (Ex) uses just 2."
+    },
+    {
+      "id": "SHORT-UNIT-088",
+      "title": "A bounded integral row with exact unit reading under the real-error square test",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Finite Euclidean alternative and numerical implication formalized in V88.UnitRow.square and detect using the pinned effective Kronecker theorem. Conditional application to a geometric price and sparse equivalence in research/v88/unitrowproof.md by hand. No universal square claim."
+    },
+    {
+      "id": "UNIT-OVER-FIELD-088",
+      "title": "Uniform short unit test over a number field",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/unitrowfield.md. Fixed field constants, all prime ideals at once via the different and large-prime approximation. Uses the earlier geometric transfer."
+    },
+    {
+      "id": "SHARP-UNIT-COST-088",
+      "title": "Cost of a single exact reading from bounded coprime readings",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.UnitRow.join and long_coordinate formalize the combination and the integer lower bound. The square example in research/v88/unitrowproof.md tests this combination step only."
     }
   ]
 }

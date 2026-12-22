@@ -417,6 +417,16 @@ import V88.LiftTrace
 import V88.LiftCriterion
 import V88.LiftPeak
 import V88.LiftControl
+import V88.UnitEuclid
+import V88.UnitReal
+import V88.UnitReach
+import V88.UnitPeriod
+import V88.UnitRows
+import V88.UnitJoin
+import V88.UnitChoice
+import V88.UnitSquare
+import V88.UnitLoss
+import V88.UnitSharp
 import Lean
 
 open Lean Elab Command in
@@ -2209,3 +2219,35 @@ run_cmd do
 #print axioms V88.LiftOrder.invariant
 #check V88.LiftOrder.control
 #print axioms V88.LiftOrder.control
+#check V88.UnitRow.approx
+#print axioms V88.UnitRow.approx
+#check V88.UnitRow.rat
+#print axioms V88.UnitRow.rat
+#check V88.UnitRow.phase
+#print axioms V88.UnitRow.phase
+#check V88.UnitRow.half
+#print axioms V88.UnitRow.half
+#check V88.UnitRow.stable
+#print axioms V88.UnitRow.stable
+#check V88.UnitRow.one_mem
+#print axioms V88.UnitRow.one_mem
+#check V88.UnitRow.soon
+#print axioms V88.UnitRow.soon
+#check V88.UnitRow.reading
+#print axioms V88.UnitRow.reading
+#check V88.UnitRow.correction
+#print axioms V88.UnitRow.correction
+#check V88.UnitRow.join
+#print axioms V88.UnitRow.join
+#check V88.UnitRow.choice
+#print axioms V88.UnitRow.choice
+#check V88.UnitRow.cross_norm
+#print axioms V88.UnitRow.cross_norm
+#check V88.UnitRow.square
+#print axioms V88.UnitRow.square
+#check V88.UnitRow.limit
+#print axioms V88.UnitRow.limit
+#check V88.UnitRow.detect
+#print axioms V88.UnitRow.detect
+#check V88.UnitRow.long_coordinate
+#print axioms V88.UnitRow.long_coordinate
