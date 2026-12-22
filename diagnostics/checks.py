@@ -101,6 +101,7 @@ from diagnostics.cycle88 import check_cycle88
 from diagnostics.wire88 import check_wire88
 from diagnostics.deep88 import check_deep88
 from diagnostics.move88 import check_move88
+from diagnostics.eto88 import check_eto88
 
 
 def run():
@@ -123,4 +124,4 @@ def run():
         check_transfer(), check_regions(), check_visibility(), check_seam(), check_curvature(),
         check88(), check_crossing88(), check_linear88(), check_group88(), check_limits88(),
         check_comparison88(), check_slopes88(), check_gauss88(), check_operator88(), check_digits88(),
-        check_relations88(), check_states88(), check_boundary88(), check_paths88(), check_links88(), check_slabs88(), check_motion88(), check_carries88(), check_perimeter88(), check_axes88(), check_precision88(), check_window88(), check_orbit88(), check_laws88(), check_conjugates88(), check_arch88(), check_response88(), check_envelope88(), check_fusion88(), check_oblique88(), check_ports88(), check_caps88(), check_quadratic88(), check_profile88(), check_alphabet88(), check_record88(), check_charged88(), check_valued88(), check_sector88(), check_marked88(), check_paired88(), check_mix88(), check_fourtest88(), check_contacts88(), check_covers88(), check_views88(), check_padding88(), check_ladder88(), check_match88(), check_gate88(), check_gap88(), check_binaryread88(), check_tight88(), check_ordercut88(), check_cycle88(), check_wire88(), check_deep88(), check_move88()]
+        check_relations88(), check_states88(), check_boundary88(), check_paths88(), check_links88(), check_slabs88(), check_motion88(), check_carries88(), check_perimeter88(), check_axes88(), check_precision88(), check_window88(), check_orbit88(), check_laws88(), check_conjugates88(), check_arch88(), check_response88(), check_envelope88(), check_fusion88(), check_oblique88(), check_ports88(), check_caps88(), check_quadratic88(), check_profile88(), check_alphabet88(), check_record88(), check_charged88(), check_valued88(), check_sector88(), check_marked88(), check_paired88(), check_mix88(), check_fourtest88(), check_contacts88(), check_covers88(), check_views88(), check_padding88(), check_ladder88(), check_match88(), check_gate88(), check_gap88(), check_binaryread88(), check_tight88(), check_ordercut88(), check_cycle88(), check_wire88(), check_deep88(), check_move88(), check_eto88()]

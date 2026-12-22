@@ -313,6 +313,13 @@ import V88.MoveWire
 import V88.MovePenalty
 import V88.MoveRead
 import V88.MoveProgram
+import V88.PairSlice
+import V88.PairLift
+import V88.PairCover
+import V88.PairTensor
+import V88.PairBinary
+import V88.PairDepth
+import V88.PairSwap
 import Lean
 
 open Lean Elab Command in
@@ -1845,3 +1852,17 @@ run_cmd do
 #print axioms V88.Move.normalize
 #check V88.Move.same_estimates
 #print axioms V88.Move.same_estimates
+#check V88.Pairing.single
+#print axioms V88.Pairing.single
+#check V88.Pairing.through
+#print axioms V88.Pairing.through
+#check V88.Pairing.cover
+#print axioms V88.Pairing.cover
+#check V88.Pairing.tradeoff
+#print axioms V88.Pairing.tradeoff
+#check V88.Pairing.square_roots
+#print axioms V88.Pairing.square_roots
+#check V88.Pairing.precision
+#print axioms V88.Pairing.precision
+#check V88.Pairing.exact_threshold
+#print axioms V88.Pairing.exact_threshold

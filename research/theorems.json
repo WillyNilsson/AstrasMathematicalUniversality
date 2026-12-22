@@ -2173,6 +2173,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 BJ, moveprogram.md. Lean proves same_estimates for a compact action, convex finite margin images and closed stable feasibility. The application preserves h1 or h2 as given without the spreading theorem. Additional steps for arbitrary norm changes and adelic completion are hand results."
+    },
+    {
+      "id": "PAIR-ORBIT-088",
+      "title": "Eto’s two pairings cannot reduce to a full crossing above two letters, even with arbitrary local maps",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BK, research/v88/eto.md and etochecks.md. Lean 4.36 Pairing.single uses one integral slice over an injected ring. Pairing.cover and tradeoff give the valuation-ring obstruction on three sites. The identification with the displayed pair tensor times an arbitrary array, and the power corollary, are hand arguments. No conclusion for the two-error preorder."
+    },
+    {
+      "id": "PAIR-DEPTH-088",
+      "title": "The binary two-pair example has exact single-copy valuation threshold v(2)",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BK, research/v88/etobinary.md. Pairing.exact_threshold in the joint Lean 4.36 track gives both directions for two horizontal rows per site and arbitrary two by two vertical maps. The identification of the explicit permutations with an orbit element is by hand. No claim for unrestricted powers here."
     }
   ]
 }

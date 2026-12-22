@@ -474,3 +474,9 @@ Review handoff. [Thirteen Lean modules and exact controls](v88/deepchecks.md) in
 [The retraction theorem](v88/move.md) takes a pointwise limit of common translations. It keeps every closed relation that those translations preserve. [The proof](v88/moveproof.md) needs only separately small relative errors for each choice and each direction. [The arithmetic application](v88/moveprogram.md) takes the separately optimized ground inequality to normalized laws at the same budget without invoking the spread theorem for that step.
 
 Review handoff. [Eight Lean modules and controls](v88/movechecks.md) include the abstract integer-test equivalence, a compact action proof and the wire estimate. The arithmetic interpretation and any change of norm remain hand arguments. The limiting map need not be unique or continuous. Next distinguish retention of a budget from retention of all individual optimal values.
+
+## BK · An algebraic answer for the two edge pairings
+
+[The slice calculation](v88/eto.md) rules out an integral reduction to the full crossing for every alphabet above two letters, answering the algebraic question in Eto v2, Remark C.16, in a larger range. The three-site extension works on every positive power even with arbitrary local mixing. [At binary size](v88/etobinary.md), the exact single-copy valuation threshold is the size of two. Over the rationals modulo an integer greater than one the only possible equal-alphabet case with at least two letters is binary modulo two.
+
+Review handoff. [Seven Lean modules and controls](v88/etochecks.md) include the rectangular slice, the three-site cover inequality and both directions of the binary threshold. The tensor-power substitution is by hand. Arbitrary slices of two copies can have full rank. Extra summands and real error in the arithmetic preorder remain outside this result. Next test binary precision under joint maps on several copies.

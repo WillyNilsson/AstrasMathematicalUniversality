@@ -332,6 +332,13 @@ MODULES = (
     "MovePenalty",
     "MoveRead",
     "MoveProgram",
+    "PairSlice",
+    "PairLift",
+    "PairCover",
+    "PairTensor",
+    "PairBinary",
+    "PairDepth",
+    "PairSwap",
 )
 
 
