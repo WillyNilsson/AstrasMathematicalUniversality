@@ -349,6 +349,22 @@ import V88.ShortGap
 import V88.ShortCommon
 import V88.ShortMass
 import V88.ShortFrequent
+import V88.ExactProd
+import V88.ExactRows
+import V88.ExactColumn
+import V88.ExactBalance
+import V88.ExactEnergy
+import V88.ExactProject
+import V88.ExactComponent
+import V88.ExactRank
+import V88.ExactRead
+import V88.ExactPoly
+import V88.ExactMonomials
+import V88.ExactJoint
+import V88.ExactCramer
+import V88.ExactBasis
+import V88.ExactSign
+import V88.ExactWalsh
 import Lean
 
 open Lean Elab Command in
@@ -1945,3 +1961,23 @@ run_cmd do
 #print axioms V88.Short.mass
 #check V88.Short.frequent
 #print axioms V88.Short.frequent
+#check V88.ExactSupport.balance
+#print axioms V88.ExactSupport.balance
+#check V88.ExactSupport.trace_bound
+#print axioms V88.ExactSupport.trace_bound
+#check V88.ExactSupport.read_bound
+#print axioms V88.ExactSupport.read_bound
+#check V88.ExactSupport.diagonal
+#print axioms V88.ExactSupport.diagonal
+#check V88.ExactSupport.transfer
+#print axioms V88.ExactSupport.transfer
+#check V88.ExactSupport.expand
+#print axioms V88.ExactSupport.expand
+#check V88.ExactSupport.joint
+#print axioms V88.ExactSupport.joint
+#check V88.ExactSupport.bounded
+#print axioms V88.ExactSupport.bounded
+#check V88.ExactSupport.signs
+#print axioms V88.ExactSupport.signs
+#check V88.ExactSupport.four_exact
+#print axioms V88.ExactSupport.four_exact

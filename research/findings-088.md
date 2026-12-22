@@ -498,3 +498,9 @@ Review handoff. [Ten Lean modules, tests and a map exporter](v88/walshchecks.md)
 [At fixed linear dyadic height](v88/short.md), even allowing arbitrary real vertical weights, the number $m$ of relabelled terms for the sign example must satisfy $n\le128(K+1)(m+1)^3(1+\log_2(m+1))$. [Short integer sums](v88/shortproof.md) bring all frequent patterns to one row. [Small integer inconsistencies](v88/shortsigns.md) cannot survive the two errors at that row.
 
 Review handoff. [Seven Lean modules and exact tests](v88/shortchecks.md) cover the packing, simultaneous elimination and orthogonality arguments. Cramer, constants and assembling the arithmetic result are by hand. This does not imply exponential width. Next remove the height bound in exact equality.
+
+## BO · Exact equality rules out bounded counts with arbitrary real scalings
+
+[The finite inequality](v88/exact.md) is $N\le [m(2^{m+1})^m m!]^2$ for the all-ones sum of $m$ real row- and column-scaled orthogonal sign tables of order $N$. It holds in particular for four independently relabelled sites on the Walsh example. [A polynomial per column](v88/exactproof.md) retains a positive diagonal and bounded readings. Near balancing makes the rank bound on that polynomial test effective even with arbitrarily large original coefficients.
+
+Review handoff. [Lean and tests](v88/exactchecks.md) include the finite theorem end to end and the four-site conclusion on paired bits. The growth conclusion and translation are by hand. This is a square-root lower bound in the bit length, far below the signed construction's square-root count in the alphabet size. It concerns exact equality. Next test how the real and integral errors interact even with fixed-order diagonal maps.

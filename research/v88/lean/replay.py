@@ -368,6 +368,22 @@ MODULES = (
     "ShortCommon",
     "ShortMass",
     "ShortFrequent",
+    "ExactProd",
+    "ExactRows",
+    "ExactColumn",
+    "ExactBalance",
+    "ExactEnergy",
+    "ExactProject",
+    "ExactComponent",
+    "ExactRank",
+    "ExactRead",
+    "ExactPoly",
+    "ExactMonomials",
+    "ExactJoint",
+    "ExactCramer",
+    "ExactBasis",
+    "ExactSign",
+    "ExactWalsh",
 )
 
 

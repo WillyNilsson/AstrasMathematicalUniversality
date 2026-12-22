@@ -2215,6 +2215,13 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 §BN, research/v88/short.md. For T_{-1} with independent scaled permutations per site and summand, modulus at least 2^n, real error at most 2^(-n), and dyadic height Kn on the first two sites, n ≤ 128(K+1)(m+1)^3(1+log₂(m+1)). Short.box_select, Short.common, Short.frequent and Short.mass are checked in Lean 4.36. Cramer, constants, translation and assembly are hand arguments. No exponential conclusion for arbitrary height or claim for dense maps."
+    },
+    {
+      "id": "EXACT-SIGN-088",
+      "title": "Every exact sum of arbitrarily scaled orthogonal sign tables has a dimension bound independent of all coefficients",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BO, research/v88/exact.md. Lean 4.36 V88.ExactSupport.signs proves N ≤ [m (2·2^m)^m m!]^2 for m tables and N rows with per-term factors a(x)b(y). Theorem four_exact gives the four independently permuted legs directly for 2r-bit Walsh words. The logarithmic corollary, general convention and comparison to arithmetic certificates are by hand. No nonzero errors, no claim of exponential width."
     }
   ]
 }
