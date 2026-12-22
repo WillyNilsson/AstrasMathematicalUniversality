@@ -2131,6 +2131,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "The local mixture example in research/v88/cycleexamples.md assumes the existence of normalized prices at two primes and also permits the entry-only price. The exact gaps and all three strict signs are in V88.Cycle.rankings. No assertion of an obstruction inside the valid adelic family."
+    },
+    {
+      "id": "WIRE-SHIFT-088",
+      "title": "Small relative loss on moving crossing tests selects one exact choice",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 BH, wire.md and wireproof.md. Lean proves the metric estimate and sublinear_iff on compact families with moves. The tensor application requires the hand reduction and two-axis rigidity in anchors.md."
+    },
+    {
+      "id": "WIRE-LIFT-088",
+      "title": "Uniform rate gap from a bad lift of two crossing wires",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 BH, wirelift.md. Hand proof for one homogeneous geometry at a nontrivial finite place. Requires the minorant representation. The lower bound, large-rate endpoint and inverse estimate do not settle whether a bad lift exists. Lean checks the metric and scalar estimates."
     }
   ]
 }

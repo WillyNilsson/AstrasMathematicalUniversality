@@ -285,6 +285,13 @@ import V88.CycleLattice
 import V88.CycleDensity
 import V88.CycleMeasure
 import V88.CycleTriangle
+import V88.WireStrip
+import V88.WireBend
+import V88.WireSquare
+import V88.WireSlope
+import V88.WireGap
+import V88.WireCompact
+import V88.WireSmall
 import Lean
 
 open Lean Elab Command in
@@ -1661,3 +1668,49 @@ run_cmd do
 #print axioms V88.Cycle.exact_gaps
 #check V88.Cycle.rankings
 #print axioms V88.Cycle.rankings
+#check V88.Shift.Cap.flipCap
+#print axioms V88.Shift.Cap.flipCap
+#check V88.Shift.Cap.mono
+#print axioms V88.Shift.Cap.mono
+#check V88.Shift.Cap.zero_le
+#print axioms V88.Shift.Cap.zero_le
+#check V88.Shift.Cap.chain
+#print axioms V88.Shift.Cap.chain
+#check V88.Shift.Cap.strip
+#print axioms V88.Shift.Cap.strip
+#check V88.Shift.bend
+#print axioms V88.Shift.bend
+#check V88.Shift.centers_sq
+#print axioms V88.Shift.centers_sq
+#check V88.Shift.Cap.bend
+#print axioms V88.Shift.Cap.bend
+#check V88.Shift.Cap.rows
+#print axioms V88.Shift.Cap.rows
+#check V88.Shift.Cap.square
+#print axioms V88.Shift.Cap.square
+#check V88.Shift.Cap.floorCost
+#print axioms V88.Shift.Cap.floorCost
+#check V88.Shift.Cap.oneCenter
+#print axioms V88.Shift.Cap.oneCenter
+#check V88.Shift.bend_bound
+#print axioms V88.Shift.bend_bound
+#check V88.Shift.Cap.slope
+#print axioms V88.Shift.Cap.slope
+#check V88.Shift.gap_pos
+#print axioms V88.Shift.gap_pos
+#check V88.Shift.realize
+#print axioms V88.Shift.realize
+#check V88.Shift.Cap.gap
+#print axioms V88.Shift.Cap.gap
+#check V88.Shift.translate
+#print axioms V88.Shift.translate
+#check V88.Shift.atRadius
+#print axioms V88.Shift.atRadius
+#check V88.Shift.sublinear_iff
+#print axioms V88.Shift.sublinear_iff
+#check V88.Shift.Cap.small
+#print axioms V88.Shift.Cap.small
+#check V88.Shift.Cap.small_limit
+#print axioms V88.Shift.Cap.small_limit
+#check V88.Shift.inverse
+#print axioms V88.Shift.inverse

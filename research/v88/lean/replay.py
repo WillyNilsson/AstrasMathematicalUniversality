@@ -304,6 +304,13 @@ MODULES = (
     "CycleDensity",
     "CycleMeasure",
     "CycleTriangle",
+    "WireStrip",
+    "WireBend",
+    "WireSquare",
+    "WireSlope",
+    "WireGap",
+    "WireCompact",
+    "WireSmall",
 )
 
 
