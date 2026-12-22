@@ -342,6 +342,13 @@ import V88.WalshMass
 import V88.WalshBound
 import V88.WalshPrice
 import V88.WalshArray
+import V88.ShortBall
+import V88.ShortPack
+import V88.ShortBox
+import V88.ShortGap
+import V88.ShortCommon
+import V88.ShortMass
+import V88.ShortFrequent
 import Lean
 
 open Lean Elab Command in
@@ -1924,3 +1931,17 @@ run_cmd do
 #print axioms V88.Relabel.both_errors
 #check V88.Relabel.four_budget
 #print axioms V88.Relabel.four_budget
+#check V88.Short.pack
+#print axioms V88.Short.pack
+#check V88.Short.select
+#print axioms V88.Short.select
+#check V88.Short.box_select
+#print axioms V88.Short.box_select
+#check V88.Short.eliminate
+#print axioms V88.Short.eliminate
+#check V88.Short.common
+#print axioms V88.Short.common
+#check V88.Short.mass
+#print axioms V88.Short.mass
+#check V88.Short.frequent
+#print axioms V88.Short.frequent

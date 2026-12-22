@@ -492,3 +492,9 @@ Review handoff. [Twelve Lean modules and tests](v88/pairchecks.md) cover the arb
 [A signed restriction](v88/walsh.md) from the sign tensor at $n=2r>0$ bits to the full crossing uses $2^{r+1}-1$ labels. Fixed-order diagonal maps need $2^{2r}$ at precision above $n$ without real error. [A quadratic form and two shears](v88/walshproof.md) give the identity. [The lower bound](v88/walshcost.md) applies even with both arithmetic errors. It forces a total product budget of order $2^r$ and the same count exponent for subexponential weights.
 
 Review handoff. [Ten Lean modules, tests and a map exporter](v88/walshchecks.md) cover the arbitrary even-power construction and the four-site budget. The odd extension and comparison with Eto v2 are by hand. Independent relabelling per summand matters. The count with unrestricted dyadic weights and the full two-error preorder remain open here.
+
+## BN · Two simultaneous errors still force the number of relabelled terms to grow
+
+[At fixed linear dyadic height](v88/short.md), even allowing arbitrary real vertical weights, the number $m$ of relabelled terms for the sign example must satisfy $n\le128(K+1)(m+1)^3(1+\log_2(m+1))$. [Short integer sums](v88/shortproof.md) bring all frequent patterns to one row. [Small integer inconsistencies](v88/shortsigns.md) cannot survive the two errors at that row.
+
+Review handoff. [Seven Lean modules and exact tests](v88/shortchecks.md) cover the packing, simultaneous elimination and orthogonality arguments. Cramer, constants and assembling the arithmetic result are by hand. This does not imply exponential width. Next remove the height bound in exact equality.

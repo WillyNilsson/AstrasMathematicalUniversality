@@ -361,6 +361,13 @@ MODULES = (
     "WalshBound",
     "WalshPrice",
     "WalshArray",
+    "ShortBall",
+    "ShortPack",
+    "ShortBox",
+    "ShortGap",
+    "ShortCommon",
+    "ShortMass",
+    "ShortFrequent",
 )
 
 

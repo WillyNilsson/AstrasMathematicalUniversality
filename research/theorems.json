@@ -2208,6 +2208,13 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 §BM, research/v88/walshcost.md. Lean 4.36 Relabel.four_budget, arbitrary real-scaled permutations on all four sites. The required cost is at least 2^r(1-e) when the congruence modulus is at least 2^r(1-e)+1+e. Exponential term count follows for subexponential coefficients. The full dyadic comparison allows larger scales and dense maps."
+    },
+    {
+      "id": "SHORT-SIGN-088",
+      "title": "The two-error arithmetic test forces growing relabelled width at every fixed linear dyadic height",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BN, research/v88/short.md. For T_{-1} with independent scaled permutations per site and summand, modulus at least 2^n, real error at most 2^(-n), and dyadic height Kn on the first two sites, n ≤ 128(K+1)(m+1)^3(1+log₂(m+1)). Short.box_select, Short.common, Short.frequent and Short.mass are checked in Lean 4.36. Cramer, constants, translation and assembly are hand arguments. No exponential conclusion for arbitrary height or claim for dense maps."
     }
   ]
 }
