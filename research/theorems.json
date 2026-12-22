@@ -2075,6 +2075,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand proof in research/v88/allprimes.md under compactness and the two-axis rigidity result. The intercept presumes finite optimized total loss. The coefficient uses the rate but neither the field nor the input."
+    },
+    {
+      "id": "TIGHT-GRAM-088",
+      "title": "Integral presentations with a common scalar Gram matrix at every embedding",
+      "kind": "research",
+      "status": "partial",
+      "notes": "The abstract simultaneous span, moment and scalar Gram identities are in V88.Tight.simultaneous and V88.Tight.scalar_gram of the separate Lean replay. The integral basis, tensor realization and effect on optimization in research/v88/tight.md are hand arguments. A common frame with constant archimedean value is essential for the optimization application."
     }
   ]
 }

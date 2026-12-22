@@ -283,6 +283,11 @@ MODULES = (
     "BinaryLimit",
     "BinaryControl",
     "BinaryCompact",
+    "TightIdentity",
+    "TightWeights",
+    "TightSpan",
+    "TightFamily",
+    "TightGram",
 )
 
 

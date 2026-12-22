@@ -438,3 +438,9 @@ Review handoff. These are hand arguments. Check the three-branch inequality, the
 [The same three-branch measurements](v88/allprimes.md) now use an integer fixed by the rate and index, the first $n$ rational primes and radius $n^3$. After a universal subtraction, the score is $nH(T)-\mathcal L_*(T)+o(1)$ for finite optimum loss. This gives both the geometry and the optimized loss without supplying $H(T)$ to the decoder. If the loss is infinite, only the corrected divergence statement applies.
 
 Review handoff. [The separate Lean core](v88/binarychecks.md) checks (40), (41), the scalar asymptotics and the compact selection criterion for a fixed objective. The increasing collection of primes and the source interpretation are hand proofs. Check the summed rounding error and the use of one tuple for an entire list. Next determine when the intercept recovers more than an optimum on each input.
+
+## BE · Holding the infinite contribution fixed across optimizers
+
+[The integral basis construction](v88/tight.md) simultaneously presents a finite family of full-rank coefficient matrices on a common row frame. Each integral row module is unchanged. Every embedding has a common scalar Gram matrix in the frame coordinates. Absolute sums agree as well. If the frame is built from direct sums of products of wires, even the individual values at infinity are constant across the optimizing choices. This lets one compare the finite losses by ordering the optimized margins.
+
+Review handoff. [The five Lean modules and tests](v88/tightchecks.md) check the algebra. The number-field and price interpretations are hand steps. Check (53) on integer coordinates, especially at complex embeddings. A direct complex rotation can fail even in dimension two. Next try to recover the admissible finite laws from just these orders.

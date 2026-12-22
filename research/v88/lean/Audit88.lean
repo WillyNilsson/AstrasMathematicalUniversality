@@ -265,6 +265,11 @@ import V88.BinaryScale
 import V88.BinaryLimit
 import V88.BinaryControl
 import V88.BinaryCompact
+import V88.TightIdentity
+import V88.TightWeights
+import V88.TightSpan
+import V88.TightFamily
+import V88.TightGram
 import Lean
 
 open Lean Elab Command in
@@ -1575,3 +1580,17 @@ run_cmd do
 #print axioms V88.Binary.fee_control
 #check V88.Binary.compact
 #print axioms V88.Binary.compact
+#check V88.Tight.lagrange
+#print axioms V88.Tight.lagrange
+#check V88.Tight.identity
+#print axioms V88.Tight.identity
+#check V88.Tight.observe
+#print axioms V88.Tight.observe
+#check V88.Tight.gram
+#print axioms V88.Tight.gram
+#check V88.Tight.preserve
+#print axioms V88.Tight.preserve
+#check V88.Tight.simultaneous
+#print axioms V88.Tight.simultaneous
+#check V88.Tight.scalar_gram
+#print axioms V88.Tight.scalar_gram
