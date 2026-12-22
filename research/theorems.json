@@ -2005,6 +2005,13 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "See research/v88/paddingfield.md. A two-by-two family reverses the order uniformly in positive scale and identity padding. Full numerical equality and order comparison have different consequences."
+    },
+    {
+      "id": "FACTORIAL-088",
+      "title": "One-order test at one common rate for the marked arithmetic comparison",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand result in research/v88/factorial.md. Factorial stacks approximate the weighted rank loss to bounded additive error. Opposite sides of an equal-rank tensor comparison recover the sharp threshold. This does not prove that the separate product inequalities imply the required order."
     }
   ]
 }

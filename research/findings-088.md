@@ -400,3 +400,9 @@ Review handoff. [The formal core and checks](v88/viewchecks.md) include [actual 
 [An obstruction](v88/paddingfield.md) occurs at 3 in a quartic example. All unlabelled normalized two-site prices on rational expressions in two conjugate inputs agree, but the marked rank sums are different. Even over the rationals a uniform ordering of losses at every positive scale with all identity paddings can reverse the ordering of distinct-prime counts.
 
 Review handoff. [The separate build and exact controls](v88/paddingchecks.md) cover the numerical uniqueness theorem and test actual reverse decoding with deliberate noise. The arithmetic and field identifications are hand arguments. Distinguish access to a value from a bound on that value.
+
+## AY · From a numerical observation to one ordered pair
+
+[The factorial construction](v88/factorial.md) uses a common rate and a fixed distance for all places. The change in loss after stacking $n!$ times an identity detects the logarithm of each prime up to a uniformly bounded total error. Cumulative rounding and tensor products put the two sides into a single comparison between matrices of equal rank. The family of these comparisons is equivalent to fixed-field abc. The hand reformulation still requires a proof of the comparison.
+
+Review handoff. Check the first block up to $p-1$, the summability over later factorial blocks, and the normalization of the determinant column. A comparison of losses on a specified pair asks for more than knowing that two separate product margins are nonnegative. Independent checks of the reformulation follow.
