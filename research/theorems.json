@@ -2362,6 +2362,27 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Hand argument in research/v88/matrixsharp.md. The coefficient is attained by crossings with one wire factor replaced by a rank-one radix matrix. The example has bounded additive loss only."
+    },
+    {
+      "id": "REPEAT-STAGES-088",
+      "title": "A single integer array from a sequence of linear tests",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BX repeatproof.md. V88.Repeat.simultaneous proves the conditional finite theorem, including the bit budget and all ordered polynomial coefficients in each degree. The application to discounted tensors and the limiting calculation are by hand."
+    },
+    {
+      "id": "REPEAT-SQUARE-088",
+      "title": "Small polynomial tests for existence of a single lower modular flat",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 §BX repeat.md. Conditional on the grid dichotomy and the earlier fixed-flat comparisons. Failure produces one substitute escaping all tests up to growing degree. No failing flat is exhibited."
+    },
+    {
+      "id": "REPEAT-OBSERVE-088",
+      "title": "Consequences for ranks and fixed-format geometric observations",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 §BX repeatobserve.md. Hand applications to arbitrary matrix dimensions and fixed families of ordinary spectral prices using Zariski closure. Pointwise supremum treated as a separate observation."
     }
   ]
 }

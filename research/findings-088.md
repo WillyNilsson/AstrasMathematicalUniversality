@@ -552,3 +552,9 @@ Review handoff. [Fifteen Lean modules and exact controls](v88/quadgridchecks.md)
 A failure of the real-error test would produce a single discounted array retaining a fixed fraction of target rank under [every small-coefficient integer linear test](v88/matrixread.md), even with unbounded output dimensions. [The stronger two-sided bound](v88/matrixvolume.md) combines the real sizes and all finite valuations of the maximal minors. [A family of crossing examples](v88/matrixsharp.md) attains the limiting coefficient with bounded additive price loss. It does not violate the square estimate.
 
 Review handoff. [Twelve Lean modules and exact controls](v88/matrixreadchecks.md) cover the one-sided estimate with actual ranks, the separating row, both injections and the outer-product bound. General volume and geometric applications are by hand. Next ask whether one candidate can pass a growing range of polynomial tests, where repeating the same array is the main issue.
+
+## BX · One substitute for all short polynomial tests
+
+[The polynomial implication](v88/repeat.md) would hold for one discounted array at each large size if the real-error condition failed. [The finite proof](v88/repeatproof.md) first uses a sequence of different inputs, then extracts the permutations using a binary weight to handle repetitions of the same input. A three-coordinate example shows the need for an extra step. Consequences include [arbitrary matrix dimensions and fixed tensor observations](v88/repeatobserve.md), including a given pointwise supremum treated separately.
+
+Review handoff. [Thirteen Lean modules and exact tests](v88/repeatchecks.md) cover the finite construction and its bit bound. The asymptotic and geometric implications are by hand. The remaining problem is to detect a discount on growing formats or to transfer a more specific arithmetic condition.

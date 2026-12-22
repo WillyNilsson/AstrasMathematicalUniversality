@@ -454,6 +454,19 @@ import V88.ReadBound
 import V88.ReadSquare
 import V88.ReadInterval
 import V88.ReadProduct
+import V88.SameBits
+import V88.SameDigit
+import V88.SameExpand
+import V88.SameSymm
+import V88.SameNorm
+import V88.SamePull
+import V88.SamePrefix
+import V88.SameLower
+import V88.SameAffine
+import V88.SameOutput
+import V88.SameSize
+import V88.SameSchedule
+import V88.SameResult
 import Lean
 
 open Lean Elab Command in
@@ -2360,3 +2373,37 @@ run_cmd do
 #print axioms V88.ReadRank.interval
 #check V88.ReadRank.product
 #print axioms V88.ReadRank.product
+#check V88.Repeat.digits
+#print axioms V88.Repeat.digits
+#check V88.Repeat.fiber
+#print axioms V88.Repeat.fiber
+#check V88.Repeat.bijective
+#print axioms V88.Repeat.bijective
+#check V88.Repeat.expand
+#print axioms V88.Repeat.expand
+#check V88.Repeat.distinct
+#print axioms V88.Repeat.distinct
+#check V88.Repeat.criterion
+#print axioms V88.Repeat.criterion
+#check V88.Repeat.same
+#print axioms V88.Repeat.same
+#check V88.Repeat.pull_mass
+#print axioms V88.Repeat.pull_mass
+#check V88.Repeat.ordered
+#print axioms V88.Repeat.ordered
+#check V88.Repeat.repeat_one
+#print axioms V88.Repeat.repeat_one
+#check V88.Repeat.lower
+#print axioms V88.Repeat.lower
+#check V88.Repeat.affine
+#print axioms V88.Repeat.affine
+#check V88.Repeat.all
+#print axioms V88.Repeat.all
+#check V88.Repeat.height
+#print axioms V88.Repeat.height
+#check V88.Repeat.budget
+#print axioms V88.Repeat.budget
+#check V88.Repeat.subtotal
+#print axioms V88.Repeat.subtotal
+#check V88.Repeat.simultaneous
+#print axioms V88.Repeat.simultaneous

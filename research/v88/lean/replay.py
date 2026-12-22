@@ -473,6 +473,19 @@ MODULES = (
     "ReadSquare",
     "ReadInterval",
     "ReadProduct",
+    "SameBits",
+    "SameDigit",
+    "SameExpand",
+    "SameSymm",
+    "SameNorm",
+    "SamePull",
+    "SamePrefix",
+    "SameLower",
+    "SameAffine",
+    "SameOutput",
+    "SameSize",
+    "SameSchedule",
+    "SameResult",
 )
 
 
