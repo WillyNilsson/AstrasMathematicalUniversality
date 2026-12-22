@@ -404,6 +404,19 @@ MODULES = (
     "LowerShift",
     "LowerSelect",
     "LowerMark",
+    "FirstHigh",
+    "FirstTilt",
+    "FirstSplit",
+    "FirstTest",
+    "FirstPrice",
+    "FirstAverage",
+    "FirstGate",
+    "FirstLane",
+    "FirstCircuit",
+    "FirstPath",
+    "FirstResidue",
+    "FirstJoint",
+    "FirstTwo",
 )
 
 

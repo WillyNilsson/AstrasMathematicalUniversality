@@ -2250,6 +2250,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "research/v88/lowermarks.md and lowerchecks.md. V88.Lower.marked proves the abstract two-factor equivalence. Passing to every radius and the plane is by hand. Further minimal descent may lose the required equality. The countermodels are abstract only."
+    },
+    {
+      "id": "TOLERANCE-088",
+      "title": "The crossing test allows nearly unit relative Frobenius error with subpower slack",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BR, tolerance.md and toleranceproof.md. From the square lemma with real error for one rational flat. Lean checks the simultaneous finite circuit comparison and scalar bounds. The geometric application, complex estimate and sparse converse are hand proofs for review."
+    },
+    {
+      "id": "TOLERANCE-CODE-088",
+      "title": "A two-error estimate at one price without a denominator bound for signed abelian codes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 §BR, tolerancecode.md. Conditional hand proof using the earlier selected boundary inequality over a number field. Requires one proper nonzero ideal and explicit archimedean norm tests."
     }
   ]
 }

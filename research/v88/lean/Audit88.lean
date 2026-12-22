@@ -385,6 +385,19 @@ import V88.LowerJoin
 import V88.LowerShift
 import V88.LowerSelect
 import V88.LowerMark
+import V88.FirstHigh
+import V88.FirstTilt
+import V88.FirstSplit
+import V88.FirstTest
+import V88.FirstPrice
+import V88.FirstAverage
+import V88.FirstGate
+import V88.FirstLane
+import V88.FirstCircuit
+import V88.FirstPath
+import V88.FirstResidue
+import V88.FirstJoint
+import V88.FirstTwo
 import Lean
 
 open Lean Elab Command in
@@ -2039,3 +2052,53 @@ run_cmd do
 #print axioms V88.Lower.criterion
 #check V88.Lower.marked
 #print axioms V88.Lower.marked
+#check V88.ReverseCut.high
+#print axioms V88.ReverseCut.high
+#check V88.ReverseCut.total
+#print axioms V88.ReverseCut.total
+#check V88.ReverseCut.tilted
+#print axioms V88.ReverseCut.tilted
+#check V88.ReverseCut.split
+#print axioms V88.ReverseCut.split
+#check V88.ReverseCut.upper_few
+#print axioms V88.ReverseCut.upper_few
+#check V88.ReverseCut.upper_many
+#print axioms V88.ReverseCut.upper_many
+#check V88.ReverseCut.dual
+#print axioms V88.ReverseCut.dual
+#check V88.ReverseCut.square
+#print axioms V88.ReverseCut.square
+#check V88.ReverseCut.loss
+#print axioms V88.ReverseCut.loss
+#check V88.ReverseCut.relative
+#print axioms V88.ReverseCut.relative
+#check V88.ReverseCut.power
+#print axioms V88.ReverseCut.power
+#check V88.ReverseCut.realize
+#print axioms V88.ReverseCut.realize
+#check V88.ReverseCut.realization
+#print axioms V88.ReverseCut.realization
+#check V88.ReverseCut.crossing
+#print axioms V88.ReverseCut.crossing
+#check V88.ReverseCut.energy
+#print axioms V88.ReverseCut.energy
+#check V88.ReverseCut.ideal
+#print axioms V88.ReverseCut.ideal
+#check V88.ReverseCut.apply_layer
+#print axioms V88.ReverseCut.apply_layer
+#check V88.ReverseCut.exact_run
+#print axioms V88.ReverseCut.exact_run
+#check V88.ReverseCut.circuit
+#print axioms V88.ReverseCut.circuit
+#check V88.ReverseCut.good_choice
+#print axioms V88.ReverseCut.good_choice
+#check V88.ReverseCut.path
+#print axioms V88.ReverseCut.path
+#check V88.ReverseCut.path_high
+#print axioms V88.ReverseCut.path_high
+#check V88.ReverseCut.integer
+#print axioms V88.ReverseCut.integer
+#check V88.ReverseCut.combine
+#print axioms V88.ReverseCut.combine
+#check V88.ReverseCut.simultaneous
+#print axioms V88.ReverseCut.simultaneous
