@@ -2278,6 +2278,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 §BS, ascentrows.md. Rational test equivalent to an odd separating reading on every discounted integral array of polynomial height at unbounded binary sizes. Lean checks the rational line alternative. Large-scale applications by hand."
+    },
+    {
+      "id": "LIFT-ORDER-088",
+      "title": "Retaining a specified lower tensor geometry under a specified extension",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BT. Two ground trace arrays give an exact order criterion including a multiplicative factor on log prices. Lean checks the abstract criterion, Jensen and the trace difference. Identifying the arrays with field prices uses the ordinary spectral and extension results by hand."
+    },
+    {
+      "id": "COMPACT-CHOICE-088",
+      "title": "One common upper bound on a compact family can be tested one input at a time",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BT. Existence of one member below a fixed budget follows from the pointwise minimum tests under the stated direct-sum and power hypotheses. Lean abstract proof. Does not identify a pointwise minimum as a member."
     }
   ]
 }

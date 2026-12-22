@@ -409,6 +409,14 @@ import V88.AscentTrace
 import V88.AscentBase
 import V88.AscentIdeal
 import V88.AscentTogether
+import V88.LiftFuse
+import V88.LiftCompact
+import V88.LiftMean
+import V88.LiftCharge
+import V88.LiftTrace
+import V88.LiftCriterion
+import V88.LiftPeak
+import V88.LiftControl
 import Lean
 
 open Lean Elab Command in
@@ -2157,3 +2165,47 @@ run_cmd do
 #print axioms V88.Ascent.ideal
 #check V88.Ascent.together
 #print axioms V88.Ascent.together
+#check V88.LiftOrder.tune
+#print axioms V88.LiftOrder.tune
+#check V88.LiftOrder.combine
+#print axioms V88.LiftOrder.combine
+#check V88.LiftOrder.finite
+#print axioms V88.LiftOrder.finite
+#check V88.LiftOrder.separate
+#print axioms V88.LiftOrder.separate
+#check V88.LiftOrder.below
+#print axioms V88.LiftOrder.below
+#check V88.LiftOrder.avg_pos
+#print axioms V88.LiftOrder.avg_pos
+#check V88.LiftOrder.power_le
+#print axioms V88.LiftOrder.power_le
+#check V88.LiftOrder.scale
+#print axioms V88.LiftOrder.scale
+#check V88.LiftOrder.permute
+#print axioms V88.LiftOrder.permute
+#check V88.LiftOrder.scale_charge
+#print axioms V88.LiftOrder.scale_charge
+#check V88.LiftOrder.floor
+#print axioms V88.LiftOrder.floor
+#check V88.LiftOrder.ceiling
+#print axioms V88.LiftOrder.ceiling
+#check V88.LiftOrder.difference
+#print axioms V88.LiftOrder.difference
+#check V88.LiftOrder.gaps
+#print axioms V88.LiftOrder.gaps
+#check V88.LiftOrder.finite_choice
+#print axioms V88.LiftOrder.finite_choice
+#check V88.LiftOrder.forward
+#print axioms V88.LiftOrder.forward
+#check V88.LiftOrder.pointwise
+#print axioms V88.LiftOrder.pointwise
+#check V88.LiftOrder.criterion
+#print axioms V88.LiftOrder.criterion
+#check V88.LiftOrder.peak
+#print axioms V88.LiftOrder.peak
+#check V88.LiftOrder.swap_bound
+#print axioms V88.LiftOrder.swap_bound
+#check V88.LiftOrder.invariant
+#print axioms V88.LiftOrder.invariant
+#check V88.LiftOrder.control
+#print axioms V88.LiftOrder.control

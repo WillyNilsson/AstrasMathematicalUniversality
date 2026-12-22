@@ -528,3 +528,9 @@ Review handoff. [Thirteen Lean modules and exact controls](v88/tolerancechecks.m
 [The field theorem](v88/ascent.md) says that existence of one modular flat below a given number-field flat depends only on its rational restriction. [The direct proof](v88/ascentproof.md) takes a hypothetical failure at any ideal through a grid and a product over conjugates with successive precision choices. One rational trace retains both the geometric loss and the implication for short integral rows. [An equivalent rational criterion](v88/ascentrows.md) asks for one short row killing a discounted array and returning an odd value on the crossing.
 
 Review handoff. [Eleven Lean modules and exact controls](v88/ascentchecks.md) cover the short-row, staging and trace implications. A Gaussian example defeats equal precision. The geometric specialization and comparison of chosen prices are by hand. The direction from modularity to the rational square still cites the modular square lemma. Next ask about a prescribed strict minorant and exact unit readings.
+
+## BT · Retaining one specified lower geometry under field extension
+
+[Two ground trace arrays](v88/fieldorder.md) test whether a chosen lower rule extends below a chosen upper extension. Under a finite Galois extension remove one conjugate factor before taking a trace. The gap between rules must not increase. [The converse and the least factor](v88/fieldorderproof.md) use the harmonic mean of the conjugate readings in exponential coordinates. [A compact choice argument](v88/fieldchoice.md) combines separate failures into one tensor.
+
+Review handoff. [Eight Lean modules and exact tests](v88/fieldorderchecks.md) cover the abstract criterion and an invariant-polynomial control. The geometric specialization and extension steps are by hand. The control demonstrates a genuine obstruction for the abstract rules. Whether tensor flats can exhibit it remains open here.

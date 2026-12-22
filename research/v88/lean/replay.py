@@ -428,6 +428,14 @@ MODULES = (
     "AscentBase",
     "AscentIdeal",
     "AscentTogether",
+    "LiftFuse",
+    "LiftCompact",
+    "LiftMean",
+    "LiftCharge",
+    "LiftTrace",
+    "LiftCriterion",
+    "LiftPeak",
+    "LiftControl",
 )
 
 
