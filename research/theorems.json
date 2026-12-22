@@ -598,6 +598,1861 @@
       "kind": "research",
       "status": "conjectured",
       "notes": "Draft for review. Assumptions and limitations in research/findings-086.md."
+    },
+    {
+      "id": "SOURCES-087",
+      "title": "Dependencies of the abc and Riemann proofs in the Sernau edition",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Proof-body paths for two named roots in lean/Roots.lean. Historical or semantic equivalence is outside the check. Separate pinned build, outside the Astra audit. See research/v87/sources.md."
+    },
+    {
+      "id": "CALIBRATE-087",
+      "title": "Calibration by one independent rectangle and the variation of information lower bound",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean Readings.calibration_iff under the listed axioms. A folded Hilbert model tests necessity. Separate pinned build, outside the Astra audit. See research/v87/bridge.md."
+    },
+    {
+      "id": "PINCH-087",
+      "title": "Mutual information and distance from a common report",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean pinch and weighted. The allowance for additional shared information is explicit. Separate pinned build, outside the Astra audit. See research/v87/bridge.md."
+    },
+    {
+      "id": "COMPARE-087",
+      "title": "Comparison between OpenAI readings and fixed-prime information pairings",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean compare, exact_agreement and order. The arbitrary Arena and prime may be chosen separately. Separate pinned build, outside the Astra audit. See research/v87/bridge.md."
+    },
+    {
+      "id": "CHARGE-087",
+      "title": "Compatible pseudometrics and Busemann representations of charge tables",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean representation and Compatible.squeeze. An arbitrary table need not have a CAT(0) realization. Separate pinned build, outside the Astra audit. See research/v87/charges.md."
+    },
+    {
+      "id": "HEIGHT-087",
+      "title": "Height bounds and recovery of distance from three increasing-depth charges",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean joint_scale, recover_scalar and cap_iff. The closure condition is retained. Separate pinned build, outside the Astra audit. See research/v87/charges.md."
+    },
+    {
+      "id": "REES-087",
+      "title": "An OpenAI pointed limit realizing the arithmetic Rees pairing",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean Rees.bus, exists_calibration and signed_comparison. Ordinary reduction is a different map. Separate pinned build, outside the Astra audit. See research/v87/charges.md."
+    },
+    {
+      "id": "PROFILE-087",
+      "title": "Bounds and uniqueness questions for symmetric distance profiles",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean Profiles.upper, width and later. Two-support uniqueness and the extremal constructions are hand proofs. Separate pinned build, outside the Astra audit. See research/v87/profiles.md."
+    },
+    {
+      "id": "PROBE-087",
+      "title": "Arithmetic flags with identical pair measurements and different distances",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/matrices.md."
+    },
+    {
+      "id": "WIRE-087",
+      "title": "Centered families, register swaps and detection by controlled shifts",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean implementations of wire operations and tests including Families.order_iff and blind. Full extension is separate. Separate pinned build, outside the Astra audit. See research/v87/arena.md."
+    },
+    {
+      "id": "DISK-087",
+      "title": "Extending the centered families to an Arena using harmonic disks",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/arena.md."
+    },
+    {
+      "id": "SAMPLE-087",
+      "title": "Simultaneous uniform sampling of entropy objectives with arbitrary rewards",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean Sampling.estimate, round and experiment. The application to general matrix products requires LINE-087. Separate pinned build, outside the Astra audit. See research/v87/sampling.md."
+    },
+    {
+      "id": "VALUE-087",
+      "title": "Reading weighted label prices with arithmetic information at a fixed prime",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean Fibres.nested and Diagonal.transfer for actual copies in the Dedekind zeta price interface. Separate pinned build, outside the Astra audit. See research/v87/sampling.md."
+    },
+    {
+      "id": "MENU-087",
+      "title": "Sharp error threshold via minimum mutual information about the choice of law",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean Menu.threshold, sampling_iff, read_leakage and price_leakage. The latter two require a uniform presentation. Separate pinned build, outside the Astra audit. See research/v87/sampling.md."
+    },
+    {
+      "id": "GRID-087",
+      "title": "Sharp finite sample loss for a single distribution and paths with additive rewards",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/rounding.md."
+    },
+    {
+      "id": "CYCLE-087",
+      "title": "Determinant test for simultaneous rounding and a sharp odd-cycle obstruction hierarchy",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/rounding.md."
+    },
+    {
+      "id": "LABELS-087",
+      "title": "Weighted centered records on a line and conflicts between primes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/labels.md."
+    },
+    {
+      "id": "LINE-087",
+      "title": "A local formula for arbitrary collinear tensor values by split norms",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/line.md."
+    },
+    {
+      "id": "VOLUME-087",
+      "title": "Balanced site matrices and an arithmetic comparison by maximal minors",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/determinants.md."
+    },
+    {
+      "id": "FLAGS-087",
+      "title": "Simultaneous comparison over primes by weighted flags for arbitrary cut ranks",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/global.md."
+    },
+    {
+      "id": "DERIVATIVE-087",
+      "title": "Integer attainment, first-order losses and finite prime support for collinear placements",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/firstorder.md."
+    },
+    {
+      "id": "WITNESS-087",
+      "title": "Cleared Gram comparison, indistinguishable flattenings and matrix polynomials",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Proof draft for independent review. See research/v87/witnesses.md."
+    },
+    {
+      "id": "PAIR-087",
+      "title": "Two retained labels in an actual tensor view, the local reading and the parity test",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Pair.weighted, Pair.arithmetic, Pair.free_max and Pair.parity_max in the separate Lean build. The geometry is supplied through the width. Outside the Astra audit. See research/v87/polygon.md."
+    },
+    {
+      "id": "POLYGON-087",
+      "title": "Equal full tensor prices and a first difference at any specified deletion budget",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof using comparison functionals and the published cut formula for abelian groups. See research/v87/polygon.md."
+    },
+    {
+      "id": "MIXTURE-087",
+      "title": "A variational price on conditional types and an exact dual for deleting labels",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof with a complete tag at one site, including the covering argument. See research/v87/mixture.md."
+    },
+    {
+      "id": "LOCAL-087",
+      "title": "Two-sided bounds on the price loss from telling a hidden choice",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof using common decoding and nested random binning. Requires the ordinary tap bound. See research/v87/mixture.md."
+    },
+    {
+      "id": "CUTS-087",
+      "title": "A single full-support test for sufficiency of individual site information",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof for centered labels, including the two-report interval. See research/v87/cuts.md."
+    },
+    {
+      "id": "TRIANGLE-087",
+      "title": "Triangle width from calibrated edge distances in two tensor constructions",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Triangle.rate and match_three in the separate joint build use a homogeneous geodesic functional. See research/v87/translation.md."
+    },
+    {
+      "id": "ROTATE-087",
+      "title": "Simultaneous calibration of finite planar wire distances, cuts and reversible records",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Finite positive weights with a common units conversion. The tensor step uses LATIN-087. See research/v87/translation.md."
+    },
+    {
+      "id": "SYNC-087",
+      "title": "One choice of distribution across the rotated comparisons",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "A common optimum is required for equality after separate maximization in the cut formula. Strict gap conditional on anisotropy. See research/v87/translation.md."
+    },
+    {
+      "id": "LATIN-087",
+      "title": "Centered observations preserving a reversible binary operation",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Latin.Table.turn and rectangle cover local finite operations. The exact geometric price argument requires independent review. See research/v87/latin.md."
+    },
+    {
+      "id": "SPREAD-087",
+      "title": "Finite simultaneous prefix encoders and a cover of any set of words",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Spread.half and cover check the finite coding step. Application to type classes and the directional bounds are hand proofs. See research/v87/spread.md."
+    },
+    {
+      "id": "LIMIT-087",
+      "title": "A common limiting value for arbitrary translated centered records",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Unit tensor with one complete label and finite deterministic reports. The proof uses calibrated rotations, fixed type limits before separation and the comparison inequalities. See research/v87/spread.md."
+    },
+    {
+      "id": "OVERLAP-087",
+      "title": "Exact joint information formula after a finite set of translations",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Region.size and V87.FiniteRegion.size check the two-region argument. General support intersections, arbitrary fixed types and optimized laws are hand proofs. See research/v87/finite.md."
+    },
+    {
+      "id": "COUPLED-087",
+      "title": "A calibrated comparison for two balanced reports and one extra translated copy",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Coupled.transfer, six and no_bit use definitions from both projects in the joint build. The OpenAI theorem uses the trivial absolute value. The comparison at positive scale and existence of calibrations are hand arguments. See research/v87/finite.md."
+    },
+    {
+      "id": "OPTIMAL-087",
+      "title": "Least half-perimeter under simultaneous convexity of support minima",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Planar hand proof by directed edge lengths and a closing edge for every wire norm. Minimality is restricted to that geometric condition. See research/v87/finite.md."
+    },
+    {
+      "id": "VISIBLE-087",
+      "title": "Which joint entropies can be recovered by disabling reports",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Interactions.diagonal and agree check the finite transform and its kernel. The fixed-type interpretation, geometry and stability are hand proofs. See research/v87/visibility.md."
+    },
+    {
+      "id": "IDENTIFY-087",
+      "title": "When coefficient responses identify all local partitions",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V87.Identification.criterion and pairs in the joint build. The nonzero coefficient estimate and explicit separating geometry are hand proofs. See research/v87/visibility.md."
+    },
+    {
+      "id": "PLACE-087",
+      "title": "Minimum total width for equal additive report costs",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Geometric proof for the Euclidean plane and one reporting point per report, with known copies at the vertices of a common base. Unequal weights and scalar precision bounds included. See research/v87/placement.md."
+    },
+    {
+      "id": "SEAM-087",
+      "title": "Reversible local joining for reports with a prescribed group difference",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof for the local table model. Exact finite optimum, entropy rate and coset criterion, with integer certificates on the six pairs. The price without the extra copy is open. See research/v87/seam.md."
+    },
+    {
+      "id": "REFIT-087",
+      "title": "Local change of the copied price and a shared nuisance adjustment",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof for fixed report geometry and interior laws. Includes the contrast with separate V86 evaluations and an inverse formula under arbitrary real rewards. See research/v87/curvature.md."
+    },
+    {
+      "id": "DESIGN-087",
+      "title": "Binary measurements preserving every score and their required planar width",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof under additive planar placement. Equality, Hadamard and weighted incidence tests, with an enumeration through eight states. See research/v87/curvature.md."
+    },
+    {
+      "id": "PLACEMENT-088",
+      "title": "One choice of sites matches all balanced coupled reports with one translated copy",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.One.one_placement in the external V87/V88 Lean build. Unrestricted repositioning on one triangle. See research/v88/directions.md."
+    },
+    {
+      "id": "FOUR-088",
+      "title": "Four prescribed Euclidean directions in every normed plane and a five-direction obstruction",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof by area, quartic counterexample, two-card test and error bounds in research/v88/directions.md. General norms only."
+    },
+    {
+      "id": "RELAY-088",
+      "title": "Temporary full copy upper bound for the original two reports",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Relay.upper, upperAAC and right_angle in the joint build. Strict upper bound for the original six pairs on the Euclidean unit right triangle. See research/v88/relay.md."
+    },
+    {
+      "id": "MINRELAY-088",
+      "title": "Optimizing the full-copy and separate-report construction in a normed plane",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof by replacing a polygon with a single segment. Restricted optimum only. See research/v88/relay.md."
+    },
+    {
+      "id": "LOCALMAP-088",
+      "title": "Local integral matrices in AAC functional evaluations",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Local.multiply and matrix in the joint build. The weight multiplier depends only on the part at one slot. New indices can be appended and the old one forgotten. Cross-check by binary expansions in research/v88/rigidity.md."
+    },
+    {
+      "id": "CROSSING-088",
+      "title": "OpenAI shifted crossing forces the parallelogram law on each AAC plane",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Network.contract, Crossing.finite, Crossing.limiting and Rigid.parallelogram in the joint comparison. This invokes the two external spectral books proofs. See research/v88/rigidity.md."
+    },
+    {
+      "id": "FIXED-088",
+      "title": "The normalized wire metric and fixed linear placement for all calibrated comparisons",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Rigid.norm_sq, Rigid.wire and Fixed.agreement in the joint build. IsCurved fixes the coordinates. The two-report price equality uses the translated experiment and IsHomogeneous. See research/v88/rigidity.md."
+    },
+    {
+      "id": "GEOMETRIC-088",
+      "title": "AAC homogeneous functional over a ring of integers induces an ERH geometric price",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof for the placed tensor rules, including scalars, direct sums and identification of width. See research/v88/rigidity.md. Equality with any preselected global price is open."
+    },
+    {
+      "id": "DETECT-088",
+      "title": "Extract the original six cards and a shared index by integral determinants",
+      "kind": "research",
+      "status": "partial",
+      "notes": "The bilinear rows, their word products and the subgroup test are checked in V88.Detector. The extraction, convexity and charging argument are hand proofs in research/v88/linear.md."
+    },
+    {
+      "id": "SPARSE-088",
+      "title": "A strict improvement over the best complete relay via sparse vector expansions",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand construction with numerical implication V88.Gain.conditional_bound. The Lean result assumes the sparse price inequality. The full value remains open. See research/v88/linear.md."
+    },
+    {
+      "id": "SHIFTS-088",
+      "title": "A deterministic shift subgroup with one common set of surviving differences",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Constructive proof and exact tests of the finite overlap potential in research/v88/group.md. The indicator portion is in V88.Detector.unique."
+    },
+    {
+      "id": "LISTS-088",
+      "title": "Three limitations of sparse lists and direct interpolation for vector words",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proofs for three restricted models in research/v88/limits.md, with binary examples. These do not bind general tensor prices."
+    },
+    {
+      "id": "MODULAR-088",
+      "title": "Small forms, modular comparison and weighted spectral tests",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand equivalence for integral representatives over a number field in research/v88/modular.md. The raw AAC comparison includes a fixed positive-cost copy. The statement covers every fixed integer radix and finite field extensions of number fields."
+    },
+    {
+      "id": "BLOCKS-088",
+      "title": "A single seed coarsening and zero-one maps for the bounded-block comparison",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand argument in research/v88/blocks.md. The elliptic RH manuscript already contains a different bounded-block argument. V88.Block.approximate verifies the finite integer amplification and congruence step, with the asymptotic realization still by hand."
+    },
+    {
+      "id": "INTEGER-088",
+      "title": "An integer certificate for arbitrary families of exceptional blocks",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Block.obstruction, approximate, threshold and reduce in the separate Lean comparison audit. Explicit hypotheses and a two-block counterexample in research/v88/certificate.md."
+    },
+    {
+      "id": "MINIMAL-088",
+      "title": "Order correspondence for calibrated modular planes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "The fixed-site spectral test and block equivalence imply a correspondence of plane functionals with prescribed wire geometry. The suggested consequence for local laws depends on the ACH proof. See research/v88/blocks.md §5."
+    },
+    {
+      "id": "SLOPES-088",
+      "title": "Sharp test coefficient thresholds for products with two consecutive slopes",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean V88.Slope.least proves the exact minimum for any finite layout and 0 ≤ p ≤ number of slots. Different placements of generators have very different thresholds. See research/v88/slopes.md."
+    },
+    {
+      "id": "SWAP-088",
+      "title": "Identical single-block thresholds and exponentially different joint thresholds",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean V88.Slope.swap_least treats reversed count b ≤ max(a,p). An explicit counterexample violates the formula outside this range. The fixed-dimension large-M statement is by hand."
+    },
+    {
+      "id": "WEIGHTED-088",
+      "title": "Weighted row tests are exactly expansions with the indicated coefficient bounds",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean V88.Weighted.iff_expansion and strict_iff. The weighted field statement allows arbitrary nonnegative real weights. See research/v88/finite.md §2."
+    },
+    {
+      "id": "CONSTANTS-088",
+      "title": "The AAC local criterion on the constant ring",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean V88.Change.relation and extend, V88.Constants.lift_iff and restrict. Faithful finite-place absolute value with zero seminorm. Both use the actual AAC definitions."
+    },
+    {
+      "id": "GROUND-088",
+      "title": "Preservation and reflection of global comparisons along number field inclusions",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Trace.asymptotic and extend in Lean. Fixed finite trace multipliers control masses without loss in the limiting rate. See research/v88/ground.md."
+    },
+    {
+      "id": "TOWER-088",
+      "title": "Minimal extensions that preserve every old tensor value",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean V88.Tower.extend retains the same norm, with homogeneity and the AAC Liouville bound. No claim that an arbitrary restriction remains minimal."
+    },
+    {
+      "id": "FINITE-088",
+      "title": "Equality of the sets of allowed prices at a finite place",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand conversion to and from ERH §4.2 with the same global calibration. Assumes the tensor and geometric arguments in research/v88/rigidity.md. See research/v88/finite.md."
+    },
+    {
+      "id": "GREATEST-088",
+      "title": "Simultaneous greatest lift through real powers",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof adapted from Simultaneous adelic comparison, Proposition 2.5. Uses one extra residue variable and a unit substitution argument. No uniqueness on general tensors. See research/v88/characters.md."
+    },
+    {
+      "id": "VISIBLE-088",
+      "title": "Coefficient changes readable locally, including the original six cards",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Value.visible_le, reports and six in Lean. Two lifts must agree on constant classes. The admissibility inequalities alone do not imply this hypothesis. See research/v88/visible.md."
+    },
+    {
+      "id": "SPREAD-088",
+      "title": "Direct AAC comparison with the original coefficient sum and simultaneous laws",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument for a fixed homogeneous AAC witness obeying Liouville. See research/v88/arithmetic.md for field extensions, directional and matrix cases."
+    },
+    {
+      "id": "OPERATOR-088",
+      "title": "A weighted multilinear estimate for every placed array",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof using products of marginal type blocks and a common spread. See research/v88/operator.md. With the original mass this charge can exceed Frobenius."
+    },
+    {
+      "id": "DIGITS-088",
+      "title": "Signed image decomposition with simultaneous control including the residual",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand adaptation of random signed binary digits, with comparison to the OpenAI manuscript. The archimedean norm bound applies to each signed image. See research/v88/digits.md."
+    },
+    {
+      "id": "SQUARE-088",
+      "title": "Squared coefficient mass through the word and spreading arguments",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof proposed for minimal AAC witnesses. The product-formula coefficient and label coefficient differ by a factor two. See research/v88/square.md, particularly the output restoration and word limits."
+    },
+    {
+      "id": "COMBINED-088",
+      "title": "A single family of local laws with the squared-entry estimates",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand implication of SQUARE-088. The claimed six-card bound measures total finite-place loss and leaves the original global price undetermined. See research/v88/combined.md."
+    },
+    {
+      "id": "MASKS-088",
+      "title": "Exact multilinear reconstruction with simultaneous control at every embedding",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Signs.simultaneous, masks, V88.Axis.simultaneous, bounded, reconstruct, pieces and assemble in Lean. The {−1,0,1} alphabet and final remainder are included. The formal statement only needs the ternary alphabet on the final digit. See research/v88/digits.md."
+    },
+    {
+      "id": "SIGNED-FINITE-088",
+      "title": "Finite signed descent through the AAC hull at a specified output",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Grid.finite and V88.Pieces.descent in Lean, including the list size and strict product formula test. Requires a common finite support of input and output partitions and the stated dimension bounds. The unlimited-output and asymptotic arguments are separate. See research/v88/digits.md."
+    },
+    {
+      "id": "RELATION-088",
+      "title": "A strict improvement over complete helpers for finite relations",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof using separate permutations and polynomial coefficients. See research/v88/relations.md for the degree conditions and cases with a nonzero minimizing helper."
+    },
+    {
+      "id": "STATES-088",
+      "title": "Exact maximum dimension through the stated single linear join with every output",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof at an arbitrary field, with finite checks including noncommutative groups. Requires an invertible update for every retained target and an identity at every input. See research/v88/states.md."
+    },
+    {
+      "id": "PUNCTURE-088",
+      "title": "A rectangle bound allowing entire missing target columns",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand quotient and determinant proof with a common discarded row space. See research/v88/puncture.md for the rank bound and rate."
+    },
+    {
+      "id": "BOUNDARY-088",
+      "title": "Exact first and asymptotically sharp second density thresholds for the ternary join",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof. At density 3/4 with all columns the maximum is twice the number of rows for n at least three. Density above 3/4 forces just one per row. See research/v88/boundary.md."
+    },
+    {
+      "id": "DEFICIT-088",
+      "title": "Counting exceptional coordinate directions by state rank deficiency",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand rank argument and matching, for arbitrary deletions. The sharp multiplier for the abstract lemma is two over fields with more than two elements and three halves over the binary field. See research/v88/deficit.md."
+    },
+    {
+      "id": "CHAIN-088",
+      "title": "A full-rank endpoint after a chain forces a complete rectangle",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof by two nested image spaces, allowing joint observers and algebraic degeneration in the exact format. See research/v88/chain.md. The full-format proof needs only one complete suffix slice."
+    },
+    {
+      "id": "ROBUST-088",
+      "title": "Relative operator error bounded below by the rectangle deficit",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand real or complex argument using two traces of orthogonal projections. The value in research/v88/chain.md is relative to the particular injective target slice."
+    },
+    {
+      "id": "PATHS-088",
+      "title": "Sharp asymptotic state ceiling for paths with sparse observer lists",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand information argument over all paths selected by the final matrix rank, including word deletions. Separate outputs at adjacent steps are required. See research/v88/paths.md."
+    },
+    {
+      "id": "LIST-RATE-088",
+      "title": "Support sizes necessary for high-rate chains of the six-card tests",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand finite inequality with rational tangent certificate. The geometric mean of the joint lists has base at least 1.23677 in the high-rate limit. The entropy relaxation alone cannot give 1.236771. See research/v88/paths.md."
+    },
+    {
+      "id": "TWINS-088",
+      "title": "Every column must lie in a complete block under exact full recovery",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Join.Exact.twins proves the class-size inequality over any field and V88.Join.six_tail rules out recovery for the six pairs with arbitrary hidden sums. V88.Join.Squares.works supplies the converse in block coordinates. Reindexing a regular graph and grouping the physical sites are hand steps in research/v88/twins.md. No closure or rate conclusion here."
+    },
+    {
+      "id": "LINKS-088",
+      "title": "A sharp information tradeoff for assigning six pairs to three links",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof of the assignment relaxation in research/v88/links.md, including the rank conditions at all sites. With symbol outputs its cost lies between 2.177862 and 2.177864. The optimal cut bill requires observer list product at least 1.109059 to the power n up to subexponential factors even after output basis changes. The matching construction only attains the relaxation."
+    },
+    {
+      "id": "SPARE-088",
+      "title": "A center dimension excess forced by dense linear maps",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof over arbitrary fields in research/v88/spare.md uses ranks on subcubes and generic subspaces of the source. Full center size forces at least 2^n shared and pairwise channel combinations. A two-copy assignment with 36 slots and three channels witnesses a strict difference from the support condition. A subexponential-factor overhead remains possible."
+    },
+    {
+      "id": "OBSERVER-088",
+      "title": "Sending symbols separately is optimal in the link model with one tight observer at a right angle",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof by common annihilating subspaces and graph expansion. Covers algebraic limits, dense operations, extra center slots and a common label. See research/v88/observer.md. Does not optimize over arbitrary layouts."
+    },
+    {
+      "id": "PROFILE-088",
+      "title": "An exact envelope of the limiting observer dimension test",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand application of Brakensiek’s isoperimetry for powers of complete graphs to the two observers in research/v88/observer.md. The symmetric threshold 10/7 is for the test only."
+    },
+    {
+      "id": "SLABS-088",
+      "title": "Sum of row and column group ranks for matrices on unequal strings",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/slabs.md. Includes degenerate pairings in the induction. Arbitrary alphabet sizes and fields, with repeated labels allowed."
+    },
+    {
+      "id": "FAMILY-088",
+      "title": "Dimension of low-rank families of matrices on ternary unequal pairs",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand upper estimate by recording grouped pivots. To leading order s times the degree at rank s=o(3^n), matching the row construction. See research/v88/slabs.md."
+    },
+    {
+      "id": "LIMIT-088",
+      "title": "Necessary dimension ratios for the three links under degeneration",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand projective rank argument in research/v88/slabs.md gives product of observer ratios at least 4-o(1) if the center ratio tends to one. It gives a finite lower bound on the center ratio with slack at the observers. General price equality remains open."
+    },
+    {
+      "id": "RANK-SUM-088",
+      "title": "Lean proof of the grouped matrix rank inequality on unequal strings",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Slab.rank_sum uses Mathlib matrix ranks over arbitrary fields with any finite nontrivial alphabet, any word length, repeated or absent groups. See research/v88/ranks.md. The separate Lean comparison audit does not formalize the rank variety or its applications."
+    },
+    {
+      "id": "INRADIUS-088",
+      "title": "Worst directional entropy credit is an inradius",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof for the multilinear estimate in research/v88/inradius.md. The optimization over spreads is extremized by a segment or triangle. No realizability assertion."
+    },
+    {
+      "id": "EXPONENT-088",
+      "title": "Power law for a record with two equidistant observers",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/exponent.md. The exponent is sharp as a bound on the multilinear norm for the stated supports, with a choice of one translation before seeing the coefficients."
+    },
+    {
+      "id": "MOTION-088",
+      "title": "Separate site motions in simultaneous arithmetic bounds",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/movable.md. Uses one subgradient, transitive arrays and the designated spread comparisons. Formalization open."
+    },
+    {
+      "id": "SIXLOSS-088",
+      "title": "A tradeoff for the original six pairs between price and arithmetic loss",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/sixloss.md given the respective assumptions of the original or modified comparison. Includes rational numerical checks. Does not determine the price."
+    },
+    {
+      "id": "PRICE-088",
+      "title": "AAC functionals give OpenAI prices at their own GHZ widths",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Research Lean module V88.FieldPrice and specialization V88.RingPrice. Nonempty sites, a valued domain and its fraction field with compatible non-archimedean absolute value. Direct sum includes zero width. The plane width identification is separate."
+    },
+    {
+      "id": "COLD-088",
+      "title": "Every curved homogeneous AAC number-field witness gives an OpenAI ColdPrice",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Joint Lean build from V88.Radon through V88.Cold checks all nonempty finite widths after one fixed calibration, the full ColdPrice and its evaluation rule. No minimality or Liouville assumption, no equality to an arbitrary other choice."
+    },
+    {
+      "id": "RETENTION-088",
+      "title": "Finite simultaneous prime losses from the small-value power estimate",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/retention.md. Regroup by ordered subset before charging sums. The coefficient-2 exponential test uses the same norm as the input estimate."
+    },
+    {
+      "id": "CARRIES-088",
+      "title": "The single-prime absolute-sum power test implies bounded-height modular monotonicity",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/carries.md. At all positive-width placements this gives (A1) implies (Mod). The square refinement also uses Eto Proposition 8.4(b). No converse asserted."
+    },
+    {
+      "id": "EXTRACTION-088",
+      "title": "A fixed homogeneous flat transfers its absolute-sum congruence estimate to Frobenius",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand deduction in research/v88/extraction.md using the binary extraction theorem in Rodgers R1 Lemma 5.26 and the signed construction in R2. Conditional on external inputs."
+    },
+    {
+      "id": "RESIDUAL-088",
+      "title": "The finite-place supremum comparison implies nonnegative total residual on the same number field",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/reverse.md under (1)-(3), including a fixed geometry and arbitrarily small prices. Uses simultaneous archimedean approximation."
+    },
+    {
+      "id": "COMMONINPUT-088",
+      "title": "Comparison of arithmetic estimates for a prescribed rational homogeneous flat",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand synthesis in research/v88/comparison.md. See external dependencies there. Neither uniqueness of witnesses nor equality of local decompositions with whole-plane suprema is asserted."
+    },
+    {
+      "id": "RETAINKERNEL-088",
+      "title": "Ordered integer expansion and the prime test imply a quantitative cost bound and order preservation",
+      "kind": "research",
+      "status": "partial",
+      "notes": "The V88 joint Lean audit covers Retain.regroup, precision, quantitative, carry and monotone. The hypotheses are explicit normalized cost laws, a power test and cleared approximation data. Applying this kernel to named interfaces still involves the hand translation in research/v88/transfer.md."
+    },
+    {
+      "id": "PERIMETER-088",
+      "title": "A single binary square-perimeter test characterizes the fixed-prime inequality",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand theorem in research/v88/perimeter.md assuming geometric binary extraction in Rodgers R1 Lemma 5.26. The finite maximum of congruence losses is either logarithmically bounded or at least linear at every sufficiently large size. Which alternative holds for arbitrary geometries is open."
+    },
+    {
+      "id": "SEPARATION-088",
+      "title": "Binary perimeter arrays distinguish prescribed homogeneous rational flats",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand theorem in research/v88/separation.md with the same extraction hypothesis. One-sided comparison with a pointwise supremum has a uniform linear witness when it fails. No computability or uniqueness is asserted."
+    },
+    {
+      "id": "MINORANTS-088",
+      "title": "Additive maximizers for the regularized and fixed-position local costs",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/minorants.md, tracking the own widths of labels in the regularization and selection argument of Rodgers. Whole-plane maximality with prescribed widths is a separate condition."
+    },
+    {
+      "id": "AXES-088",
+      "title": "Two crossing wires determine existence and stabilization of local prices on the plane",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/anchors.md, using integral crossing, AAC convexity and ETG Theorem 5.3 on the residue field. For a prescribed geometric functional and nontrivial finite place. Neither a simultaneous product inequality nor equality with the original finite-position cost is asserted."
+    },
+    {
+      "id": "PINLOSS-088",
+      "title": "A finite family of congruence tests at each size measures the exact whole-plane price loss in the limit",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/pinderivative.md, including the small-parameter slope, a two-wire congruence formula and a test equivalent to ERH (4.3)-(4.4) for a prescribed geometry on the original field. Requires evaluations of the geometry. No effective convergence rate or simultaneous maximizer is claimed."
+    },
+    {
+      "id": "GROUNDTESTS-088",
+      "title": "The AAC weighted Liouville condition reduces to one ground-ring valuation per distinct prime",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Places.iff_primes and Places.iff_unpinned in the joint V88 Lean audit. Includes a sharp joint scalar bound and reflection through arbitrary auxiliary algebras at positive weight. No homogeneity or minimality. The comparison with the OpenAI regularization is a further hand argument."
+    },
+    {
+      "id": "TWOWAY-088",
+      "title": "Absolute-sum price inequalities with and without prescribed local wires are equivalent to the full AAC condition at fixed H",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/bidirectional.md for a homogeneous geometric H over one number field. Uses the modularity and local comparisons and AAC spreading. No pointwise equality of the two prices follows."
+    },
+    {
+      "id": "FULLMASS-088",
+      "title": "The Frobenius supremum comparison gives the weighted AAC estimate with the archimedean mean for arbitrary auxiliary families",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand implication in research/v88/bidirectional.md. The subsequent spread and simultaneous law use the hand replacement in research/v88/square.md sections 6 and 7. The change of norm from absolute sum to Frobenius has separate external inputs."
+    },
+    {
+      "id": "FREETOMOD-088",
+      "title": "Unbounded height-free divisibility rates imply the dyadic two-error preorder",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/free.md. Fixed rational arrays on a nonempty finite site set. One good subsequence is enough. Thus Eto's (Mod) implies his (Modfree2). The converse for raw preorders is open here."
+    },
+    {
+      "id": "ONERATE-088",
+      "title": "A single accuracy depending on the target detects the full congruence estimate at a placement",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand proof in research/v88/precision.md. For either absolute sum or Frobenius use c(S)=floor(log2 N(S))+1. One zero-one restriction of a fixed supply at every power suffices for the test. This does not identify this relation with an all-rate preorder."
+    },
+    {
+      "id": "RATEBOUND-088",
+      "title": "Any fixed fractional reduction of the one-rate threshold allows a strict rank reversal",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 hand example in research/v88/precisionlimit.md. Primitive diagonal matrices and partial permutations work at every power. Includes an explicit 49 versus 48 rank example at one bit per copy."
+    },
+    {
+      "id": "DISTANCE-088",
+      "title": "A uniform ordinary-distance criterion for the residual product inequality",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/window.md. Fixed placement and number field. All infinite embeddings, absolute sum or Frobenius throughout. A common exponentially bounded denominator suffices in the failure direction."
+    },
+    {
+      "id": "IDEAL-088",
+      "title": "One ideal per size detects the product condition, even first powers of changing primes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/idealtest.md. Uniform in ideals of large norm, same price. Includes a one-rate zero-one variant at a fixed ideal with the exact field weight. No intrinsic proof that all geometries pass."
+    },
+    {
+      "id": "ORDINARY-PERIMETER-088",
+      "title": "Ordinary perturbations on one binary perimeter test the prescribed rational geometry",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand reduction in research/v88/realperimeter.md with the external binary extraction input of perimeter.md. Absolute error at most a quarter and linear bit caps. All large moduli work with a uniform bound."
+    },
+    {
+      "id": "LOCAL-ORBIT-088",
+      "title": "Local extension and uniqueness up to the decomposition group at a specified prime",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/localorbit.md using the checked extension mechanism, AAC convexity and Galois trace encoding. The exact majorant test depends on the limiting geometry, and equality of the latter is a separate condition."
+    },
+    {
+      "id": "LIFT-LAWS-088",
+      "title": "A prescribed family of finite-place laws lifts uniquely with stabilizer symmetry over a finite Galois extension",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/fieldlaws.md. Requires a specified homogeneous geometric extension and the expected finite-place comparison for one ordinary norm. Preserves the mixture over the original valuations. The weights follow from testing algebraic integers."
+    },
+    {
+      "id": "ORBIT-MASS-088",
+      "title": "A price sample detects an orbit of primes with forced probability",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand corollary in research/v88/orbitmass.md. At split primes the finite observable is uniform on the possible conjugate geometries. No symmetry breaking example or converse is asserted."
+    },
+    {
+      "id": "COMPLETE-LAWS-088",
+      "title": "A labelled infinite residual criterion for completing a prescribed family of finite-place laws",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/completion.md using Rodgers R2 regularization, selection and completion. One number field, one rate and specified finite laws. Includes the finite-place operation bound."
+    },
+    {
+      "id": "KEEP-LAWS-088",
+      "title": "The expected rational absolute-sum comparison upgrades to the adelic comparison retaining every finite marginal",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/keptlaws.md using Rodgers R1 binary extraction, R2 conditional shifts and signed recovery. Keep the same homogeneous geometry and given finite probabilities on coefficient-field prices. Does not equate independent optimizer choices."
+    },
+    {
+      "id": "LAW-TOWER-088",
+      "title": "The prescribed finite laws can be kept simultaneously throughout a system of number fields",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/lawtower.md. Rational expected absolute-sum input, or labelled criterion on a specified number field. Uses Galois lift, labelled trace, finite diagrams and R2 restriction of operations. No uniqueness of archimedean completion claimed."
+    },
+    {
+      "id": "BINARY-FIELD-088",
+      "title": "Binary extraction over a number field using field-independent geometric extension",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand adaptation of Rodgers R1 Lemmas 5.21–5.26 in research/v88/extractionfield.md. Uses OpenAI ETG Corollary 3.4 and Theorem 4.3. The copying interpolation here uses characteristic zero."
+    },
+    {
+      "id": "NUMBER-LAWS-088",
+      "title": "Preserve prescribed local finite distributions over the starting number field without symmetrizing the input",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/numberlaws.md relying on the binary extraction adaptation, signed recovery, and R2 local selection and restriction. One contraction is chosen for every embedding. One given rate, one global geometry and distributions on coefficient-field prices."
+    },
+    {
+      "id": "COMPLEX-LIFT-088",
+      "title": "Each given real archimedean tensor price has one complex extension up to conjugation",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/complexlift.md. Uses R2 additive selection and direct-sum restoration. One and two powers of a real trace recover the unordered pair. Preserves real uniform operation bounds."
+    },
+    {
+      "id": "ARCH-OPERATION-088",
+      "title": "An archimedean price calibrated at infinity transfers its uniform operation bounds at a compatible place",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/archoperation.md. A prescribed global geometry over a finite Galois extension, a calibrated archimedean input, and one fixed rate. Every trace index is an output. Operator and coefficient norms differ."
+    },
+    {
+      "id": "ALL-LAWS-088",
+      "title": "A complete comparison has a unique equivariant extension with a prescribed geometric extension",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/allplaces.md. Retains every given ground local distribution, including real and complex places. Uniqueness concerns restriction by local-degree mixture and symmetry under the stabilizer, with other rates transported by dilation. Does not determine archimedean laws from only finite laws."
+    },
+    {
+      "id": "MARGIN-088",
+      "title": "Global margin comparisons recover a full adelic witness",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/reconstruction.md for comparisons satisfying the given rules of ADL Theorem A.1 or R2 Definition 3.2 at a fixed field and positive rate. All comparisons against the shared bit recover the rate, globally homogeneous geometry and joint price law at each place. The answers are about margins, not unrestricted arithmetic preorders."
+    },
+    {
+      "id": "RESPONSE-088",
+      "title": "A pair of tensor tests estimates a joint probability with bounded measurement loss",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/response.md. After taking the local difference, large powers and direct sums test a union of strict exceedances including at atoms. No uniform format size or access to the margins is asserted. diagnostics/response88.py tests exact finite controls."
+    },
+    {
+      "id": "EXPOSURE-088",
+      "title": "A best-margin envelope determines the set of geometric choices and the conditional envelopes",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand arithmetic argument in research/v88/expose.md, uniform over the compact comparison family at a common rate. V88.Exposure.gap_eq_zero and fiber_iff formalize the scalar penalty and compact fiber step. The arithmetic realization by opposite prime products remains by hand."
+    },
+    {
+      "id": "MARGIN-ORDER-088",
+      "title": "Dominance of total margins gives exact geometry and local increasing convex order",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/order.md. For a compact family closed under common mixing in each geometry fiber, a single competitor dominates the target if for each tensor some competitor does. Equality is stronger than domination."
+    },
+    {
+      "id": "SATURATION-088",
+      "title": "The exact best feasible margin from independent values on auxiliary products",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Selection.threshold_iff in the separate V88 Lean audit proves the abstract threshold identity for continuous finite truncations with compactness, mixing, additive ordered products and antitone truncation. See research/v88/saturation.md for the hand arithmetic application. Does not prove additivity of a pointwise supremum."
+    },
+    {
+      "id": "NORM-GAP-088",
+      "title": "The simultaneous optimization gap is the same for absolute-sum and Frobenius budgets",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Conditional hand argument in research/v88/saturation.md using numberlaws.md. Refers to the pinned finite laws of a prescribed homogeneous geometry with feasibility. The unpinned space is a different optimization. Finite controls in diagnostics/envelope88.py are abstract examples only."
+    },
+    {
+      "id": "TRANSVERSE-088",
+      "title": "Two remote vertical terminals allow a weighted lower bound from simultaneous triangular blocks",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand proof in research/v88/transverse.md for rational preflats. Horizontal reordering is paid for by copying the vertical word label. The upper cost of the auxiliary operation and the word tests are hypotheses in Fusion.crossing_bound."
+    },
+    {
+      "id": "W2-FUSION-088",
+      "title": "A sequence of binary forms gives at least three bits on the exceptional square W2",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand application in research/v88/fusion.md. Fusion.upper and Fusion.lower verify the intertwining identities in the V88 audit. Fusion.extremal identifies what equality at three would force. No claim of four bits."
+    },
+    {
+      "id": "BINARY-CROSSING-088",
+      "title": "Every binary lift of the two crossing wires has at least three bits for any rational preflat",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/binarydual.md and fusionchecks.md. Dual.contract and Dual.nonsingular cover consecutive matrices and the integral adjugate iteration. Fusion.exact_at proves the polynomial exact sequence. Fusion.crossing_bound is conditional on five finite estimates. Tensor realization by hand. Improves the two-point estimate in Eto v2 for this case. No solution of the full square question."
+    },
+    {
+      "id": "ADJACENT-TOWER-088",
+      "title": "Common triangular blocks for all consecutive inverse and vertical transpose steps",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 AG, tower.md and obliquechecks.md. Lean proves integral_iteration, arbitrary dimensional spaces with injective letters, lower block and quotient formulas, full ranks and recurrence. Identification with the explicit word model is a hand proof."
+    },
+    {
+      "id": "OBLIQUE-SQUARE-088",
+      "title": "Improved preflat lower bound for all integral lifts of crossing wires",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 AG, oblique.md. For vertical alphabet d the share is (d−sqrt(d²−4))/(2d). Equal binary alphabets give at least 1+sqrt(5) bits at the unit square. V88.Dual.square_lower proves the conditional estimate from five ray tests. Realizing those tests by preflat geometry remains a hand argument. Maximality is open."
+    },
+    {
+      "id": "MODULAR-MINORANT-088",
+      "title": "One calibrated arithmetic minorant on all field inputs",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 AH. V88.Radial.minorant packages AAC compactness, minimality and Liouville with the Lean field-price comparison. Translation to the array residual inequality in boundaryprice.md remains a hand argument."
+    },
+    {
+      "id": "DUAL-PORTS-088",
+      "title": "Simultaneous directional decoders for abelian group tiles with dual checks",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 AH, dualgrid.md. Cyclic prime-power digits, with one reversal for all directions, give a boundary forced by its incoming digits in every chamber. Lean checks the split, abstract scheduling and flux cancellation, not the full network."
+    },
+    {
+      "id": "INDIVIDUAL-ERRORS-088",
+      "title": "Two-error stability of signed abelian codes at one prescribed modular price on the plane",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 AH, individual.md, tilebound.md and boundaryprice.md. Hand proof under the field and minimum comparisons and the cited geometric inputs. Frequency cutoffs from coefficient-circle estimates, with ideal and number-field variants. No assertion for an arbitrary geometric functional."
+    },
+    {
+      "id": "CODE-COSINE-088",
+      "title": "Sharp correlation inequality for abelian codes at every modular price and one complex extension",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 AH, cosine.md. One embedding at a time using weak approximation and a code average. An ordinary complex extension works simultaneously via specializations. Not claimed for all ordinary complex extensions."
+    },
+    {
+      "id": "CODE-FINITE-088",
+      "title": "Every dominated finite price agrees on unsigned abelian codes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/codeagreement.md. Uses the small-dilation residue geometry on unit lifts and ATG Appendix A. A separate lower bound holds for phases surviving reduction."
+    },
+    {
+      "id": "CAP-MIXED-088",
+      "title": "One infinite envelope pays for the original expected price plus a code",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/codeproduct.md for a full comparison on a number field and an arbitrary spectator. Ports.one_mask and Ports.mixed_bound check the mask selection and the normalized inequalities under their moment and boundary hypotheses. The geometric and arithmetic realization remains by hand."
+    },
+    {
+      "id": "CAP-IMPROVE-088",
+      "title": "Replace one infinite law while preserving every other law and attaining all code caps",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/codechoice.md. At one infinite place dominate all old means and attain every unsigned code cap throughout the support. Ports.improve proves the conditional compact implication on additive scores and weighted estimates for the infinite places. Arbitrary root phases get only the stated mean lower bound unless the cap matches."
+    },
+    {
+      "id": "CAP-ASCENT-088",
+      "title": "Maximality at one infinite place ascends to its extensions in the equivariant comparison",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/codechoice.md relies on the earlier field-extension and equality-of-laws results. At a complex place arbitrary unit phases then give the same expected lower bound by density."
+    },
+    {
+      "id": "QUADRATIC-COPIES-088",
+      "title": "One stabilizer copy returned in a reversible conversion of nine copies to code tensors",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/catalyst.md. Lean Hyperbolic.nine and three give the sitewise permutations and character correction, FourierCode gives the separate Fourier coefficient and size. Identifying all operations on full tensors, normalization and the price consequences remain hand arguments."
+    },
+    {
+      "id": "STABILIZER-GEOMETRY-088",
+      "title": "Common ordinary Gaussian cut value and a single-price correlation theorem for stabilizers",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/stabilizer.md. Every ordinary flat for the geometric value. The overlap bound is for modular flats on number fields or the constructed complex extensions. Infinite-place equality requires individual agreement on unsigned codes."
+    },
+    {
+      "id": "PHASE-PRIME-088",
+      "title": "A strictly separated interaction decides loss at every positive dilation",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/primegap.md for a finite price, normalized scalar rate and the given unnormalized group-basis representative. Lean checks the bicharacter block rank and the strictness implication from nonnegative concave loss and a slope. The slope identification remains by hand."
+    },
+    {
+      "id": "PHASE-FLOOR-088",
+      "title": "Exact minimum geometric value among lifts of a reduced stabilizer state",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/primegap.md and research/v88/stabilizer.md. On the fixed congruence class at one finite place, erase its primary phases to realize the floor. Lower bound requires a compatible dominated minorant."
+    },
+    {
+      "id": "TWO-LETTERS-088",
+      "title": "Local finite prices of a bicharacter on two finite lists at every scale",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/twoletters.md, attachments.md, anglesplit.md, recoverprofile.md and bothsides.md. One whole-plane price before domination. Lean checks the comparison of list errors under diminishing returns, an extrusion implication, the multiplier recurrence implication and an outward projection identity. SAC 7.13 supplies the inversion method. The identification with actual tensor prices is by hand."
+    },
+    {
+      "id": "TWO-EXTERIOR-088",
+      "title": "Two-way comparison with the two-score rank-one ordinary exterior limit",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/exteriorbridge.md. One finite price over 2, any ordinary spectral plane. Lean checks the finite alternating identity and its error bound. Uses the two-letter hand theorem and ATG Appendix B."
+    },
+    {
+      "id": "TWO-LOSS-088",
+      "title": "Angular formula for the limiting large-scale defect",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/bothsides.md. For a character table on two groups of positions the loss tends to the oriented separating angle divided by pi times the mean nonzero Smith cost. Equal integrated separation is insufficient at finite scale as in profilechecks.md."
+    },
+    {
+      "id": "ALPHABET-088",
+      "title": "Exact finite-place valuation of a list of linear reports on a common record",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand theorem in research/v88/alphabet.md, readings.md, oneletter.md and levels.md. One calibrated finite price at fixed rate and a score interval bounded by the cyclotomic valuation. Lean checks the integral column maps under the addition identity, steep interpolation arithmetic, greedy ranks and finite optimization. The angular and analytic price arguments remain by hand. Compare SAC 8.5 and 11.11."
+    },
+    {
+      "id": "SCORED-BASES-088",
+      "title": "From finite-place prices to ordinary scored exterior limits in arbitrary rank",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/scorefields.md. Binary measurements use the logistic measure. A deletion and contraction identity needs at most twice the rank many anchored evaluations over the relevant finite field. Lean checks the greedy and pivot identity on linear lists. Real scores may need limits, and rank-one expansion may cost exponentially many entries."
+    },
+    {
+      "id": "CHANGE-PRIME-088",
+      "title": "Recovering one finite alphabet measurement from another projection law",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/scorefields.md. Fix the same matroid and compare integral formulas. The zero-cost part is separated explicitly. A tensor implementation requires a representation of that matroid over the relevant field."
+    },
+    {
+      "id": "READING-CEILING-088",
+      "title": "Sharpness of the binary score ceiling even at two positions",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/alphabetchecks.md. Three dependent reports on two bits give a lower Smith cost above the allowed ceiling. This refutes the unrestricted independent-set formula, without exhibiting distinct local witnesses."
+    },
+    {
+      "id": "FULL-RECORD-088",
+      "title": "Validity, geometry and margin from a fixed sequence of tensors with known global value",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/record.md and recordproof.md. Lean checks the scalar folding, finite weighted bounds to growth equivalence, limits and failure detection. The realization on tensor comparisons needs review. No validity inferred from the uncorrected margins."
+    },
+    {
+      "id": "RECORD-LAWS-088",
+      "title": "Full-record margins identify local probability laws",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/readall.md. The one sequence on all inputs uses reconstruction.md. A broader family with a coefficient isolated at one place does not need validity. No claim about coupling across distinct places."
+    },
+    {
+      "id": "RECORD-FINITE-088",
+      "title": "Compatible full-record formulation of finite estimates for a prescribed geometry",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand in research/v88/recordfinite.md. Absolute sum, Euclidean and unpinned versions use finite truncations. The comparison with AAC is conditional on the earlier regularization and bidirectional hand proofs."
+    },
+    {
+      "id": "RECORD-FAMILY-088",
+      "title": "The second term of an optimized record response is a constrained margin",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/recordfamily.md. Compact family at one rate. Lean checks the compact threshold on the maximizing geometric fiber. The full fixed-geometry competitor consequence also uses the selection argument in order.md."
+    },
+    {
+      "id": "ROW-MARGIN-088",
+      "title": "A balanced pair detects global integral supply and the local elementary divisors",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand in research/v88/rowtest.md. Require field row containment and positive separation. Lean proves the denominator-ideal argument, four-square coefficients, Euclidean square identity and row-span identities. The spectral and local-length identifications are by hand."
+    },
+    {
+      "id": "REPORTLAW-088",
+      "title": "Co-located cyclotomic reports have an exact minimum cost for supplying any further linear report",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/charged.md and chargedproof.md. Hand classification for nonnegative scores at a finite place. V88.Charges checks the threshold algebra, the quotient and the row criterion in character coordinates. The cyclotomic change of basis is by hand."
+    },
+    {
+      "id": "WORDINDEX-088",
+      "title": "Global measurement of the rank integral and the mean minimum excess over a threshold",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "research/v88/chargedglobal.md. Co-located measurements at nontrivial valuations. Full span in the displayed index formula. Balanced tests use a field with one place over the prime. The comparison for separate sites quantifies over placements."
+    },
+    {
+      "id": "CARRYDEPTH-088",
+      "title": "A divided quadratic on selected digit inputs cannot be represented below degree twice the modulus",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/chargedcarry.md. V88.Carry.degree_barrier proves the strict lower bound and V88.Carry.saving the comparison with the mixed cost for every prime and positive depth. Replayed in the separate V88 workspace. Upper degree and the application to minors are hand arguments."
+    },
+    {
+      "id": "MIXEDMINORS-088",
+      "title": "Charged character tables disagree strictly at every positive distance with the matrix obtained by reducing the binomial coefficients",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/chargedminors.md and chargedgap.md. Hand construction for each prime and depth, using the Lean degree separator, actual integer determinants and strict convexity. A statement about a change of valued input, not disagreement among calibrated prices on the same input."
+    },
+    {
+      "id": "VALUED-PIVOT-088",
+      "title": "The gain of a new form is the excess over a threshold computed in any optimal old basis",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/pricedbasis.md. V88.Valued.threshold for matrices over any nonarchimedean absolute field with an attained old optimum. Passage to integral operations and an integrated expression by hand."
+    },
+    {
+      "id": "VALUED-PRESSURE-088",
+      "title": "One determinant function for scored exterior and linear symmetric powers at a finite place",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/calculus.md, localwedge.md, localpowers.md. Fixed whole-plane price before domination, any number field. Hand proof using OpenAI ATG B.1 and ERH 7.8 for ordinary geometries, the two slopes and integral shears. No basis preservation on reduction required. Lean checks the pivot and extrusion implications only."
+    },
+    {
+      "id": "DYADIC-PRESSURE-088",
+      "title": "Exact conversion between the two pressures by dyadic changes of scale",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/bothstatistics.md. V88.Valued.dyadic_tail gives the series on every positive projection threshold. Measure identification, finite chart condition and integrals by hand."
+    },
+    {
+      "id": "VALUED-WINDOW-088",
+      "title": "Recover Smith orders and the same determinant function from OpenAI polynomial readings",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/tentprice.md. Deduced by hand from SAC 11.5 and 11.11 with fixed positive rescaled valuation. V88.Valued.read_injective, envelope and dual prove the triangular inversion and sorted prefix statements. The geometric specialization in SAC 11.13 has a different normalization."
+    },
+    {
+      "id": "DEMAND-PACK-088",
+      "title": "Fractional covering by independent sets of total integral weight gives a partition into independent lists",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Demand.rado, color, pack for actual vector families over an arbitrary field, including finite fields. See research/v88/sectorbasis.md. Reduction of a tight face of the determinant problem and LP duality are hand steps."
+    },
+    {
+      "id": "SECTOR-PRICE-088",
+      "title": "A prescribed exterior or linear symmetric coefficient sector has a uniform logarithmic squared error to its pressure dual at bounded density",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/sector.md, sectorround.md and sectorbasis.md. Hand proof. All feasible exterior totals, feasible symmetric totals from the row count onward. No agreement claim at a single finite length. Lean covers the independent packing step."
+    },
+    {
+      "id": "SECTOR-COUNTER-088",
+      "title": "Feasible linear symmetric totals can give a zero tensor before the row count",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "See research/v88/sectorchecks.md. Coefficient of xy in the product of x+y and x−y vanishes in a single copy. Two copies restore feasibility. Exact instance and numerical multiprecision checks separated from the general proof."
+    },
+    {
+      "id": "MARKED-THREE-088",
+      "title": "Three cuts of one exterior sector give the three complementary determinant products and their exact prime loss curves",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/marks.md and markproof.md. Positive primitive rational addition triples. The matrix evaluation uses the prescribed-sector theorem. V88.Mark.center_min and center_exists check the minimizer. No assertion about a preferred global price."
+    },
+    {
+      "id": "MARKED-TAIL-088",
+      "title": "Rank-one primes are exact and extra prime contributions vanish uniformly relative to height",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/markrank.md and marktail.md. Cauchy-Binet, alternating vectors and integral matrices by hand. V88.Mark.submass, rank_log, weighted_rank and budget check parts of the tail estimate."
+    },
+    {
+      "id": "MARKED-ENDS-088",
+      "title": "The normalized loss sees logarithmic radical and height at opposite scales",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/marks.md and markscale.md. V88.Mark.radical_end, height_end, scales_iff for the actual prime sum and natural-number abc statement. From matrix values to the prime sum is a hand proof. The equivalence proves no bound on its own."
+    },
+    {
+      "id": "MARKED-UNIFORM-088",
+      "title": "A rank and maximal-minor inequality for arbitrarily large fixed sectors is equivalent to rational abc",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/markscale.md. Direct argument using uniform determinant and modular-rank estimates, independent of the two pressure identifications. Constants are allowed to depend on the chosen length. Lean checks the absorption inequality."
+    },
+    {
+      "id": "WORD-LINE-088",
+      "title": "The pure addition table is distinguished in its linear span by the rank of one flattening",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/wordline.md. V88.WordTable.iff_pure and line check factorization and the additive relation. Identification with the signed exterior array and the projective integral normalization are hand arguments."
+    },
+    {
+      "id": "THREE-SPECTRA-088",
+      "title": "Three simultaneous block spectra for the rational span of all balanced four-leg exterior sectors",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "See research/v88/threespectra.md. Hand proof by partial alternating pairs, incidence maps and the balanced block expansion. Rational basis changes only give reduction away from a fixed finite set."
+    },
+    {
+      "id": "LINEAR-FAIL-088",
+      "title": "Every fixed height-to-rank factor fails in the full linear span even with maximal support and all cuts invertible over the rationals",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/linearspan.md, pencil.md and pencilsigns.md. Both cuts and arrays are connected. The rank-control and recurrence implications are partly mechanized. The all-size construction, spectral calculation and losses are hand proofs."
+    },
+    {
+      "id": "PAIR-FAIL-088",
+      "title": "A sum of two boundary pairings rules out every exponent below two on the enlarged linear family",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/pairfail.md. The rank-one determinant updates are included in Lean. Counterexamples use sums of arrays outside the single pure family."
+    },
+    {
+      "id": "POSITIVE-PREFIX-088",
+      "title": "The joint prefix lengths hidden by a change on k positive rays sum to at most k minus one, with all extremal splits attained",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/rayprefix.md. Lean proves the common polynomial zero budget on the closed interval and the implication for the three normalized readings. Translation and sharpness by linear algebra are hand arguments."
+    },
+    {
+      "id": "PRIME-BASIS-088",
+      "title": "Simultaneous alternating bases compute all three cut ranks in every characteristic greater than the number of colors",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "See research/v88/cutprime.md. Direct argument on subsets, with a specific small-prime failure. No characteristic-zero choice of generic eigenvalues is required."
+    },
+    {
+      "id": "POSITIVE-GAP-088",
+      "title": "Positive rational combinations of a fixed list of genuine primitive arrays can violate every fixed factor even using the smallest cut height",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/positive.md. A fixed-length hand construction with explicit prefix and rank budgets. The local loss lemma and zero bounds are partly mechanized. No counterexample for pure powers."
+    },
+    {
+      "id": "MIRROR-GAP-088",
+      "title": "Just the two reflected positive addition triples exclude all factors below twice the natural logarithm of two in the large-length limit",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/mirror.md. On the enlarged positive cone, even the height of the cut for c is large. Lean checks the strict binomial ratio and separation lemmas. The eigenvalue identification, content, asymptotics and unbounded discrepancy are by hand."
+    },
+    {
+      "id": "FOURTEST-088",
+      "title": "Rational abc in both source conventions is equivalent to the determinant and modular ranks of three fixed four-by-four regroupings for every coefficient above an explicit threshold",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/fourtest.md and research/v88/lean/V88/FourTest.lean, SharedAbc.lean. The independent Lean 4.36 comparison build proves both iff statements for the explicit signed array, without either source abc proof. This external project has its own audit and is not promoted in the main Astra audit."
+    },
+    {
+      "id": "FOURBOUND-088",
+      "title": "The critical coefficient in the size-four criterion fails, as do all smaller positive coefficients",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/fourproof.md. V88.SixPoint.test_fails proves this on the actual three matrices via two elementary covers and a power-of-three sequence. Separate comparison build."
+    },
+    {
+      "id": "VIA-CUTS-088",
+      "title": "The AAC theorem supplies the sharp rank test and the pinned OpenAI conjecture statement via those same three matrices",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/lean/Source88.lean. Separate roots build importing Theorems.Abc and the unmodified OAI.NumberTheory.ABC.Basic. This does not replay the separate OpenAI proof or show equality of selected proof witnesses."
+    },
+    {
+      "id": "CONTACTS-088",
+      "title": "Simultaneous truncated counts and local contacts on the marked projective line",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand classification assuming fixed-field abc in research/v88/contacts.md. Lean checks the rational three-term bound, the recurrence implication and the finite error bound. Lattice construction, number-field upper estimate, completion and diagonal passage remain hand proofs."
+    },
+    {
+      "id": "CONTACTCHANGE-088",
+      "title": "Transformation of the marked-line deficits and speeds",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/changes.md gives hand proofs under fixed rational maps and fixed number-field extensions. Lean checks the finite ramification identities and cap implications. No abc estimate is needed for the rules."
+    },
+    {
+      "id": "COVERSCORE-088",
+      "title": "Exact total deficit from scaled four-by-four readings",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand profile identity and fixed-number-field equivalence in research/v88/allcovers.md. Lean checks the rank and determinant formulas and the comparison under the explicit coverage hypotheses. Belyi reduction and the number-field limit argument remain outside Lean."
+    },
+    {
+      "id": "COVERREAD-088",
+      "title": "Degree filtration and retained information of the arithmetic measurements",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/readmarks.md. Lean checks disjointness by ratios, finite error bounds and order detection under isolation. The arithmetic interpretation and classification with restricted coefficients are hand proofs. Examples of realization use fixed-field abc."
+    },
+    {
+      "id": "VIEWNORM-088",
+      "title": "Exact metric on the rank readings under covers",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/viewnorm.md. Lean proves equality of the directed systems of bounds assuming separating covers. The arithmetic isolation argument and passage to geometric masses are hand proofs."
+    },
+    {
+      "id": "VIEWINVERSE-088",
+      "title": "Stable reconstruction from three quadratic changes of representation",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/threeviews.md and research/v88/viewinverse.md. Lean verifies the separated maps, recovery of absolutely summable signed input from the paired equations, and sharp upper bound for sensitivity. Arithmetic interpretation and coverage are hand proofs."
+    },
+    {
+      "id": "VIEWLIMIT-088",
+      "title": "Universal obstruction for two arbitrary quadratic maps and sharp weighted bound",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/viewlimit.md. Lean checks the alternating lists for a group action with finite coincidence sets, signed cancellation, and weighted clipping. Deck involutions, realization and optimality conclusions are by hand."
+    },
+    {
+      "id": "VIEWFIELD-088",
+      "title": "Two quadratic views distinguish some fields and reveal a descent constraint",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "research/v88/viewfield.md. Hand classification for the two separated maps and the change from Q to Q(sqrt(5)). Realization of the specified profiles assumes fixed-field abc."
+    },
+    {
+      "id": "PADDEDLOSS-088",
+      "title": "One fixed rate and one padded two-site loss recover three sets of arithmetic orders",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand theorem in research/v88/padding.md, with links to the two normalizations. Lean verifies the finite loss formula, rational precision and polynomial uniqueness, and elementary digits. Arithmetic bounds and decoding of places are hand steps."
+    },
+    {
+      "id": "PLACELOSS-088",
+      "title": "Exact obstruction to recovering distinct-prime weights without identifying ramification",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand classification and examples in research/v88/paddingfield.md. The quartic example gives the same unlabelled normalized two-site prices on rational expressions and different rank counts. A fixed ideal block resolves the ambiguity."
+    },
+    {
+      "id": "LOSSORDER-088",
+      "title": "Common-scale comparison does not imply the order of the weighted radical readings",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "See research/v88/paddingfield.md. A two-by-two family reverses the order uniformly in positive scale and identity padding. Full numerical equality and order comparison have different consequences."
+    },
+    {
+      "id": "FACTORIAL-088",
+      "title": "One-order test at one common rate for the marked arithmetic comparison",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand result in research/v88/factorial.md. Lean checks the unramified local error, summability and rounding as detailed in research/v88/ladderchecks.md. Factorial stacks approximate the weighted rank loss to bounded additive error. Opposite sides of an equal-rank tensor comparison recover the sharp threshold. This does not prove that the separate product inequalities imply the required order."
+    },
+    {
+      "id": "MATCHED-088",
+      "title": "Equal absolute sums and Gram matrices with separate original integral row modules",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/matched.md. Lean proves simultaneous equality for row observations homogeneous of degrees one to three and preservation of row spans. Interpretation for the two sources and the order comparison are hand arguments."
+    },
+    {
+      "id": "PRIMESIGN-088",
+      "title": "Unbounded obstruction to a placewise proof of the factorial comparison",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand result in research/v88/localfailure.md with 3-power inputs. It rules out a sign argument term by term, while leaving global comparisons open."
+    },
+    {
+      "id": "WIREORDER-088",
+      "title": "Binary multiplier stability of matched single-place orders detects equality of the two optimized values",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand theorem in research/v88/stable.md under the local representation and two-axis results. Lean verifies the abstract endpoint test and the equivalence assuming the anchor limit. No claim that all AAC prices pass it."
+    },
+    {
+      "id": "ALLORDER-088",
+      "title": "Stability under arbitrary common multipliers detects one simultaneous maximizing price",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/stableproof.md. Lean proves the criterion for an exact-power subadditive score with suitable signal and reference limits, and the compact selection consequence. Realizing the tests and interpreting both sources are hand steps."
+    },
+    {
+      "id": "SUMGAP-088",
+      "title": "Direct-sum discrepancies distinguish normalized means from pointwise optimization",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/sumgap.md. Lean checks strict Jensen for integrable scalar observations and bounds for the relative exponential readings. The binary wire and product criteria use the previous hand inputs."
+    },
+    {
+      "id": "GAPLAW-088",
+      "title": "Recover a nonconstant law using only its direct-sum discrepancies",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/gaplaw.md. Lean checks the scalar approximation, peak stability and determination of a bounded nonconstant real distribution, including atoms. The tensor reduction and joint statement are hand proofs."
+    },
+    {
+      "id": "BINARYREAD-088",
+      "title": "Two binary summands convert unpinned AAC tight readings to a whole-plane maximum in fixed array dimensions",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand argument in research/v88/binaryread.md. The scalar gain, baseline, rounding and limit steps are in Lean. The proof uses the earlier whole-plane rigidity result. The coefficient, positions and evaluation precision change with n. No uniform error rate for a moving optimizer is claimed."
+    },
+    {
+      "id": "BINARYFAMILY-088",
+      "title": "Preserving restrictions between admissible laws and testing one common tuple with two wires",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Lean verifies the abstract compact penalty criterion. Hand theorem in research/v88/binaryfamily.md for compact families at a fixed H and rate. Common convex mixing and an additive budget are required for simultaneous feasibility. The corrected test is stronger than using uncorrected product inequalities on the probes."
+    },
+    {
+      "id": "ALLPRIMES-088",
+      "title": "One sequence of fixed dimensions recovers global geometry and total optimized loss as slope and intercept",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/allprimes.md under compactness and the two-axis rigidity result. The intercept presumes finite optimized total loss. The coefficient uses the rate but neither the field nor the input."
+    },
+    {
+      "id": "TIGHT-GRAM-088",
+      "title": "Integral presentations with a common scalar Gram matrix at every embedding",
+      "kind": "research",
+      "status": "partial",
+      "notes": "The abstract simultaneous span, moment and scalar Gram identities are in V88.Tight.simultaneous and V88.Tight.scalar_gram of the separate Lean replay. The integral basis, tensor realization and effect on optimization in research/v88/tight.md are hand arguments. A common frame with constant archimedean value is essential for the optimization application."
+    },
+    {
+      "id": "ORDER-RATE-088",
+      "title": "A pair of rank-two coefficient matrices identifies the common positive rate by one spacing cutoff",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.OrderRate.cut proves the numerical cutoff. The unpinned upper bound, normalized attainment and common frame transfer in research/v88/ordercut.md are by hand. Assume at least one normalized tuple."
+    },
+    {
+      "id": "ORDER-FINITE-088",
+      "title": "Comparison of optimized margins determines all joint optima for nonnegative finite lists of local losses",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand argument in research/v88/ordercut.md and research/v88/orderproof.md with Lean for the three-branch estimates, rational thresholds and compact selection. A common positive rate and a compact family containing a normalized tuple are required. The observations compare two optimized margins. They are stronger than positivity."
+    },
+    {
+      "id": "ORDER-HULL-088",
+      "title": "Recovery of maximal finite law profiles and simultaneous arithmetic feasibility from order alone",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/orderhull.md conditional on the ground-price interface and two-axis rigidity. A compact family allows common mixtures to be read through its closed convex hull. Identifying a nonmaximal member requires additional information."
+    },
+    {
+      "id": "CYCLE-LAW-088",
+      "title": "Unpinned local means including all direct sums identify the full law at a fixed positive rate",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Cycle.measure in the joint Lean replay proves uniqueness for regular probabilities on any compact Hausdorff space with the indicated additive observations and bounded error in the maximum. The application to divided prices under the source rules in research/v88/cyclelaw.md is by hand."
+    },
+    {
+      "id": "CYCLE-COMMON-088",
+      "title": "A finite family of compact convex sets of local laws has a common tuple exactly when there is no unanimous cyclic reversal",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand proof of the tensor realization in research/v88/cycle.md, research/v88/cycleproof.md. V88.Cycle.separate and balance check finite profile separation and integral offsets. At finite places one may use matched arrays of full column rank. Comparing within each choice is essential."
+    },
+    {
+      "id": "CYCLE-BASE-088",
+      "title": "Varying rates and geometries can be separated before selecting the common tuple",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/cyclebase.md. The global estimate gives a uniform local scaling bound. Assume compactness, positive rates and convexity on each fixed rate and geometry. No conclusion that two unspecified or independent witnesses agree."
+    },
+    {
+      "id": "CYCLE-TRIANGLE-088",
+      "title": "Three two-site matrices distinguish pairwise overlap from joint feasibility in a family of unpinned local laws",
+      "kind": "research",
+      "status": "partial",
+      "notes": "The local mixture example in research/v88/cycleexamples.md assumes the existence of normalized prices at two primes and also permits the entry-only price. The exact gaps and all three strict signs are in V88.Cycle.rankings. No assertion of an obstruction inside the valid adelic family."
+    },
+    {
+      "id": "WIRE-SHIFT-088",
+      "title": "Small relative loss on moving crossing tests selects one exact choice",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 BH, wire.md and wireproof.md. Lean proves the metric estimate and sublinear_iff on compact families with moves. The tensor application requires the hand reduction and two-axis rigidity in anchors.md."
+    },
+    {
+      "id": "WIRE-LIFT-088",
+      "title": "Uniform rate gap from a bad lift of two crossing wires",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 BH, wirelift.md. Hand proof for one homogeneous geometry at a nontrivial finite place. Requires the minorant representation. The lower bound, large-rate endpoint and inverse estimate do not settle whether a bad lift exists. Lean checks the metric and scalar estimates."
+    },
+    {
+      "id": "DEEP-CROSSING-088",
+      "title": "From one defective residue lift to quadratic precision with controlled height",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 BI, deep.md, deepproof.md and deepchecks.md. Hand theorem for a fixed number field, nontrivial finite place and homogeneous geometry. Lean proves an explicit array theorem given geometric estimates on the tiles and the boundary, plus the size and height estimates. No existence of a defective input is claimed."
+    },
+    {
+      "id": "DEEP-PROFILE-088",
+      "title": "The zero-rate gap equals the maximal loss at arbitrarily high precision per copy",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 BI, deepvalue.md. Hand theorem using the regularized short decompositions and the width bound on the four-terminal crossing. Distinguishes unrestricted depth per copy from quadratic precision with height control."
+    },
+    {
+      "id": "MOVE-RETRACT-088",
+      "title": "One limit of translations normalizes a compact family and preserves all closed joint restrictions",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 BJ, move.md and moveproof.md. Lean proves the compact action theorem with pointwise cheap prefixes, the wire reduction, preservation of closed relations and the finite average criterion. Application to actual prices uses hand results."
+    },
+    {
+      "id": "MOVE-PROGRAM-088",
+      "title": "Separate integer tests select a normalized tuple with the same arithmetic bounds",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 BJ, moveprogram.md. Lean proves same_estimates for a compact action, convex finite margin images and closed stable feasibility. The application preserves h1 or h2 as given without the spreading theorem. Additional steps for arbitrary norm changes and adelic completion are hand results."
+    },
+    {
+      "id": "PAIR-ORBIT-088",
+      "title": "Eto’s two pairings cannot reduce to a full crossing above two letters, even with arbitrary local maps",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BK, research/v88/eto.md and etochecks.md. Lean 4.36 Pairing.single uses one integral slice over an injected ring. Pairing.cover and tradeoff give the valuation-ring obstruction on three sites. The identification with the displayed pair tensor times an arbitrary array, and the power corollary, are hand arguments. No conclusion for the two-error preorder."
+    },
+    {
+      "id": "PAIR-DEPTH-088",
+      "title": "The binary two-pair example has exact single-copy valuation threshold v(2)",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BK, research/v88/etobinary.md. Pairing.exact_threshold in the joint Lean 4.36 track gives both directions for two horizontal rows per site and arbitrary two by two vertical maps. The identification of the explicit permutations with an orbit element is by hand. No claim for unrestricted powers here."
+    },
+    {
+      "id": "PAIR-POWER-088",
+      "title": "A binary factor forces squared error at least the valuation of eight under arbitrary full-size local maps",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BL, research/v88/pairpower.md. Lean 4.36 Pairing.binary_product and finite_depth take an explicit arbitrary four-site factor with matched output sizes, including singular matrices and arbitrary denominators. At every power over Q, a congruence to the full crossing modulo m>1 is possible exactly at m=2. The tensor-power substitution, specialization to integer moduli and simultaneous permutations are hand arguments. No claim for extra copies in direct sum, smaller vertical outputs or both arithmetic errors."
+    },
+    {
+      "id": "RELABEL-SIGN-088",
+      "title": "Signed row relabellings on the sign tensor save an exponential factor over fixed diagonal maps",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BM, research/v88/walsh.md. Lean 4.36 Relabel.exact_relabel obtains all crossing entries at 2r bits using 2^(r+1)-1 terms, r>0. The Walsh convention is related to Eto’s T_{-1} by a simultaneous exchange of letters. The comparison with the diagonal requirement in v2 Remark C.16 and the odd-power padding are hand arguments. No claim of subexponential width."
+    },
+    {
+      "id": "RELABEL-COST-088",
+      "title": "A sum of products of four coefficient bounds controls every relabelled two-error certificate for the sign tensor",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BM, research/v88/walshcost.md. Lean 4.36 Relabel.four_budget, arbitrary real-scaled permutations on all four sites. The required cost is at least 2^r(1-e) when the congruence modulus is at least 2^r(1-e)+1+e. Exponential term count follows for subexponential coefficients. The full dyadic comparison allows larger scales and dense maps."
+    },
+    {
+      "id": "SHORT-SIGN-088",
+      "title": "The two-error arithmetic test forces growing relabelled width at every fixed linear dyadic height",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BN, research/v88/short.md. For T_{-1} with independent scaled permutations per site and summand, modulus at least 2^n, real error at most 2^(-n), and dyadic height Kn on the first two sites, n ≤ 128(K+1)(m+1)^3(1+log₂(m+1)). Short.box_select, Short.common, Short.frequent and Short.mass are checked in Lean 4.36. Cramer, constants, translation and assembly are hand arguments. No exponential conclusion for arbitrary height or claim for dense maps."
+    },
+    {
+      "id": "EXACT-SIGN-088",
+      "title": "Every exact sum of arbitrarily scaled orthogonal sign tables has a dimension bound independent of all coefficients",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BO, research/v88/exact.md. Lean 4.36 V88.ExactSupport.signs proves N ≤ [m (2·2^m)^m m!]^2 for m tables and N rows with per-term factors a(x)b(y). Theorem four_exact gives the four independently permuted legs directly for 2r-bit Walsh words. The logarithmic corollary, general convention and comparison to arithmetic certificates are by hand. No nonzero errors, no claim of exponential width."
+    },
+    {
+      "id": "DIAGONAL-ERRORS-088",
+      "title": "Fixed diagonal width for the two-error crossing tests grows exponentially even with linear height",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BP, research/v88/volume.md. T_κ for nonzero integral κ ≠ 1 and W′₂, fixed-order diagonal maps. The sign and pair examples have width of order max(1,2^n k/(k+H)) for k ≥ n ≥ 2 at height H. Other κ have the matching estimate at high precision and sufficient height, and an exponential lower bound at every fixed k/n ≥ 1 and H=O(n). Lean 4.36 Volume.diagonal_labels and Volume.distance_labels prove the finite matrix inequalities. Reading the four sites and asymptotic consequences are hand arguments. No result for dense maps."
+    },
+    {
+      "id": "COLUMN-PACK-088",
+      "title": "Pack t columns of an arbitrary bounded two-index multiplier into one dyadic term up to both arithmetic errors",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BP, research/v88/volumepack.md. For integral source entries at most 2^h and k positive, height (2k+h+1)t suffices for t columns per term with real error 2^(-k) and integral error in 2^k Z. Lean 4.36 Pack.image is uniform over all entries and imposes no condition on the pattern of the multiplier beyond absolute value at most one. Applications to the two crossing tests and comparison with Eto are by hand."
+    },
+    {
+      "id": "LOWER-088",
+      "title": "Crossing supply tests and a modular flat below a given rational flat",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/lower.md and lowerproof.md. Lean 4.36 checks V88.Lower.criterion and the abstract selection. Application and plane extension by hand. The equivalence with Err uses Eto v2 Theorem 5.11 citing Alpöge. Arithmetic estimates on a common lower choice depend on the indicated prior inputs. No unrestricted upward closure."
+    },
+    {
+      "id": "LOWERMARK-088",
+      "title": "Least loss on a prescribed product under one modular flat below an upper geometry",
+      "kind": "research",
+      "status": "partial",
+      "notes": "research/v88/lowermarks.md and lowerchecks.md. V88.Lower.marked proves the abstract two-factor equivalence. Passing to every radius and the plane is by hand. Further minimal descent may lose the required equality. The countermodels are abstract only."
+    },
+    {
+      "id": "TOLERANCE-088",
+      "title": "The crossing test allows nearly unit relative Frobenius error with subpower slack",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BR, tolerance.md and toleranceproof.md. From the square lemma with real error for one rational flat. Lean checks the simultaneous finite circuit comparison and scalar bounds. The geometric application, complex estimate and sparse converse are hand proofs for review."
+    },
+    {
+      "id": "TOLERANCE-CODE-088",
+      "title": "A two-error estimate at one price without a denominator bound for signed abelian codes",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 §BR, tolerancecode.md. Conditional hand proof using the earlier selected boundary inequality over a number field. Requires one proper nonzero ideal and explicit archimedean norm tests."
+    },
+    {
+      "id": "FIELD-ASCENT-088",
+      "title": "Rational square tests control every number-field extension of a given flat",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BS, ascent.md and ascentproof.md. Lean checks the finite and sequential short-form transfer, the trace list and the rational conversion. Hand proof for review of geometric specialization, extension, thresholds and consequences for a common modular minorant."
+    },
+    {
+      "id": "SQUARE-READING-088",
+      "title": "One short integer reading detects failure to pay for a rational square",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BS, ascentrows.md. Rational test equivalent to an odd separating reading on every discounted integral array of polynomial height at unbounded binary sizes. Lean checks the rational line alternative. Large-scale applications by hand."
+    },
+    {
+      "id": "LIFT-ORDER-088",
+      "title": "Retaining a specified lower tensor geometry under a specified extension",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BT. Two ground trace arrays give an exact order criterion including a multiplicative factor on log prices. Lean checks the abstract criterion, Jensen and the trace difference. Identifying the arrays with field prices uses the ordinary spectral and extension results by hand."
+    },
+    {
+      "id": "COMPACT-CHOICE-088",
+      "title": "One common upper bound on a compact family can be tested one input at a time",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BT. Existence of one member below a fixed budget follows from the pointwise minimum tests under the stated direct-sum and power hypotheses. Lean abstract proof. Does not identify a pointwise minimum as a member."
+    },
+    {
+      "id": "READING-IDEAL-088",
+      "title": "Exact square lifts and the unbounded ideal of annihilator readings",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/unitrow.md §1 over any number field. Normalize separately at each prime. The unit statement needs all primes, whereas Eto (Ex) uses just 2."
+    },
+    {
+      "id": "SHORT-UNIT-088",
+      "title": "A bounded integral row with exact unit reading under the real-error square test",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Finite Euclidean alternative and numerical implication formalized in V88.UnitRow.square and detect using the pinned effective Kronecker theorem. Conditional application to a geometric price and sparse equivalence in research/v88/unitrowproof.md by hand. No universal square claim."
+    },
+    {
+      "id": "UNIT-OVER-FIELD-088",
+      "title": "Uniform short unit test over a number field",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof in research/v88/unitrowfield.md. Fixed field constants, all prime ideals at once via the different and large-prime approximation. Uses the earlier geometric transfer."
+    },
+    {
+      "id": "SHARP-UNIT-COST-088",
+      "title": "Cost of a single exact reading from bounded coprime readings",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.UnitRow.join and long_coordinate formalize the combination and the integer lower bound. The square example in research/v88/unitrowproof.md tests this combination step only."
+    },
+    {
+      "id": "COUNT-TREE-088",
+      "title": "Uniform cost of the retained two-count sum on a square grid",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.GridPrice.complete proves the finite estimate under explicit local value inequalities. Hand specialization for the two-error crossing in research/v88/quadgridproof.md, including the outer contraction."
+    },
+    {
+      "id": "HEIGHT-WINDOW-088",
+      "title": "Dichotomy for short readings throughout a range of input heights",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.GridPrice.window and invisible check the parameter choice and disappearance of bounded readings from the stated grid hypotheses. The geometric and arithmetic inputs and the equivalences in research/v88/quadgrid.md are hand arguments."
+    },
+    {
+      "id": "READING-RATIO-088",
+      "title": "A single asymptotic ratio for the existence of a common lower rule",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand characterization in research/v88/quadgrid.md using the least nonzero reading cost. Depends on the earlier field and square arguments and the cited modular square lemma. No universal existence claim."
+    },
+    {
+      "id": "LINEAR-READ-088",
+      "title": "From bounded annihilator readings to ranks under arbitrary integer linear maps",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.ReadRank.finite, all_matrices and witness give a quantitative comparison and a short separator under a strict rank failure. Application to a geometric price in research/v88/matrixread.md is by hand."
+    },
+    {
+      "id": "TWO-BOX-HEIGHT-088",
+      "title": "A weighted two-box bound via the primitive height of maximal minors",
+      "kind": "research",
+      "status": "partial",
+      "notes": "Hand proof in research/v88/matrixvolume.md using both image lattices. V88.ReadRank.two_sides and product check two injections and the outer-product bound. Neither the general volume bound nor the geometric application is claimed formal."
+    },
+    {
+      "id": "READING-RANK-LIMIT-088",
+      "title": "Asymptotically sharp loss for square matrix rank under bounded readings",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand argument in research/v88/matrixsharp.md. The coefficient is attained by crossings with one wire factor replaced by a rank-one radix matrix. The example has bounded additive loss only."
+    },
+    {
+      "id": "REPEAT-STAGES-088",
+      "title": "A single integer array from a sequence of linear tests",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BX repeatproof.md. V88.Repeat.simultaneous proves the conditional finite theorem, including the bit budget and all ordered polynomial coefficients in each degree. The application to discounted tensors and the limiting calculation are by hand."
+    },
+    {
+      "id": "REPEAT-SQUARE-088",
+      "title": "Small polynomial tests for existence of a single lower modular flat",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 §BX repeat.md. Conditional on the grid dichotomy and the earlier fixed-flat comparisons. Failure produces one substitute escaping all tests up to growing degree. No failing flat is exhibited."
+    },
+    {
+      "id": "REPEAT-OBSERVE-088",
+      "title": "Consequences for ranks and fixed-format geometric observations",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "V88 §BX repeatobserve.md. Hand applications to arbitrary matrix dimensions and fixed families of ordinary spectral prices using Zariski closure. Pointwise supremum treated as a separate observation."
+    },
+    {
+      "id": "RAY-STABILITY-088",
+      "title": "The limiting geometry of a local price tolerates varying high-precision approximations",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BY stability.md and stabilityproof.md. Every nontrivial local price gives one ordinary homogeneous geometry with uniform stability for all bounded-width expressions from a fixed finite set of primitive leaves. V88.Stable.stable and order check the numerical implications. The geometric specialization and equivalence to the exact square via anchors and the grid are by hand."
+    },
+    {
+      "id": "RAY-WEIGHTS-088",
+      "title": "Arithmetic transfer using the geometric weights of direct sums",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BY stabilitybudget.md. V88.Stable.from_products and from_budget check rounding and the numerical threshold from attainable bounds on all products. The application to local laws and a finite list of primes is by hand. This uses a specific estimate as input and does not assert an optimizer common to all tests."
+    },
+    {
+      "id": "FREQUENCY-CUT-088",
+      "title": "The exact optimized local loss of a direct-sum expression from products alone",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BZ frequency.md. V88.Stable.products proves the complete cut identity and the integer schedule on a compact family of monotone leaf losses, including the unbounded case. Geometric application to the first-order finite-place maximum by hand."
+    },
+    {
+      "id": "FREQUENCY-COMMON-088",
+      "title": "A single local price attaining all the optimal losses on a finite list",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BZ frequencyjoint.md. V88.Stable.joint and no_loss prove the abstract criteria at positive weights. The residue-field and whole-plane characterizations and numerical rate comparison are hand arguments."
+    },
+    {
+      "id": "TRACE-ALIGN-088",
+      "title": "One matching from mixed products and equal trace totals",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.TraceLoss.aligned proves finite numerical alignment with variable scales. The geometric specialization to possibly uncalibrated local extensions is a hand proof in research/v88/tracegapblock.md."
+    },
+    {
+      "id": "TRACE-GAP-088",
+      "title": "Complementary trace perturbations test the ambiguity of an ordinary extension",
+      "kind": "research",
+      "status": "partial",
+      "notes": "At one nontrivial finite place assume the one-place budget for the chosen compact family. A local integral basis and divisibility in ground uniformizer steps are required. The group and arithmetic interpretation is by hand, with Lean support for the slope, pair and tail. See research/v88/tracegap.md. No example of nonunique extension is asserted."
+    },
+    {
+      "id": "TRACE-COVER-088",
+      "title": "A one-place optimized height bound forces every orbit to be represented on each finite list",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof using ideal lattices, one separating tensor, a scalar comparison, and the trace matching lemma. See research/v88/tracegapcover.md. No individual everywhere finite price or uniqueness of extension is concluded."
+    },
+    {
+      "id": "MARKER-GRID-088",
+      "title": "A bounded box always contains an identifiable row of an affine minimum",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Marker.grid and certificate. For q rows of equal total slope, a point with all forward increments on one row occurs at coordinates at most q(q−1). Tests give exact actual deficits. The arithmetic realization in research/v88/lossgrid.md is by hand."
+    },
+    {
+      "id": "LOSS-ORBIT-088",
+      "title": "Recover joint conjugate readings from finitely many first-order losses at one split prime",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "Hand proof using local integral trace tags, the one-place bound, equal mass, and the finite grid certificate. The data are exact real losses. There is no assertion of a finite bit algorithm or that a nonunique extension exists. See research/v88/lossgrid.md."
+    },
+    {
+      "id": "MARKER-COUNT-088",
+      "title": "Place labels and simultaneous optimizers on a fixed family of scalar perturbations",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88.Marker.count and exact_shift are abstract cost results. Conditional on the trace comparison, one separating tensor gives a minimum cover by as many ground prices as orbits, with actual extension under the chosen upper geometry for finite marker loss. See research/v88/markers.md."
     }
   ]
 }
