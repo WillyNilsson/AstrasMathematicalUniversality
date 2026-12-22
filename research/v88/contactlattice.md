@@ -13,3 +13,30 @@ For unbounded positive integers $k$ one can attain $h(P_k)=k+O(1)$ and $e_{i(v),
 * Take a second member $y$ of $\Lambda_k$ of bounded scaled length independent of $x$, using a disjoint cone of directions at one archimedean place. The absolute norm of $\det(x,y)$ is at most a constant times the index. Away from the prescribed primes the content ideal of $x$ divides the determinant. At the prescribed primes $x$ is primitive. Its content therefore has bounded norm. The archimedean coordinate maxima have logarithm $k+O(1)$, giving the asserted height. Simplicity of the roots gives the asserted contacts by the two coordinate ratios.
 
 The equality case of the line cap is allowed. Omitting it would allow both units of weight to be put at the same rational point, contradicting (2) for its linear form.
+
+## Details of the estimates
+
+Use a Euclidean norm on the real Minkowski space and write $L_k(x)=e^{-k}\|E_k x\|$. All changes from this norm to a fixed product maximum cost bounded factors. Write $a=\sum_{v\mid\infty}\xi_v$, $b=2-a$ and $I_k=[\mathcal O_K^2:\Lambda_k]$. Then
+$$
+ \log I_k=dkb+O(1),\qquad
+ \log|\det_{\mathbb R} E_k|=dka+O(1).
+$$
+For each finite determinant bound one uses the local unit determinant of the basis $\ell_v,r_v$. For the archimedean bound apply $E_{k,v}$ to both columns and take the product, raising complex factors to the second power. This gives
+$$
+ I_k\le |N_{K/\mathbb Q}\det(x,y)|
+ \le C e^{-dka} (e^{2k}L_k(x)L_k(y))^d
+ \qquad(\det(x,y)\ne0).
+$$
+In particular the lower bound on $L_k(x)L_k(y)$ is uniform. If $x_k$ and $x_{k+1}$ are minimizers then $L_k(x_{k+1})\le e L_{k+1}(x_{k+1})$ because the diagonal expansion alone changes. This justifies using a bound inside one lattice for two consecutive indices.
+
+On $P=Kx_0$ let $a_P,b_P$ be the weights at its matching infinite and finite places. For $s x_0\in\Lambda_k\setminus\{0\}$ we have
+$$
+ \log|N_{K/\mathbb Q}s|\ge dk(b-b_P)-O_P(1),\qquad
+ \log \|E_k(sx_0)\|
+ \ge \tfrac1d \log|N_{K/\mathbb Q}s|+k(a-a_P)-O_P(1).
+$$
+In the second inequality bound the maximum by the weighted geometric mean of the archimedean norms. At a nonmatching target the first transformed component of $x_0$ before expansion is nonzero. These inequalities give the claimed lower bound, even though its constant need not be uniform in $P$. The recurrence step needs only one fixed line at a time.
+
+The extra congruences at a weighted place increase the local index by $(N\mathfrak p_v)^2$, a fixed number. For sufficiently large $k$ one has $m_v\ge1$. Integer representatives of local residue classes exist by reduction, even if the target or uniformizer lives only in the completion. For the covering argument, a convex cell in dimension $2d$ containing a ball of radius $\rho$ and a point at distance $R$ contains the cone from the point to a central $(2d-1)$-disc of radius $\rho$ perpendicular to that radius vector. Its volume bounds $R$ from above. Pick scaled archimedean open sets with compact closure within the desired cones before dilation. At active places both scaled components then have magnitudes between positive constants. Undoing the expansion, the first-to-second ratio has absolute value comparable to $\exp(-k\xi_v/n_v)$. At active finite places the corresponding ratio has order exactly $m_v$. A form at its simple projective root is a local coordinate times a nonvanishing factor. This supplies the contact errors at both kinds of place.
+
+If $\mathfrak c$ is the common coordinate ideal of $x$, the finite contribution to $h([x])$ is $-d^{-1}\log N\mathfrak c$. The two independent columns give $N\mathfrak c\le |N\det(x,y)|/I_k=O(1)$ as above. No globally primitive lift or principal ideal choice was used.
