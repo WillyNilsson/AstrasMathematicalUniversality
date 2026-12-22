@@ -277,3 +277,13 @@ See [the proof map](../fusionchecks.md) for formulas and remaining hand steps. T
 | [TwoEnds](V88/TwoEnds.lean), [PrimeMass](V88/PrimeMass.lean) | Both limits and the product identities over the actual prime factors. |
 | [MarkedProduct](V88/MarkedProduct.lean), [MarkedEstimate](V88/MarkedEstimate.lean) | Coprime addition, the natural radical and equivalence of the two scalar estimates. |
 | [WedgeTail](V88/WedgeTail.lean), [RankTail](V88/RankTail.lean) | Binomial moment, selected mass, logarithmic rank bound and absorption. |
+
+## AR · Linear identities and the remaining quadratic condition
+
+[Scope and diagnostics](../pairedchecks.md) · [Counterexamples](../linearspan.md)
+
+| Modules | What to check |
+|---|---|
+| [RankOneWord](V88/RankOneWord.lean), [WordLine](V88/WordLine.lean) | Factorization from minors and a cyclic symmetry. The three-term relation on a product and on sums. |
+| [PairUpdate](V88/PairUpdate.lean) | Determinants of the two rank-one updates and the rank of the outer product. |
+| [GapPolynomial](V88/GapPolynomial.lean), [SparseCuts](V88/SparseCuts.lean) | Recurrence implications on a short interval, logarithmic rank losses and exclusion of an additive constant. |

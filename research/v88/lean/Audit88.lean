@@ -190,6 +190,11 @@ import V88.MarkedProduct
 import V88.MarkedEstimate
 import V88.WedgeTail
 import V88.RankTail
+import V88.RankOneWord
+import V88.WordLine
+import V88.PairUpdate
+import V88.GapPolynomial
+import V88.SparseCuts
 import Lean
 
 open Lean Elab Command in
@@ -1028,3 +1033,31 @@ run_cmd do
 #print axioms V88.Mark.budget
 #check V88.Mark.absorb
 #print axioms V88.Mark.absorb
+#check V88.WordTable.swap
+#print axioms V88.WordTable.swap
+#check V88.WordTable.iff_pure
+#print axioms V88.WordTable.iff_pure
+#check V88.WordTable.line
+#print axioms V88.WordTable.line
+#check V88.WordTable.linear_two
+#print axioms V88.WordTable.linear_two
+#check V88.WordTable.two_not_pure
+#print axioms V88.WordTable.two_not_pure
+#check V88.Paired.unit_det
+#print axioms V88.Paired.unit_det
+#check V88.Paired.second_det
+#print axioms V88.Paired.second_det
+#check V88.Paired.first_det
+#print axioms V88.Paired.first_det
+#check V88.Paired.one_rank
+#print axioms V88.Paired.one_rank
+#check V88.Paired.adjacent
+#print axioms V88.Paired.adjacent
+#check V88.Paired.independent_window
+#print axioms V88.Paired.independent_window
+#check V88.Paired.thin
+#print axioms V88.Paired.thin
+#check V88.Paired.sparse
+#print axioms V88.Paired.sparse
+#check V88.Paired.no_constant
+#print axioms V88.Paired.no_constant

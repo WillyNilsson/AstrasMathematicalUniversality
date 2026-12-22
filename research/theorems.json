@@ -1851,6 +1851,34 @@
       "kind": "research",
       "status": "partial",
       "notes": "See research/v88/markscale.md. Direct argument using uniform determinant and modular-rank estimates, independent of the two pressure identifications. Constants are allowed to depend on the chosen length. Lean checks the absorption inequality."
+    },
+    {
+      "id": "WORD-LINE-088",
+      "title": "The pure addition table is distinguished in its linear span by the rank of one flattening",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/wordline.md. V88.WordTable.iff_pure and line check factorization and the additive relation. Identification with the signed exterior array and the projective integral normalization are hand arguments."
+    },
+    {
+      "id": "THREE-SPECTRA-088",
+      "title": "Three simultaneous block spectra for the rational span of all balanced four-leg exterior sectors",
+      "kind": "research",
+      "status": "conjectured",
+      "notes": "See research/v88/threespectra.md. Hand proof by partial alternating pairs, incidence maps and the balanced block expansion. Rational basis changes only give reduction away from a fixed finite set."
+    },
+    {
+      "id": "LINEAR-FAIL-088",
+      "title": "Every fixed height-to-rank factor fails in the full linear span even with maximal support and all cuts invertible over the rationals",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/linearspan.md, pencil.md and pencilsigns.md. Both cuts and arrays are connected. The rank-control and recurrence implications are partly mechanized. The all-size construction, spectral calculation and losses are hand proofs."
+    },
+    {
+      "id": "PAIR-FAIL-088",
+      "title": "A sum of two boundary pairings rules out every exponent below two on the enlarged linear family",
+      "kind": "research",
+      "status": "partial",
+      "notes": "See research/v88/pairfail.md. The rank-one determinant updates are included in Lean. Counterexamples use sums of arrays outside the single pure family."
     }
   ]
 }

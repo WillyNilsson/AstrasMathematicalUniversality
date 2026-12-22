@@ -342,3 +342,11 @@ Review handoff. Check the treatment of unbounded symmetric totals, release of wh
 [The second determinantal divisor](v88/markrank.md) is exactly the selected integer at every length. Additional primes can decrease rank too. [Uniform control of their sum](v88/marktail.md) uses alternating vectors over every field and the singular values of a balanced two-by-two matrix.
 
 Review handoff. [The checks](v88/markchecks.md) include Lean proofs on the actual prime sums, the moment estimate and scalar inequalities. The matrix arguments and the fixed-length equivalence are by hand. This is a common arithmetic test and a reformulation. Proving the comparison between different cuts independently would require more than the separate matrix formulas.
+
+## AR · Every shared linear identity is still insufficient
+
+[The linear span](v88/linearspan.md) of the signed arithmetic arrays admits primitive counterexamples with maximal support, the correct pattern of signs and full rank at every rational cut. For any fixed positive factor and every sufficiently large fixed length the height minus that factor times the total modular rank loss is unbounded on this larger family. [One rank-one condition](v88/wordline.md) on the coefficient table distinguishes genuine powers.
+
+[Common eigenvalues](v88/threespectra.md) give exact multiplicities. [Two boundary terms](v88/pairfail.md) already lose a factor approaching two. [An interior support calculation](v88/pencil.md) and [its sign variant](v88/pencilsigns.md) give much larger failures.
+
+Review handoff. [The proof checks](v88/pairedchecks.md) separate Lean factorization and scalar lemmas from the hand argument. Check the primes lost in changing bases and normalizing content. The counterexamples do not disprove any estimate on single addition triples. Next test positive mixtures of actual triples.

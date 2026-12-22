@@ -208,6 +208,11 @@ MODULES = (
     "MarkedEstimate",
     "WedgeTail",
     "RankTail",
+    "RankOneWord",
+    "WordLine",
+    "PairUpdate",
+    "GapPolynomial",
+    "SparseCuts",
 )
 
 
