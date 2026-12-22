@@ -2194,6 +2194,20 @@
       "kind": "research",
       "status": "partial",
       "notes": "V88 §BL, research/v88/pairpower.md. Lean 4.36 Pairing.binary_product and finite_depth take an explicit arbitrary four-site factor with matched output sizes, including singular matrices and arbitrary denominators. At every power over Q, a congruence to the full crossing modulo m>1 is possible exactly at m=2. The tensor-power substitution, specialization to integer moduli and simultaneous permutations are hand arguments. No claim for extra copies in direct sum, smaller vertical outputs or both arithmetic errors."
+    },
+    {
+      "id": "RELABEL-SIGN-088",
+      "title": "Signed row relabellings on the sign tensor save an exponential factor over fixed diagonal maps",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BM, research/v88/walsh.md. Lean 4.36 Relabel.exact_relabel obtains all crossing entries at 2r bits using 2^(r+1)-1 terms, r>0. The Walsh convention is related to Eto’s T_{-1} by a simultaneous exchange of letters. The comparison with the diagonal requirement in v2 Remark C.16 and the odd-power padding are hand arguments. No claim of subexponential width."
+    },
+    {
+      "id": "RELABEL-COST-088",
+      "title": "A sum of products of four coefficient bounds controls every relabelled two-error certificate for the sign tensor",
+      "kind": "research",
+      "status": "partial",
+      "notes": "V88 §BM, research/v88/walshcost.md. Lean 4.36 Relabel.four_budget, arbitrary real-scaled permutations on all four sites. The required cost is at least 2^r(1-e) when the congruence modulus is at least 2^r(1-e)+1+e. Exponential term count follows for subexponential coefficients. The full dyadic comparison allows larger scales and dense maps."
     }
   ]
 }

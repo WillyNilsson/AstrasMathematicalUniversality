@@ -486,3 +486,9 @@ Review handoff. [Seven Lean modules and controls](v88/etochecks.md) include the 
 [One binary factor](v88/pairpower.md) with an arbitrary four-site tail forces $|8|\le d^2$ for a full-size crossing approximation of error $d<1$. [Two conjugated linear equations](v88/pairproof.md) prove it. Consequently over the rationals one image of any positive power of the two-pair example reaches a full crossing modulo an integer greater than one exactly for two letters modulo two. For binary powers exactly two shared labels are necessary and sufficient modulo four.
 
 Review handoff. [Twelve Lean modules and tests](v88/pairchecks.md) cover the arbitrary-factor inequality including the four matrices. Specialization to rational powers and the matching two-label construction are by hand. Precision at ramified places and the cost of more shared labels remain open here.
+
+## BM · Independent relabellings change the cost of the sign example
+
+[A signed restriction](v88/walsh.md) from the sign tensor at $n=2r>0$ bits to the full crossing uses $2^{r+1}-1$ labels. Fixed-order diagonal maps need $2^{2r}$ at precision above $n$ without real error. [A quadratic form and two shears](v88/walshproof.md) give the identity. [The lower bound](v88/walshcost.md) applies even with both arithmetic errors. It forces a total product budget of order $2^r$ and the same count exponent for subexponential weights.
+
+Review handoff. [Ten Lean modules, tests and a map exporter](v88/walshchecks.md) cover the arbitrary even-power construction and the four-site budget. The odd extension and comparison with Eto v2 are by hand. Independent relabelling per summand matters. The count with unrestricted dyadic weights and the full two-error preorder remain open here.

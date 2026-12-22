@@ -332,6 +332,16 @@ import V88.PairFactor
 import V88.PairRaw
 import V88.PairProduct
 import V88.PairPrime
+import V88.WalshPlane
+import V88.WalshMove
+import V88.WalshSum
+import V88.WalshFour
+import V88.WalshWord
+import V88.WalshUpper
+import V88.WalshMass
+import V88.WalshBound
+import V88.WalshPrice
+import V88.WalshArray
 import Lean
 
 open Lean Elab Command in
@@ -1898,3 +1908,19 @@ run_cmd do
 #print axioms V88.Pairing.finite_depth
 #check V88.Pairing.unramified
 #print axioms V88.Pairing.unramified
+#check V88.Relabel.corrections
+#print axioms V88.Relabel.corrections
+#check V88.Relabel.large
+#print axioms V88.Relabel.large
+#check V88.Relabel.signed_sum
+#print axioms V88.Relabel.signed_sum
+#check V88.Relabel.exact_relabel
+#print axioms V88.Relabel.exact_relabel
+#check V88.Relabel.mass_sq
+#print axioms V88.Relabel.mass_sq
+#check V88.Relabel.required
+#print axioms V88.Relabel.required
+#check V88.Relabel.both_errors
+#print axioms V88.Relabel.both_errors
+#check V88.Relabel.four_budget
+#print axioms V88.Relabel.four_budget

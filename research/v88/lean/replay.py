@@ -351,6 +351,16 @@ MODULES = (
     "PairRaw",
     "PairProduct",
     "PairPrime",
+    "WalshPlane",
+    "WalshMove",
+    "WalshSum",
+    "WalshFour",
+    "WalshWord",
+    "WalshUpper",
+    "WalshMass",
+    "WalshBound",
+    "WalshPrice",
+    "WalshArray",
 )
 
 
